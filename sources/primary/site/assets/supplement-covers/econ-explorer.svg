@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="ui-monospace,'Courier New',monospace">
+  <rect width="320" height="200" fill="#fffff8"/>
+  <line x1="40" y1="26" x2="40" y2="170" stroke="#111" stroke-width="1.5"/>
+  <line x1="40" y1="170" x2="292" y2="170" stroke="#111" stroke-width="1.5"/>
+  <line x1="40" y1="120" x2="292" y2="120" stroke="#111" stroke-width="0.5" opacity="0.25"/>
+  <line x1="40" y1="72" x2="292" y2="72" stroke="#111" stroke-width="0.5" opacity="0.25"/>
+  <path d="M40,164 C 150,162 210,156 244,138 C 272,122 282,74 288,34" fill="none" stroke="#111" stroke-width="2.4"/>
+  <circle cx="288" cy="34" r="4.5" fill="#8b0000"/>
+  <text x="14" y="100" font-size="9" fill="#777" transform="rotate(-90 14 100)" text-anchor="middle">output (log)</text>
+  <text x="40" y="184" font-size="9" fill="#777">2025</text>
+  <text x="292" y="184" font-size="9" fill="#777" text-anchor="end">2040</text>
+</svg>

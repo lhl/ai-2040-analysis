@@ -1,0 +1,234 @@
+{
+  "flight_text_records": {
+    "12": 9460,
+    "13": 83377,
+    "14": 16737,
+    "15": 83377,
+    "16": 10454,
+    "17": 83377,
+    "18": 20442,
+    "19": 20517,
+    "1a": 15810,
+    "1b": 11817,
+    "1c": 12634,
+    "1d": 15989,
+    "1e": 11812,
+    "1f": 8406,
+    "20": 6043,
+    "21": 5506,
+    "22": 9732,
+    "23": 6388,
+    "24": 2381,
+    "25": 14570,
+    "26": 83377,
+    "27": 7760,
+    "28": 83377,
+    "29": 3465,
+    "2a": 83377,
+    "2b": 41184,
+    "2c": 65023
+  },
+  "nodes": {
+    "floating-ai-takeover": {
+      "floating": true,
+      "id": "floating-ai-takeover",
+      "sections": "$undefined",
+      "summary": "AI takes over and either exterminates humanity, or leaves us permanently disempowered.",
+      "title": "AI Takeover"
+    },
+    "floating-alignment": {
+      "floating": true,
+      "id": "floating-alignment",
+      "sections": "$undefined",
+      "summary": "ASI is built ",
+      "title": "Alignment"
+    },
+    "floating-value-lock-in": {
+      "floating": true,
+      "id": "floating-value-lock-in",
+      "sections": "$undefined",
+      "summary": "ASI is built which permanently limits the options for future generations (either accidentally, or deliberately by a dictator or oligarchy).",
+      "title": "Value Lock-In"
+    },
+    "plan-a-root": {
+      "footnotesFile": "generated/branching-markdown-v7/plan-a--footnotes.md",
+      "id": "plan-a-root",
+      "longSubtitle": "Verified Slowdown",
+      "planId": "A",
+      "primary": true,
+      "sections": [
+        {
+          "id": "plan-a--2029-choose-a-path",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2029-choose-a-path.md",
+          "title": "2029: Choose a Path"
+        },
+        {
+          "id": "plan-a--2030-plan-a-is-established",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2030-plan-a-is-established.md",
+          "title": "2030: Plan A is Established"
+        },
+        {
+          "id": "plan-a--2031-safety-cases",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2031-safety-cases.md",
+          "title": "2031: Safety Cases"
+        },
+        {
+          "id": "plan-a--2032-controlled-explosive-growth",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2032-controlled-explosive-growth.md",
+          "title": "2032: Controlled Explosive Growth"
+        },
+        {
+          "id": "plan-a--2033-the-citizen-s-dividend",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2033-the-citizen-s-dividend.md",
+          "title": "2033: The Citizen’s Dividend"
+        },
+        {
+          "id": "plan-a--2034-mutually-assured-compute-destruction",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2034-mutually-assured-compute-destruction.md",
+          "title": "2034: Mutually Assured Compute Destruction"
+        },
+        {
+          "id": "plan-a--2035-pause-at-top-expert-ai",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2035-pause-at-top-expert-ai.md",
+          "title": "2035: Pause at Top Expert AI"
+        },
+        {
+          "id": "plan-a--2036-life-after-work",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2036-life-after-work.md",
+          "title": "2036: Life After Work"
+        },
+        {
+          "id": "plan-a--2037-the-apocalyptic-arrival-of-truth-on-earth",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2037-the-apocalyptic-arrival-of-truth-on-earth.md",
+          "title": "2037: The Apocalyptic Arrival of Truth on Earth"
+        },
+        {
+          "id": "plan-a--2038-ai-alignment-is-now-a-science",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2038-ai-alignment-is-now-a-science.md",
+          "title": "2038: AI Alignment Is Now a Science"
+        },
+        {
+          "id": "plan-a--2039-beginning-to-trust-ais",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2039-beginning-to-trust-ais.md",
+          "title": "2039: Beginning to Trust AIs"
+        },
+        {
+          "id": "plan-a--2040-passing-the-torch-to-ais",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--2040-passing-the-torch-to-ais.md",
+          "title": "2040: Passing the Torch to AIs"
+        },
+        {
+          "id": "plan-a--postscript",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--postscript.md",
+          "title": "Postscript"
+        },
+        {
+          "epilogueTitle": "Epilogue: Life after ASI",
+          "id": "plan-a--epilogue-life-after-asi",
+          "markdownFile": "generated/branching-markdown-v7/plan-a--epilogue-life-after-asi.md",
+          "title": "Epilogue: Life after ASI"
+        }
+      ],
+      "subtitle": "The Deal",
+      "summary": "Offer China and other nations a deal to mutually verify and control AI development.",
+      "title": "PLAN A"
+    },
+    "plan-b-root": {
+      "footnotesFile": "generated/branching-markdown-v7/plan-a--footnotes.md",
+      "id": "plan-b-root",
+      "longSubtitle": "Fight China",
+      "markdownFile": "generated/branching-markdown-v7/plan-b-root.md",
+      "planId": "B",
+      "sections": "$undefined",
+      "subtitle": "Sabotage",
+      "summary": "Take aggressive action to slow down China, buying time to slow down for a few years rather than months.",
+      "title": "Plan B"
+    },
+    "plan-c-root": {
+      "footnotesFile": "generated/branching-markdown-v7/plan-a--footnotes.md",
+      "id": "plan-c-root",
+      "longSubtitle": "Burn the Lead",
+      "markdownFile": "generated/branching-markdown-v7/plan-c-root.md",
+      "planId": "C",
+      "sections": "$undefined",
+      "subtitle": "Slowdown",
+      "summary": "Slow down or pause for a few months during the intelligence explosion to make some progress on alignment research.\n\n(Corresponds to the Slowdown ending of AI 2027)",
+      "title": "PLAN C"
+    },
+    "plan-d-root": {
+      "footnotesFile": "generated/branching-markdown-v7/plan-a--footnotes.md",
+      "id": "plan-d-root",
+      "longSubtitle": "Race to ASI",
+      "markdownFile": "generated/branching-markdown-v7/plan-d-root.md",
+      "planId": "D",
+      "sections": "$undefined",
+      "subtitle": "Race",
+      "summary": "Race approximately as hard as you can to beat China and other companies to superintelligence.\n\n(Corresponds to the Race ending of AI 2027)",
+      "title": "Plan D"
+    },
+    "plan-s-root": {
+      "footnotesFile": "generated/branching-markdown-v7/plan-a--footnotes.md",
+      "id": "plan-s-root",
+      "longSubtitle": "Shut it all down",
+      "markdownFile": "generated/branching-markdown-v7/plan-s-root.md",
+      "planId": "S",
+      "sections": "$undefined",
+      "subtitle": "Shutdown",
+      "summary": "Offer China et al a deal to globally shut down AI development for foreseeable future.",
+      "title": "Plan S"
+    },
+    "the-playbook-root": {
+      "branchPoints": [
+        {
+          "date": "",
+          "line": 0,
+          "options": [
+            {
+              "label": "PLAN D",
+              "targetId": "plan-d-root"
+            },
+            {
+              "label": "PLAN C",
+              "targetId": "plan-c-root"
+            },
+            {
+              "label": "PLAN B",
+              "targetId": "plan-b-root"
+            },
+            {
+              "label": "PLAN A",
+              "targetId": "plan-a-root"
+            },
+            {
+              "label": "PLAN S",
+              "targetId": "plan-s-root"
+            }
+          ],
+          "timelineFlipVertical": true
+        }
+      ],
+      "expandedPlanLayout": true,
+      "footnotesFile": "generated/branching-markdown-v7/plan-a--footnotes.md",
+      "id": "the-playbook-root",
+      "markdownFile": "generated/branching-markdown-v7/the-playbook-root.md",
+      "primary": true,
+      "sections": [
+        {
+          "id": "2027-the-writing-on-the-wall",
+          "markdownFile": "generated/branching-markdown-v7/2027-the-writing-on-the-wall.md",
+          "title": "2027: The Writing on the Wall"
+        }
+      ],
+      "title": "Start"
+    }
+  },
+  "perspectives": [
+    "insider",
+    "public"
+  ],
+  "retrieved_at": "2026-07-11T06:00:49+00:00",
+  "root_id": "the-playbook-root",
+  "schema_version": 1,
+  "site_generated_at": "2026-07-11T02:17:43.474Z",
+  "source_url": "https://ai-2040.com/"
+}

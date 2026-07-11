@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="ui-monospace,'Courier New',monospace">
+  <rect width="320" height="200" fill="#fffff8"/>
+  <g font-size="12" fill="#111">
+    <text x="26" y="43">1</text><text x="46" y="43">Loss of control</text>
+    <text x="26" y="77">2</text><text x="46" y="77">Power concentration</text>
+    <text x="26" y="111">3</text><text x="46" y="111">World War 3</text>
+    <text x="26" y="145">4</text><text x="46" y="145">Job loss</text>
+    <text x="26" y="179">5</text><text x="46" y="179">Misuse by small actors</text>
+  </g>
+  <g fill="none" stroke="#8b0000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280,36 l5,7 l11,-15"/>
+    <path d="M280,70 l5,7 l11,-15"/>
+    <path d="M280,104 l5,7 l11,-15"/>
+    <path d="M280,138 l5,7 l11,-15"/>
+    <path d="M280,172 l5,7 l11,-15"/>
+  </g>
+  <g stroke="#111" stroke-width="0.6" opacity="0.14">
+    <line x1="26" y1="54" x2="298" y2="54"/>
+    <line x1="26" y1="88" x2="298" y2="88"/>
+    <line x1="26" y1="122" x2="298" y2="122"/>
+    <line x1="26" y1="156" x2="298" y2="156"/>
+  </g>
+</svg>

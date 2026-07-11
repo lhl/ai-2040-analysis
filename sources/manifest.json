@@ -1,0 +1,2301 @@
+{
+  "collected_at": "2026-07-11T06:00:49+00:00",
+  "file_count": 320,
+  "files": [
+    {
+      "bytes": 402,
+      "kind": "derived",
+      "path": "sources/README.md",
+      "sha256": "235a6b166f8c425ce3e4dc8af2bc3ab66eaa07ba5432933f14cd81f5845702e2"
+    },
+    {
+      "bytes": 168604,
+      "kind": "derived",
+      "path": "sources/fetch-log.json",
+      "sha256": "e25eb5ba94619aba10c526b3970daabe63da151322d7c4bf2782d0c8f81ab396"
+    },
+    {
+      "bytes": 216224,
+      "kind": "derived",
+      "path": "sources/link-inventory.csv",
+      "sha256": "301b29484776be7faa38609645321223009d1a93d66fc6c9a16cc4e24557c9e2"
+    },
+    {
+      "bytes": 262302,
+      "kind": "derived",
+      "path": "sources/primary/AI-2040-pdf.md",
+      "sha256": "e7c8484d93ba2be70d8771f1824a7d0fe3d500c5ff3b19aacfe83e391fb8f2b7"
+    },
+    {
+      "bytes": 14807097,
+      "kind": "fetched",
+      "path": "sources/primary/AI-2040.pdf",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1b81d083522715e48e7e8709fed7a6693a6935df2327e89e7146d83ae02471a3",
+      "source_url": "https://ai-2040.com/AI-2040.pdf"
+    },
+    {
+      "bytes": 5790,
+      "kind": "derived",
+      "path": "sources/primary/organization/about.md",
+      "sha256": "f3ee816c03f6d03803931497dd30c317c72713045d561340e36e2b4fda637749"
+    },
+    {
+      "bytes": 38590,
+      "kind": "fetched",
+      "path": "sources/primary/organization/raw/about.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "81d7398161d21a0c66b0880588cf422ac2e5b4e61d13299174f83114a3c4ed58",
+      "source_url": "https://ai-futures.org/about"
+    },
+    {
+      "bytes": 2080,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0001-02.png",
+      "sha256": "372f60748119a45d6809c5286fe44725f7b1dd2a8f758e318aafb08532181893"
+    },
+    {
+      "bytes": 425,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0001-07.png",
+      "sha256": "a6b215ed765f68ddab4389089c69ef50140dfd003cbba9dcd924c2a4244ab6ce"
+    },
+    {
+      "bytes": 103806,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0002-04.png",
+      "sha256": "c282a7b036ce2d1dfa45eae7ca31150ec21fd0a7a1ed507af8ee8d4acb6aae0a"
+    },
+    {
+      "bytes": 4162,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0002-10.png",
+      "sha256": "48cd8c64c3d65922373d862643c9102ca0a8277cfdaea9a8d494dae1849ba1ac"
+    },
+    {
+      "bytes": 5899,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0002-11.png",
+      "sha256": "8b5fcfe3315e46cb549b2556690980aec47540da9bf4aed4a7524de5f6a9b8e5"
+    },
+    {
+      "bytes": 25640,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0006-14.png",
+      "sha256": "4d1c8e4b20fe72f7e28a0dc703dafb66b03a5bdbc8448b0624ed3309d7b64181"
+    },
+    {
+      "bytes": 25438,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0006-15.png",
+      "sha256": "3679d00e223c5134e13fc45c86c3027771fcd080a05f0260bac8e1828efc52d0"
+    },
+    {
+      "bytes": 25951,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0006-18.png",
+      "sha256": "2f9018ea76c22fd71b6b1a11126835418190cda372d22c296af6a2828e28fee5"
+    },
+    {
+      "bytes": 12596,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0006-19.png",
+      "sha256": "2cc57e15291f9d7203d4aa0ea0792cbd579965ca5aa1ad2bef2ebb4afe7ecbf6"
+    },
+    {
+      "bytes": 40989,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0007-02.png",
+      "sha256": "aeee5bc994f48d5a600330a3801ae0a27d614cea013cf16558ac1e0f18028ee6"
+    },
+    {
+      "bytes": 362679,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0007-10.png",
+      "sha256": "3e728eb10eceb971f7131a09e2d9c06ab83328c4428e6395778476ec0e8fc491"
+    },
+    {
+      "bytes": 18020,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0008-07.png",
+      "sha256": "372cdcf5cbaf7c87d043e18a2ac6270f1790a322405740fc2803800f8f2d9dbd"
+    },
+    {
+      "bytes": 46586,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0009-05.png",
+      "sha256": "7b2f2044a4d8b1744a13bb140c1a6f5d7d642d8cf172ceb105c646340a2ee7f8"
+    },
+    {
+      "bytes": 26876,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0009-07.png",
+      "sha256": "2f2518ccf4e5c743a0145fd5ab5543985888ecd3c5ccb2451f9e4fddf4184852"
+    },
+    {
+      "bytes": 28591,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0010-06.png",
+      "sha256": "da3ce4954a2c0418a5897a3d0761c5cd02e4bef23d726d125aec9e3953a633b9"
+    },
+    {
+      "bytes": 40111,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0012-11.png",
+      "sha256": "75808f73576f39950a94be4d42cee3f5c4f6c9e933345aa93957ac01bfe09406"
+    },
+    {
+      "bytes": 27732,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0015-11.png",
+      "sha256": "c400e5295b9df7e83f3af0b31d4342eba14cee5570a7f1a9810596547249673c"
+    },
+    {
+      "bytes": 12714,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0015-12.png",
+      "sha256": "30d0a2ad7619fd1cc61fb9c15e7efb6054edcc19bd568dd42dc1b358299e0af5"
+    },
+    {
+      "bytes": 35834,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0016-02.png",
+      "sha256": "5728f116d330d95edf7f1f911a946dde41d90f50e6d64c156016e429e89ff083"
+    },
+    {
+      "bytes": 43928,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0017-01.png",
+      "sha256": "1ce33382c43417bbcdebd04af1d3151ca9db7078c8345ceb5453ffe42e123d7a"
+    },
+    {
+      "bytes": 31056,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0017-06.png",
+      "sha256": "ae1c1db0f27a3106f26937f1b2bd92ce08667125c9d4af1dff9478589f453c31"
+    },
+    {
+      "bytes": 28958,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0017-13.png",
+      "sha256": "469d03445d0e2208f73baf9be79e87700d0c01e92f0752b4e4deecaa4f620872"
+    },
+    {
+      "bytes": 13438,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0017-14.png",
+      "sha256": "8bb100874433d93cb896052143b7f3e83f184633a32d03db1f57e26765e4709a"
+    },
+    {
+      "bytes": 4647,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0019-05.png",
+      "sha256": "37f2b0abcccdab83c8f2146ac115190655d3b6e847e2df03613148d9a8880dbd"
+    },
+    {
+      "bytes": 41093,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0019-13.png",
+      "sha256": "a45275d3dcbbc3fc1cff881a3834143031e8c2e5732f0d5b2ddedd73d0330594"
+    },
+    {
+      "bytes": 674957,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0020-10.png",
+      "sha256": "1773424a789cae3549de9f5b30470e3e3861b3350feed5f226c2842194ec5c49"
+    },
+    {
+      "bytes": 3588,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0021-11.png",
+      "sha256": "eca8aa7a561af625cf7cf61a690212f96a2f206446fc3daa9394087d4263aecd"
+    },
+    {
+      "bytes": 3230,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0021-12.png",
+      "sha256": "364c10810d281f9d84b1795c0b585ad0623e6c935779558e8e72c234c8fbdd35"
+    },
+    {
+      "bytes": 18951,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0021-13.png",
+      "sha256": "91f49b9b87c8e437389ea6102813c480ed66f8a708abefb361a105de893fcce7"
+    },
+    {
+      "bytes": 19710,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0022-07.png",
+      "sha256": "a8114ea90a74db893061887a775281f2adc80b4c20f4205bfc950cd0506544d8"
+    },
+    {
+      "bytes": 3306,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0022-09.png",
+      "sha256": "faf2cfc9fdf8d2369e853995ddf34a6239d78fbb24de6508b1f626581f3b543c"
+    },
+    {
+      "bytes": 3382,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0022-10.png",
+      "sha256": "bc225d659735b9550988f32784d158a4e8599ac057533745541afd9ef132e8db"
+    },
+    {
+      "bytes": 2864,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0022-11.png",
+      "sha256": "5c457319e531078cb1fcc5f825e3c6b534bc43d83d5a3f79d26fe0f03e80e881"
+    },
+    {
+      "bytes": 33122,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0022-12.png",
+      "sha256": "982226a70e2a142b68674b55e43788c6df6dfbebd183489aa92dc64c7825558d"
+    },
+    {
+      "bytes": 658681,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0023-06.png",
+      "sha256": "ad023ab89bdb75a69950f731ee582527185b1c66901309a5ebd83c202085d399"
+    },
+    {
+      "bytes": 737443,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0023-12.png",
+      "sha256": "ed8885225e1eab0522cf47f3e58a3d836e239819f712eb3c9512f058d39390ce"
+    },
+    {
+      "bytes": 782006,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0024-02.png",
+      "sha256": "1c1b4462c4f2d4cb6cf3a92e8ad6df1bc445a229637cf1e8cebed5335c0ae364"
+    },
+    {
+      "bytes": 42587,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0025-13.png",
+      "sha256": "66dba1be4c0652fe9714931fbae49ce0857760004f4e9b4f91ab6d1a28940f7f"
+    },
+    {
+      "bytes": 31581,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0027-14.png",
+      "sha256": "4656cbb023a5fd076d104df22ad7805b3d4ef7bdd2dd683e73c9ccf8c39ea3d1"
+    },
+    {
+      "bytes": 24486,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0028-05.png",
+      "sha256": "d069083ed61a9bbe1b0dbd743d084e865d7e5e4db2fadfee01f80385fd2038a9"
+    },
+    {
+      "bytes": 38100,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0028-12.png",
+      "sha256": "e73ad57c5d5aebee99baf51436ce67dd2d054d65c67073871d28e2a9c5456fec"
+    },
+    {
+      "bytes": 38886,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0029-17.png",
+      "sha256": "3471c3938e4a37821f6120c37f7f87d0d5b54d90bbaedf8540ae378f8cf3f3d0"
+    },
+    {
+      "bytes": 39307,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0033-11.png",
+      "sha256": "6452057c61031a4ea8a180db4c4b3ab68c3915182f5d63de98fd7a6044f100d1"
+    },
+    {
+      "bytes": 32966,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0034-09.png",
+      "sha256": "64360ed1296abc0e365fa68cb7158313e9e99902e27f58d74e027d2fec42f5a8"
+    },
+    {
+      "bytes": 38354,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0035-09.png",
+      "sha256": "c775fd4c7471ac6a996df97f598d02ef3f4268fcd864d56a222e660e5a40a676"
+    },
+    {
+      "bytes": 33419,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0035-14.png",
+      "sha256": "14e59d52ca1a402f226569530670f4f676a16cac10bf9edbed75fde53db03c35"
+    },
+    {
+      "bytes": 38424,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0036-10.png",
+      "sha256": "f767fbce8b801c5156faf83f658c4c20dcead25dbd57decbbd2121f9a5fec810"
+    },
+    {
+      "bytes": 31637,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0036-15.png",
+      "sha256": "8c202d55f0411b805f8b25167580679e249aa11751cb9d18de70a305686b93c7"
+    },
+    {
+      "bytes": 32056,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0037-04.png",
+      "sha256": "b8ad3630131410074bbe4dc22bbe2473257fb829a3c3a1e2940022d1b57d36c4"
+    },
+    {
+      "bytes": 33134,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0037-05.png",
+      "sha256": "323c7cddeb0e381f77254985354c67c50fe566a063d4bd9fab7fa5740e38fac1"
+    },
+    {
+      "bytes": 221137,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0042-02.png",
+      "sha256": "b27c1191a229ecea3cc8530a6b72314cf7b1ae3eebc94dfd5d73f4ac4cdbe6c8"
+    },
+    {
+      "bytes": 101,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0043-01.png",
+      "sha256": "a62c12a797aaa2c9820c007c30a72050e3e33d0882b40c89853bf381485754ae"
+    },
+    {
+      "bytes": 33182,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0043-03.png",
+      "sha256": "833609b90fed726bf62aa09b5af2f7a3833d11a21ccef7983bd9244b2bc4726b"
+    },
+    {
+      "bytes": 316611,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0044-08.png",
+      "sha256": "7ad8804f7ac83388e9166e7e93ab5d9f01c421069ec6962f1134f30b041b7092"
+    },
+    {
+      "bytes": 225469,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0045-01.png",
+      "sha256": "fb5e214e2b84ebc29beae4e1a5c9462dc08d86dc813845ea030afe5d5751c9ac"
+    },
+    {
+      "bytes": 12203,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0046-08.png",
+      "sha256": "6a98f777b6786d00ac4b4fa6163084d66eca2455a88bd9a325b93d82054b8781"
+    },
+    {
+      "bytes": 91648,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0048-01.png",
+      "sha256": "51c844c358b32573e38f46404ec3558f87cf8c7198b1f489951b9c3670b91a7b"
+    },
+    {
+      "bytes": 17337,
+      "kind": "derived",
+      "path": "sources/primary/pdf-images/AI-2040.pdf-0059-03.png",
+      "sha256": "0956eb58d54848cbc0b9578c0e90aae78d210ef6b23390c7525272be576df844"
+    },
+    {
+      "bytes": 5726,
+      "kind": "derived",
+      "path": "sources/primary/site/about.md",
+      "sha256": "6aae95b70000bf0c0a59741d7078bcf5afc97e35c7e2f783d61cafd2dc4e5485"
+    },
+    {
+      "bytes": 64691,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanAPerspectives/insider_t0_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4db7b57257e09c9171a594d1bf32aae5596ad5cf64a948a7ba00eb4bf80f02e2",
+      "source_url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image1.png"
+    },
+    {
+      "bytes": 98809,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanAPerspectives/insider_t0_image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b816aa39d17e5f0e104b44a86915595716209c77bbd20e949c1993971cdffaaa",
+      "source_url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image2.png"
+    },
+    {
+      "bytes": 62883,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanAPerspectives/insider_t0_image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "21ebbce172b1328206cf55ff3a5bacb6f6753a8367211f32fc6c11e3e614ffc7",
+      "source_url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image3.png"
+    },
+    {
+      "bytes": 437347,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanAPerspectives/public_t0_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1ab3f4e89806dca8cfb612f1d58787a025791351f99cc8fba512717eabf3dcf8",
+      "source_url": "https://ai-2040.com/PlanAPerspectives/public_t0_image1.png"
+    },
+    {
+      "bytes": 85133,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t1_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3c7b63a166b366ae0ed367f88f840779dc94787bd2ccfb7874ead9a3b6bc6f41",
+      "source_url": "https://ai-2040.com/PlanATabs/t1_image1.png"
+    },
+    {
+      "bytes": 80410,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f945ca0eba34a3e78c73f8653a9240b827bb63896d1071d839890b6e2a1bcfcb",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image1.png"
+    },
+    {
+      "bytes": 2093911,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0c253c8df2d0ee5f4d8e35ca6cc4ddba6bb5969716e535cd3c6096d90493ac6a",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image2.png"
+    },
+    {
+      "bytes": 212454,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a9c99409e794ce152b556a5b4d83c9a31d125edce471879191d4971b04bb470c",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image3.png"
+    },
+    {
+      "bytes": 447969,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image4.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0c7616cd15a02097bc349440b42c18a379e3065b498325f1a338bd246c29bd03",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image4.png"
+    },
+    {
+      "bytes": 1509157,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image5.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d9eadee724fd9eb2eb0f38873ce7e4c9311b54a1d26268b1cd23bd1459f1a496",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image5.png"
+    },
+    {
+      "bytes": 882836,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image6.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2ceceb7014752ee1f874442abe99f56d088386d383b121da2067243a7c6f0fe6",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image6.png"
+    },
+    {
+      "bytes": 21596,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image7.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d4b5b204c5c123c677439d14076f731d0a1650cae336dc47390a8b8a54df3bd1",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image7.png"
+    },
+    {
+      "bytes": 208521,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image8.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4f4986bc4d6b3280e53c91042675a1be56b116d70a729c4eebfd5c4217ab42d9",
+      "source_url": "https://ai-2040.com/PlanATabs/t2_image8.png"
+    },
+    {
+      "bytes": 110587,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c1a242e3d47b235962deb05a242268e4866bb9be636c82cb064e474338a34def",
+      "source_url": "https://ai-2040.com/PlanATabs/t3_image1.png"
+    },
+    {
+      "bytes": 92669,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0e2b4f674e84e94e4ed179e9a054719601ae7fabafd1058266976060702807a8",
+      "source_url": "https://ai-2040.com/PlanATabs/t3_image2.png"
+    },
+    {
+      "bytes": 191910,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "62c46cdebff3ba56dd20160850cc5349b0b11f5cb5322046878d2b466ee7b631",
+      "source_url": "https://ai-2040.com/PlanATabs/t3_image3.png"
+    },
+    {
+      "bytes": 6410718,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image4.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0080bf3bb5e4d812d4def7dc4661eee9add243ec5940e564c0dfaf2212c1ad1a",
+      "source_url": "https://ai-2040.com/PlanATabs/t3_image4.png"
+    },
+    {
+      "bytes": 102779,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image5.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4c3b7802c947ce13a5d712fe6153c43f14ef7ee77a354a04f41c9b5d41a695db",
+      "source_url": "https://ai-2040.com/PlanATabs/t3_image5.png"
+    },
+    {
+      "bytes": 202064,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/PlanATabs/t4_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "fff4c9cc79311c9c47667534ad418862eb6bf21cb6742a67f0d6cb44ac513874",
+      "source_url": "https://ai-2040.com/PlanATabs/t4_image1.png"
+    },
+    {
+      "bytes": 2550,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/ai-futures-logo.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "63cea895b9f4614807c18d8e6e5065fc7f1e0e208698327ca72c1d5794657205",
+      "source_url": "https://ai-2040.com/ai-futures-logo.svg"
+    },
+    {
+      "bytes": 234484,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/aifm-ss.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "dedfdec347b472a739dfe32f38802049010f7c6249de2d2b67519838a83c17f1",
+      "source_url": "https://ai-2040.com/aifm-ss.png"
+    },
+    {
+      "bytes": 256563,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/capex.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "025de7318eb9ac313183a0f87d54c3070124ca2802e06ac9507a14a54414684f",
+      "source_url": "https://ai-2040.com/capex.png"
+    },
+    {
+      "bytes": 218925,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/economics-of-plan-a/longrungdp-nowatermark.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e39f269872a3505443f9c50f8380b758a40fe119ef4ff7fe6ffc28c8366d89d1",
+      "source_url": "https://ai-2040.com/economics-of-plan-a/longrungdp-nowatermark.png"
+    },
+    {
+      "bytes": 131720,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/epoch-robots.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "daf4b574d7ca3cd8252355d567d2164bfea29a51c5271e858fe48b818ad01417",
+      "source_url": "https://ai-2040.com/epoch-robots.png"
+    },
+    {
+      "bytes": 233029,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/hyperscaler-capex-trend.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "58d7622e1cb43bb296cb017fe70006f3da7951deb5c8a20fa0284862f990e53c",
+      "source_url": "https://ai-2040.com/hyperscaler-capex-trend.png"
+    },
+    {
+      "bytes": 493456,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/opengraph-plan-a.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6e5a1382ac029e3d42014d482946a74b637d2a78213c55f6980491aec6f4dea9",
+      "source_url": "https://ai-2040.com/opengraph-plan-a.jpg"
+    },
+    {
+      "bytes": 70157,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/ai-for-epistemics.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d49a67199ee6f185db9f4f9d67ec87878522f81de7704eb33dc3c7895b7ca690",
+      "source_url": "https://ai-2040.com/supplement-covers/ai-for-epistemics.png"
+    },
+    {
+      "bytes": 882,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/alignment-roadmap.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "813ebd9fec287c42c4e756ee9bdc2e925462bcffbfa3a035dd09269b7dffdb96",
+      "source_url": "https://ai-2040.com/supplement-covers/alignment-roadmap.svg"
+    },
+    {
+      "bytes": 78039,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/capability-scaling-strategy.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ce52e755596f78bf6edeb885384a9fbcfa9e503f9d9d5fb05ceacbd9a50edfa1",
+      "source_url": "https://ai-2040.com/supplement-covers/capability-scaling-strategy.png"
+    },
+    {
+      "bytes": 82619,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/comparing-possible-plans.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2034bbcb46f02fcad8bc7e733d7a44d01465781f649c0ccfee5a075e2e0fbefb",
+      "source_url": "https://ai-2040.com/supplement-covers/comparing-possible-plans.png"
+    },
+    {
+      "bytes": 36228,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/compute-supplement.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4e04d99992a5040171eb22f401aea32ec98be07ec7da89b72c0b43913bbc7b8b",
+      "source_url": "https://ai-2040.com/supplement-covers/compute-supplement.png"
+    },
+    {
+      "bytes": 113882,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/covert-ai-projects.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3fc6dddf5949f37ca2bef252ad576d04579f93b5672ebecc724dba05ddfe6f16",
+      "source_url": "https://ai-2040.com/supplement-covers/covert-ai-projects.png"
+    },
+    {
+      "bytes": 62026,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/deal-decline.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1e2cdf117d15327771613868160077596a609321d3e8ce90b76d9c769909e359",
+      "source_url": "https://ai-2040.com/supplement-covers/deal-decline.png"
+    },
+    {
+      "bytes": 940,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/econ-explorer.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f02776c71b48ccfb001e5415bb58b3591699e0a248580813e48def478daf6183",
+      "source_url": "https://ai-2040.com/supplement-covers/econ-explorer.svg"
+    },
+    {
+      "bytes": 82994,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/economics-of-plan-a.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "9672db7fbc0f55dbf704437a8e0cc8742d622e1b10283beb53f1cdf10cf41cab",
+      "source_url": "https://ai-2040.com/supplement-covers/economics-of-plan-a.png"
+    },
+    {
+      "bytes": 1131,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/how-plan-a-solves-our-5-biggest-problems.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7daafa9711de135680551d66e8505c3820df1d43c6052c9196f93c5b7e0b2215",
+      "source_url": "https://ai-2040.com/supplement-covers/how-plan-a-solves-our-5-biggest-problems.svg"
+    },
+    {
+      "bytes": 1756,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/plan-a-assumptions.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c56ef97272c26db620ea135ae7af9f7620b9738126f43662bac30d107cbd7e7a",
+      "source_url": "https://ai-2040.com/supplement-covers/plan-a-assumptions.svg"
+    },
+    {
+      "bytes": 45531,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/security-in-plan-a.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e28df51818a8e16bb2835bdf6a3a8e81ff6487f0f8c16925c91d49672ec8b691",
+      "source_url": "https://ai-2040.com/supplement-covers/security-in-plan-a.png"
+    },
+    {
+      "bytes": 1033,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/space-governance-plan.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c25ee2ed401e1a526204c56a02d7cae8f8e68505bed9442d5c5b7f1321fe8099",
+      "source_url": "https://ai-2040.com/supplement-covers/space-governance-plan.svg"
+    },
+    {
+      "bytes": 1684,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/takeoff-supplement.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f88a6fee5597544ac1b34b34d06cea3b6b7f621c4ee839a3bfaab29793ee53f9",
+      "source_url": "https://ai-2040.com/supplement-covers/takeoff-supplement.svg"
+    },
+    {
+      "bytes": 191798,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/transparency-plan.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "cc01ee0aefef7995eb1931d3bde5ac69e2e1384c0d29bb73e932a54dc7b619b1",
+      "source_url": "https://ai-2040.com/supplement-covers/transparency-plan.png"
+    },
+    {
+      "bytes": 69279,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplement-covers/verification-plan.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "eacb2e7f8f6bae232e14f20ddfe633373c1b79fb13fb48ec9ea60315f5abd3e0",
+      "source_url": "https://ai-2040.com/supplement-covers/verification-plan.png"
+    },
+    {
+      "bytes": 292052,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/alignment-roadmap/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "005f4db0c41b635d32c4e68d7c610a8db5bce0df5165bb26e59b18ebd233c5ba",
+      "source_url": "https://ai-2040.com/supplements/alignment-roadmap/image1.png"
+    },
+    {
+      "bytes": 64847,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/alignment-roadmap/image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "719a20a03644c3328c5c90b455277286d3dc5e78bd2cff5c888a30c44da395b1",
+      "source_url": "https://ai-2040.com/supplements/alignment-roadmap/image2.png"
+    },
+    {
+      "bytes": 45957,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/alignment-roadmap/image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "06eed3ceade6d305749fdbc30624bd859eb54fd2fa1c261ec4e01f437ed088ec",
+      "source_url": "https://ai-2040.com/supplements/alignment-roadmap/image3.png"
+    },
+    {
+      "bytes": 4226499,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f3982d0c64158171e3a44527c0b1f2c061a74946c09e9866775b3baebdbd5fba",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image1.png"
+    },
+    {
+      "bytes": 256764,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "99ff67bbccf1e2fef4266e5a3dd73bc42a00b39554300a970489f1deb81519c2",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image2.png"
+    },
+    {
+      "bytes": 332803,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b79a86e49ee955079b9d6c0d292d6414f1b6eb127f5029a4ff279eacb6a5699c",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image3.png"
+    },
+    {
+      "bytes": 185551,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image4.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "24a82a3cf4b1f01236205a43ac9ac5f610e632750e0c8f1c05072e93a35079ec",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image4.png"
+    },
+    {
+      "bytes": 3130241,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image5.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e2d9d4dc14f46c71bc90b90482e4bc426792cf980f568c2e110c4b25b9d31e30",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image5.png"
+    },
+    {
+      "bytes": 293818,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image6.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "87c3e04c787b737b682a46789dfdd8fb1a4151bcbd6f9b8159c62946930332a9",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image6.png"
+    },
+    {
+      "bytes": 211370,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image7.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b8e3e59e188b22d2f3b4dfbc3321b27376df6f2c753baf8f6947179902da5ad9",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image7.png"
+    },
+    {
+      "bytes": 158561,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image8.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "bd20408d8df9842e4479593befed1b5a176b0fb9e630e517aee922b8771cf040",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects/image8.png"
+    },
+    {
+      "bytes": 117975,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/supplements/faq/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "55d22072954ccb4368f9d4609f2bbbda1626ce44653bb109d455bd576a682585",
+      "source_url": "https://ai-2040.com/supplements/faq/image1.png"
+    },
+    {
+      "bytes": 253282,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f3dadd7b1536f306a792237c5755d4168d8b25ee9678dd4b0e834ec44926331a",
+      "source_url": "https://ai-2040.com/verification-plan/image1.png"
+    },
+    {
+      "bytes": 221576,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image11.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "681a9186680ef087d7a6efc5021fea9e8245985f690cd47ecb72f72568d717e6",
+      "source_url": "https://ai-2040.com/verification-plan/image11.png"
+    },
+    {
+      "bytes": 270978,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image13.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "650659d2d717326e37939ac4b1f4fbd9db6d221453c334bd2c4f6d061afdf1d1",
+      "source_url": "https://ai-2040.com/verification-plan/image13.png"
+    },
+    {
+      "bytes": 254337,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4b067abc1f79b5878a2aa661a1e80c6e084453f4fbda359b7780489a3e8d6ddd",
+      "source_url": "https://ai-2040.com/verification-plan/image3.png"
+    },
+    {
+      "bytes": 188309,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image6.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "84dcfa4e9a30db98c0a8fe96b4b6f087a168118f6eedcdbeb83b596f9ba46d1e",
+      "source_url": "https://ai-2040.com/verification-plan/image6.png"
+    },
+    {
+      "bytes": 265547,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image8.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "84c6933af989c6606cdfbb3c4b192c91c478e8c31715717f0a866744bdcb610b",
+      "source_url": "https://ai-2040.com/verification-plan/image8.png"
+    },
+    {
+      "bytes": 129687,
+      "kind": "fetched",
+      "path": "sources/primary/site/assets/verification-plan/image9.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e63a0b52bc894fef2513980be179f2a3202d6d71dd5ff9eb08b5194610eeff46",
+      "source_url": "https://ai-2040.com/verification-plan/image9.png"
+    },
+    {
+      "bytes": 533,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/external-dependencies.json",
+      "sha256": "1ba61f50b3f300b0800ed96170ff38aa8fead2a0292f5350883720c5b24a6fee"
+    },
+    {
+      "bytes": 81202,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-explanation.md",
+      "sha256": "65957540ef00e721a53409fcc7d0e7cb429fa06686249c61e83c8bce62ffa934"
+    },
+    {
+      "bytes": 20209,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0005-06.png",
+      "sha256": "3901e22bdb82dcb44398c86bc98d8454a299977321a4a494c39e15b3e5b795f6"
+    },
+    {
+      "bytes": 8625,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0007-03.png",
+      "sha256": "696e3c8f9970871f39dd4743b532757ff697849d5f50f0219b419b307cf403ab"
+    },
+    {
+      "bytes": 9153,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0007-05.png",
+      "sha256": "356ca5df48043618ef4e0d04d9886258daf570f8e9a8899f68c7a1cd8d0d2cbd"
+    },
+    {
+      "bytes": 7443,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0010-06.png",
+      "sha256": "c1ffcb0e1da8545d4ff687bf74fb4da927682e716412a481721dd19cdb563cad"
+    },
+    {
+      "bytes": 7892,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0011-02.png",
+      "sha256": "b9319d596721c89a7b8977321e297281a0e6a6c24f47e6aad3ba557bfed346cc"
+    },
+    {
+      "bytes": 11433,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0015-02.png",
+      "sha256": "792f820fce7c8d3f1ae5b7a9488604820bf50eba2dfeb2fdd6ef76d133be2c09"
+    },
+    {
+      "bytes": 987,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0015-03.png",
+      "sha256": "8575f3ecfe0e16282a3750687371987d69aab65a2262b96055f5a02d24fc0614"
+    },
+    {
+      "bytes": 113675,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0017-02.png",
+      "sha256": "6287dc0fb5e88de26594affecfd1d4e443f559366c4382af654d09351b61e994"
+    },
+    {
+      "bytes": 112257,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0021-02.png",
+      "sha256": "cf528b76dc87a2965f1ff34445ebb0bc69abfb44a1a7c9bb3acb9719df06ba0c"
+    },
+    {
+      "bytes": 14158,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0021-04.png",
+      "sha256": "cacc548a36a2ca08d8c34153dfe727bbc658286065f972e780608a398c35d6cc"
+    },
+    {
+      "bytes": 5829,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup-images/writeup.pdf-0021-05.png",
+      "sha256": "ed470545d47ccadce923aee1b3bdb74975753607712d791fa7cc4522d9b8c529"
+    },
+    {
+      "bytes": 100376,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/model-writeup.md",
+      "sha256": "210f59edbb7d2fa22311ad2697acc2de83931b629d8d6daadff6a4da7600abba"
+    },
+    {
+      "bytes": 2550,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/ai-futures-logo.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "63cea895b9f4614807c18d8e6e5065fc7f1e0e208698327ca72c1d5794657205",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/ai-futures-logo.svg"
+    },
+    {
+      "bytes": 43815,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/app.css",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "47c0b6dca9291fbafa28cfdc55765aab1c68ef22cea38cbf6ee232b20e10ca6f",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/app.css?v=2"
+    },
+    {
+      "bytes": 331570,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/app.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3e96df6a5936977de7af1d2de5fe633ce563ec0062b8fa182cf33d74c0d78c1f",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/app.js?v=15"
+    },
+    {
+      "bytes": 67864,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/GeistMonoVF.woff",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e8b65928f551b17e3d67c3f709721b952c39842d14b00701f9232057fde73608",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/fonts/GeistMonoVF.woff"
+    },
+    {
+      "bytes": 45364,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/et-book/et-book-bold-line-figures.woff",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ea6efd96090dc2d0be0a826d1f2b79b07ca9af21f6483f2f96694b761d669ddc",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-bold-line-figures.woff"
+    },
+    {
+      "bytes": 41608,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/et-book/et-book-italic.woff2",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "35b4cab7182152628b682e553e652f0f659f3a863e601c53761a906cabde00c6",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-italic.woff2"
+    },
+    {
+      "bytes": 44016,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/et-book/et-book-roman-line-figures.woff",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "be0f2c061cd8c57b38b5edd8c03dac72ca7d87fb5c3f7f5c32ed72dede39a601",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-roman-line-figures.woff"
+    },
+    {
+      "bytes": 23524,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/assets/supplement-theme.css",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f587ce63eaf4dccdcc930a6f6387c93dd6aa86a9ca2ebf242d154d9133f6d9ab",
+      "source_url": "https://ai-2040.com/econ-explorer/assets/supplement-theme.css?v=2"
+    },
+    {
+      "bytes": 6235,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/aiCounterfactualChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d300bd801ad7e23eb078b3b270628d79c70865ba189954e778124bf5e6180600",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/aiCounterfactualChart.js"
+    },
+    {
+      "bytes": 2661,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/aiPriceVsCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1624ce3885a663c45486335460a27a307a797c29bba0872aec62a0c494d6b9b5",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/aiPriceVsCostChart.js"
+    },
+    {
+      "bytes": 4910,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/aiScarcityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5d9c917cc677fdd052e004d68cc2001007752b8769362bd7d95ac37d681baeb3",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/aiScarcityChart.js"
+    },
+    {
+      "bytes": 3219,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/aiSurplusDecompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "522c8b1191bb88b1ab59f5370301b0e32a224011daf8d9b1048e397d3a7725fc",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/aiSurplusDecompChart.js"
+    },
+    {
+      "bytes": 1079,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/capitalChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6c45eded1633b40bc73f966f9184bab732606ebd39628bf86004359296ebed29",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/capitalChart.js"
+    },
+    {
+      "bytes": 4552,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/consumerBudgetChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "41a011a3ada69ec97e0307a8512cc85ac218f98b3dba7d8d6574e676929ce56b",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/consumerBudgetChart.js"
+    },
+    {
+      "bytes": 28626,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/createCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "17025f543540eafffffa8be12f06edfffb628b3d45e399432f95cfbf6c0d0547",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/createCharts.js"
+    },
+    {
+      "bytes": 2869,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/createDistributionCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d310d214f43340e8912f58ae3a0a9c159f20f55f65f3d5ef194c04b8a573b7e8",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/createDistributionCharts.js"
+    },
+    {
+      "bytes": 2587,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/creditPricing.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8e853b71f9331126bdede2924f2f4740a68be3b6cb064bd7537e10626ffc04f9",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/creditPricing.js?v=2"
+    },
+    {
+      "bytes": 2684,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/creditPricingChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c86a09671f30470ee11b34ac0d81ddfeae94e5f321b4c22ccfe2544a09d1a10f",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/creditPricingChart.js?v=2"
+    },
+    {
+      "bytes": 1338,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/debtToGdpChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "22e15225bba5ef8142541daf88c8657a0b859390799ccd926c2c07d082e0b6b2",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/debtToGdpChart.js"
+    },
+    {
+      "bytes": 5946,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/doublingTimeChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8439536efae372148c7514b88c61db783198db4a04168d0cb6638df6cf382ba7",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/doublingTimeChart.js"
+    },
+    {
+      "bytes": 1893,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/ellChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f15072dabcde645baba7694dcb87d6a434dfa5b01ea3fdcad5a0c656229b32b8",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/ellChart.js"
+    },
+    {
+      "bytes": 2922,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "527d4f5e61461a601297973cb09eb424e8d73a8c71003e6f15f9ed9c02870372",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyChart.js?v=2"
+    },
+    {
+      "bytes": 16716,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyCosts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f0f7a5162357cc3d9727299aec8fe8486eeda26c771c35f7d277a5e75a4957db",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyCosts.js?v=12"
+    },
+    {
+      "bytes": 12693,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyHelpers.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5f7aea5cf78a10f5d12589c3a179d1655ba3ed551c8ea09453748b0a73591e03",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyHelpers.js?v=2"
+    },
+    {
+      "bytes": 2245,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyIntensityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "520c0b9382a868f77584ddba0c0b685e2802f1c6137f2e0c587b0c07c9c7b321",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyIntensityChart.js?v=2"
+    },
+    {
+      "bytes": 5598,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyInvestmentChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "760783a7b8c86e6df80c1126ba82769a9ac8fff64d89bf965c2768d686c3b261",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyInvestmentChart.js?v=1"
+    },
+    {
+      "bytes": 1524,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyLCOEChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0a1580e5e929b6ceca1139a58a16eb95d9f5ee0be91699e12799ec1af592d7b0",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyLCOEChart.js?v=4"
+    },
+    {
+      "bytes": 12909,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyMixChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "83572480e691bfdf1b8708a4943b2005c969f682ae5430335e316897512c2f1f",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyMixChart.js?v=5"
+    },
+    {
+      "bytes": 1364,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyOpcostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b303d5cc240bd4e2f4f83a108874ae4db9592ebbc3425fa297353159c1e31ddc",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyOpcostChart.js?v=1"
+    },
+    {
+      "bytes": 4364,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/energyTotalCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "17b9f5a1a962d0f0b8623efca675206ea66fddba8d383886ef8d094436a76102",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/energyTotalCostChart.js?v=8"
+    },
+    {
+      "bytes": 3599,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/factorIncomeChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4de48f42584738d7111a4c183cac55efa70a0bd0978fab0a865bd6669a8e564d",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/factorIncomeChart.js"
+    },
+    {
+      "bytes": 678,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/giniChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8ac77a316246c2fe3be6d1982295c79a5d7d5303f42700464aabd1b4acdb1214",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/giniChart.js"
+    },
+    {
+      "bytes": 1532,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/gwpBreakdownChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "03df725068b368b9f3ed2448cbdc1ac802df4e030628cc9ee9f37c7d50d025d7",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/gwpBreakdownChart.js"
+    },
+    {
+      "bytes": 7411,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/impliedChainInvestmentCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "26be499bc3b3173d5e6d5a87f4dea3493d8e3a777daba1b8b4a563448b051854",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/impliedChainInvestmentCharts.js"
+    },
+    {
+      "bytes": 2184,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/incomeCompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "46d27808b57008349392163ad1032421d846103020225cafb05f64a4cc2ac7ba",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/incomeCompChart.js"
+    },
+    {
+      "bytes": 702,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/incomeDistChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "9cc1a8621efba152f34d8f80eb8f490790938bd1606bad878d1061ced60fe935",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/incomeDistChart.js"
+    },
+    {
+      "bytes": 1042,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/inputFactorsChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "735f0020335e95f8559d98d5c5a59277d1d37f788da3564cfeb60c87eaadf1de",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/inputFactorsChart.js"
+    },
+    {
+      "bytes": 1087,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/interestChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e72e6ef8ea6359820fc69a3dc3d9d0b96c09a547cc2017d50c0a3793809cc4ea",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/interestChart.js"
+    },
+    {
+      "bytes": 4992,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/investmentSplitChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "fba0944a6daf9d84517b919f70f63fd8dea4c39784d81221c368280aa59ae710",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/investmentSplitChart.js"
+    },
+    {
+      "bytes": 4108,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/laborChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7c41307e5009ee5f4f6801b7e1821df39e505c644065c1be1edcf2f7765582fc",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/laborChart.js"
+    },
+    {
+      "bytes": 905,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/laborProductivityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a143f444cd2b3a18dfca8cfdc4bf9a41b6787c500cb53e5c17db788c04a47e33",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/laborProductivityChart.js"
+    },
+    {
+      "bytes": 2051,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/landIncomeShareChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e14e3d0b284102eca0fab5fc4aa01a54ba64cdc50ed1e7df13a6e71d2b127871",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/landIncomeShareChart.js"
+    },
+    {
+      "bytes": 668,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/landRentChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "159c8d6b1f7db4a2e2e05d39f242e5120018192d808ff24be9b75c9f180b4068",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/landRentChart.js"
+    },
+    {
+      "bytes": 1212,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/landUseShareChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "235d2b95a9dcacc8e39c227ca201bae78b1980b464dae71e5209c4136dd6855e",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/landUseShareChart.js"
+    },
+    {
+      "bytes": 1334,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/markupEvolutionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ab89d70e3d79481cf1f17cb05fd705dcfd3521c03b60c35ae485b9abe0bdd783",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/markupEvolutionChart.js"
+    },
+    {
+      "bytes": 13423,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/mcEvolutionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "9d04d610087bb0b85df5415a1d23d5fe8385450736b19584737ca5498e1d2647",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/mcEvolutionChart.js"
+    },
+    {
+      "bytes": 2136,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/muChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c3768b681a8391effacb2135702b5759a266970694d2f8071bbe1ca78d184a3a",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/muChart.js"
+    },
+    {
+      "bytes": 807,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/netWorthChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8a9d33a503cd43cb9dc5a30cdab2b52c3b3e08ecd5186d94f8d2744c06d8a196",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/netWorthChart.js"
+    },
+    {
+      "bytes": 4129,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/outputChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8e6e87c41ba717e043074f61bb3cb70893dc5c3718531f26249eaddd94026c57",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/outputChart.js"
+    },
+    {
+      "bytes": 5237,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/outputOverviewCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ec8664f9312100882bcdb856fa1783373f2fbf504dd119e56f677f1cc04bfa85",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/outputOverviewCharts.js"
+    },
+    {
+      "bytes": 1860,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/permitCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "97c204a61a61ae560e263705d1845fc8f7902b7768f4cc27c058346ed64af79b",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/permitCostChart.js"
+    },
+    {
+      "bytes": 1161,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/permitPriceChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d037a3aa7bebb2224af5f6346a76ecf526fad4f5e8af707abdf52998ec7afa5f",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/permitPriceChart.js"
+    },
+    {
+      "bytes": 2204,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/permitRevenueChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d3e51b8423b58cde3518e42d06f577c80f16fa851766e9b1e618a1092dbbe32b",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/permitRevenueChart.js"
+    },
+    {
+      "bytes": 4454,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/realConsumptionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3fbabaa22102a00e2ed6ce4db70eca55b292415cb78912bd98744e2632594f45",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/realConsumptionChart.js"
+    },
+    {
+      "bytes": 2447,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/rentalCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ccb4e593f7de15d701ea9f3fa1ee9df439f28a4b720b0bc1d4873cb5410efb7e",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/rentalCostChart.js"
+    },
+    {
+      "bytes": 5478,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/robotCounterfactualChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2f3b688ae880bf39f3de15467b9238a36baba0e151d7d66fc344c515b5ac47af",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/robotCounterfactualChart.js"
+    },
+    {
+      "bytes": 1276,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/robotPriceVsCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a1ae32dd4deac0e204aa20d09d75b8271de442aec536d2e773bdb69537b765b7",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/robotPriceVsCostChart.js"
+    },
+    {
+      "bytes": 4958,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/robotScarcityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1f6d7ecc5aed7a95f26c81074437db532c9fad36d45c7174796bcab6e79c5f79",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/robotScarcityChart.js"
+    },
+    {
+      "bytes": 3265,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/robotSurplusDecompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "63ecba8cbdffdb86ac09ad0c30a0108a0f5f2079286a94b3f470ebb7c97039b6",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/robotSurplusDecompChart.js"
+    },
+    {
+      "bytes": 963,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/sectorPriceChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "055b09b379290a48720c8dc5a49f93858b27d6602aabb5bf3ff463beff96ad03",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/sectorPriceChart.js"
+    },
+    {
+      "bytes": 4199,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/surplusDecompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e4aef4fa684b02904ef6ba5612f8dfec4e2dea75aba374b0d2ccfb33cb6512dc",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/surplusDecompChart.js"
+    },
+    {
+      "bytes": 2415,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/surplusSplitChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7df796eed56391a1858efbd23cfc74daf73cdddf574e9deeee9121fa355db2da",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/surplusSplitChart.js"
+    },
+    {
+      "bytes": 5314,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/taxRevenueChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "be109c7b18782216509b0dcbd0e3ccb3dccf0ba196febebcf5fed36ff0877614",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/taxRevenueChart.js"
+    },
+    {
+      "bytes": 845,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/tfpByRegionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "87946b6b02e6970835b43792efe3ec7a7e9f45a2bb789296104dce5951c73557",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/tfpByRegionChart.js"
+    },
+    {
+      "bytes": 18563,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/theme.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "704e32c071f79497fa602c228b7ad051db07b40487b916b78226c3dcea5b24be",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/theme.js"
+    },
+    {
+      "bytes": 3796,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/totalSurplusChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0321b634627469818e02e243d199529f3943286bba2a319484af44985063649e",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/totalSurplusChart.js"
+    },
+    {
+      "bytes": 11727,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/ubiTransferChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5db75c314ea0be61de67866730b31b3f46cbab9bf5c6cb8808e1da96cb21ba82",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/ubiTransferChart.js"
+    },
+    {
+      "bytes": 584,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/wageIncomeChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ec28f426e43260ba49930d8e2add57039b1b3fe67430b8b24924a473617fe555",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/wageIncomeChart.js"
+    },
+    {
+      "bytes": 1171,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/charts/wagesChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2c9da416b0ddf7df254010baeb0d92d366913873181b1ad8ec5fc60415dbd47e",
+      "source_url": "https://ai-2040.com/econ-explorer/charts/wagesChart.js"
+    },
+    {
+      "bytes": 2500,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/copies-speed-labor.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "743bdca191a2808c7193ba1de4b334c6b97857af044689ccc1d9cae45607544d",
+      "source_url": "https://ai-2040.com/econ-explorer/copies-speed-labor.js?v=4"
+    },
+    {
+      "bytes": 1128,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/default_scenario.csv",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "566c276cdd00adcb8a3031fbeea5be537dbe435a0329e4b680e3f0f3b2b95347",
+      "source_url": "https://ai-2040.com/econ-explorer/default_scenario.csv"
+    },
+    {
+      "bytes": 432904,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/index.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6a8602a703ecf22e6a7fd29f5c7bb68cd2f1c6bb129184de06f37139375c398b",
+      "source_url": "https://ai-2040.com/econ-explorer/world"
+    },
+    {
+      "bytes": 9970,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/ces.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e1d65a78da41ceec9ab3a474f8aa6b6c96347a42f930dc90de8f88a9944f8c47",
+      "source_url": "https://ai-2040.com/econ-explorer/model/ces.js"
+    },
+    {
+      "bytes": 4862,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/constants.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7a95b96e3e70227e85a977db24f0bb60edbd716e9c377f6b686d6036940d328d",
+      "source_url": "https://ai-2040.com/econ-explorer/model/constants.js"
+    },
+    {
+      "bytes": 69165,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/costSide.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "cc61211fea96ab4da8d5ea3de65bd9c32132a1b3a2ac67cc0a92f5552a6468ff",
+      "source_url": "https://ai-2040.com/econ-explorer/model/costSide.js"
+    },
+    {
+      "bytes": 26487,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/distribution.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "97a0432fb9bc8139cd5bea9ba93df978fe17900ee26c87e12bbaa1fbd6ba30a4",
+      "source_url": "https://ai-2040.com/econ-explorer/model/distribution.js"
+    },
+    {
+      "bytes": 12337,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/interpolation.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7eb855b6863cb58d83d0c8a41e14bcc4cf42db44f05773bd087011d4f81ccce0",
+      "source_url": "https://ai-2040.com/econ-explorer/model/interpolation.js"
+    },
+    {
+      "bytes": 12060,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/labor.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7696a6ac73a206716f3ffed9ab7b07b99a5bc083bef46bcc9628dc524fe32c04",
+      "source_url": "https://ai-2040.com/econ-explorer/model/labor.js"
+    },
+    {
+      "bytes": 7454,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/land.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f4e0c1dcf9728d1cadda6814cef1bebb77602935c6d532570a56bf6918498a94",
+      "source_url": "https://ai-2040.com/econ-explorer/model/land.js"
+    },
+    {
+      "bytes": 4804,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/production.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1e42b0cd7ba6efa8cccb8b895259aa5bcd89c35310f452765739d97bff89df30",
+      "source_url": "https://ai-2040.com/econ-explorer/model/production.js"
+    },
+    {
+      "bytes": 3872,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/sectorPrices.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2139ab5f0c504e6b0f6f8a3bb0a670a0433441ecc75409aebdbf36faea231795",
+      "source_url": "https://ai-2040.com/econ-explorer/model/sectorPrices.js"
+    },
+    {
+      "bytes": 17324,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/model/solvers.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5f6e2f0c50ac1460660735e6a5102adf02b52d5202d36de475b162684138dad7",
+      "source_url": "https://ai-2040.com/econ-explorer/model/solvers.js"
+    },
+    {
+      "bytes": 4017,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/params/params_china.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "32057bfb117ef30ef6e5d954a3bc3540665d017fe47c75311e830ba0032c0e17",
+      "source_url": "https://ai-2040.com/econ-explorer/params/params_china.js"
+    },
+    {
+      "bytes": 4175,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/params/params_us.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "255fc7ec6b29daa3f5199c42bfdffdb605bdeafe9dbd02737f3da64a511efb80",
+      "source_url": "https://ai-2040.com/econ-explorer/params/params_us.js"
+    },
+    {
+      "bytes": 4088,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/params/params_world.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "102fb160f19646230876d5e3816b7d7d802ad1e9741e9a6e0e7d687b0f176c09",
+      "source_url": "https://ai-2040.com/econ-explorer/params/params_world.js"
+    },
+    {
+      "bytes": 18679,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/src/ai-tab.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "bd05e00ef4e09231e2a639ab2c962e8cb1d7a5f955f5da6556bccd4c72ea321d",
+      "source_url": "https://ai-2040.com/econ-explorer/src/ai-tab.js?v=10"
+    },
+    {
+      "bytes": 38630,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/src/curve-widget.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "eb4ae93b4e74b686a38f5d6f655e5a7c7912a507a0d54f6185d019e2fd0a7cbb",
+      "source_url": "https://ai-2040.com/econ-explorer/src/curve-widget.js?v=3"
+    },
+    {
+      "bytes": 83135,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/src/robotics.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "40c2692f3fddc813efd4c5095bf4159f6e9b6a1a0ca0a2f0fbe9449088f4266c",
+      "source_url": "https://ai-2040.com/econ-explorer/src/robotics.js?v=2"
+    },
+    {
+      "bytes": 13698,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/ui/keypointCurve.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e1bd8740b2a173ce554561a1f30c9f8eb208a138192e43828aecb0605bcdb658",
+      "source_url": "https://ai-2040.com/econ-explorer/ui/keypointCurve.js"
+    },
+    {
+      "bytes": 567709,
+      "kind": "fetched",
+      "path": "sources/primary/site/economic-model/raw/writeup.pdf",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "37bc634b5205614f9a1832ad392f2d2e4a1dd55f3dcd44af2b4a8b97dbc332d6",
+      "source_url": "https://ai-2040.com/econ-explorer/writeup.pdf"
+    },
+    {
+      "bytes": 806,
+      "kind": "derived",
+      "path": "sources/primary/site/economic-model/runtime-dependencies.json",
+      "sha256": "7558f2535716fe97396a050f654b595ffac9d1cb360a042be399d53381b17b60"
+    },
+    {
+      "bytes": 83335,
+      "kind": "derived",
+      "path": "sources/primary/site/footnotes.md",
+      "sha256": "2fd97f59bf298a2a7c3590a2a9d09bcb866a5408a70a1305542d07e75933d0e1"
+    },
+    {
+      "bytes": 254172,
+      "kind": "derived",
+      "path": "sources/primary/site/main.md",
+      "sha256": "3b766e4eb1b1cb627a41d5eaaa176b85ca6378482534e6c4357f4389f9f26ecb"
+    },
+    {
+      "bytes": 70896,
+      "kind": "derived",
+      "path": "sources/primary/site/perspectives/insider.md",
+      "sha256": "83b36553820cd2c829adac891edeb1d1b0fbef849b195364bf167e3a2935cc63"
+    },
+    {
+      "bytes": 47684,
+      "kind": "derived",
+      "path": "sources/primary/site/perspectives/public.md",
+      "sha256": "4aa3654f29d1c5408729b3154dbcffb811f73340e1ffc26e4577506757db54f3"
+    },
+    {
+      "bytes": 12761,
+      "kind": "derived",
+      "path": "sources/primary/site/plans/plan-b.md",
+      "sha256": "f329f0a5ea94b311875b3b921c9dd8b8f6a89136cd4116108a62cb55e0816f22"
+    },
+    {
+      "bytes": 9016,
+      "kind": "derived",
+      "path": "sources/primary/site/plans/plan-c.md",
+      "sha256": "276ccd9fa27ce9336ff4b36c09f6b08268572bcdc1d3697a011c04ba8bba99e8"
+    },
+    {
+      "bytes": 4047,
+      "kind": "derived",
+      "path": "sources/primary/site/plans/plan-d.md",
+      "sha256": "2e31810b98552b536a289b5665693dda2a5fd2ccb58ee8a634c7adf9b3aeecf6"
+    },
+    {
+      "bytes": 14660,
+      "kind": "derived",
+      "path": "sources/primary/site/plans/plan-s.md",
+      "sha256": "fd54485b6457d44824841a9e1ea55efc6fc0d29b121c04ab7892862f003a385e"
+    },
+    {
+      "bytes": 8353,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/branch-map.json",
+      "sha256": "dc00c3f85998316220a4c5dab0e2d5e0836622a656258c64b3673ba8ce070637"
+    },
+    {
+      "bytes": 16737,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/2027-the-writing-on-the-wall.md",
+      "sha256": "127e9c1da053cf7a815214d0d78e60f071f596ac2189696335b0eb47f02b4210"
+    },
+    {
+      "bytes": 20442,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2029-choose-a-path.md",
+      "sha256": "6db6db14abbb6178eb59621f71228059ee39b486309fe9373b8d201b65f214cd"
+    },
+    {
+      "bytes": 20517,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2030-plan-a-is-established.md",
+      "sha256": "6b95d620095de8e54a5adbe37301b5eb894a0e88ca3713320aeaf8dea49b97f4"
+    },
+    {
+      "bytes": 15810,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2031-safety-cases.md",
+      "sha256": "f0d454c893ba531c8d89fd2341571cde503555417e609724ba898fd56a899647"
+    },
+    {
+      "bytes": 11817,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2032-controlled-explosive-growth.md",
+      "sha256": "318b2f3e7692bedf88c8634a1ae17597f53cd05fdd501529aec8c8ac57d7f9b8"
+    },
+    {
+      "bytes": 12634,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2033-the-citizen-s-dividend.md",
+      "sha256": "8af41c99e4bef8693ca28daecd04888a1ea33c17797d2376a9ac14c7aec2dbdc"
+    },
+    {
+      "bytes": 15989,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2034-mutually-assured-compute-destruction.md",
+      "sha256": "b90b6de3dcc41450d63042dcef98bbfece1ed51dcd487ffabffb98fc129994f8"
+    },
+    {
+      "bytes": 11812,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2035-pause-at-top-expert-ai.md",
+      "sha256": "5f9c3d841f780a9c29e46ae83ea1db08b97d9f7cfdfdcb79c615f4f7ebb1c9e2"
+    },
+    {
+      "bytes": 8406,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2036-life-after-work.md",
+      "sha256": "bdb92d035b32dcc91a3e626aa0a5ce683f6d318358251afaabecec49dc46fcbe"
+    },
+    {
+      "bytes": 6043,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2037-the-apocalyptic-arrival-of-truth-on-earth.md",
+      "sha256": "053f352ccd20de4991515d960a9439c4fe736642d1925482b0e23efdda59a8df"
+    },
+    {
+      "bytes": 5506,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2038-ai-alignment-is-now-a-science.md",
+      "sha256": "7115e0b29e32eac5add68ad9de52c84b4fed3ef5826ee0456bbccd897d52a148"
+    },
+    {
+      "bytes": 9732,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2039-beginning-to-trust-ais.md",
+      "sha256": "cdb19e809a5b8b85ae35d6cb8332233dbb850f4863050e9993caff4e5ee7442f"
+    },
+    {
+      "bytes": 6388,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--2040-passing-the-torch-to-ais.md",
+      "sha256": "d3e334218355b737f9454e3a8d3f8e1fca2b81173aada8e2b9b95a57df745cae"
+    },
+    {
+      "bytes": 14570,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--epilogue-life-after-asi.md",
+      "sha256": "b6449ec76e28debae8ab68ef90e5ce1c5e975256f4e7d42bb81ea84a6ac5ed84"
+    },
+    {
+      "bytes": 83377,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--footnotes.md",
+      "sha256": "8835491679b311efe33c827668096ada79f160eb623d0ede4dd9412b43ebae91"
+    },
+    {
+      "bytes": 2381,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-a--postscript.md",
+      "sha256": "c390d7a8d962e417b5b28944374cf42c9c87a749727c4ce4127877d9bcad6fa1"
+    },
+    {
+      "bytes": 9460,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-b-root.md",
+      "sha256": "0acba86e800b67b039aaee1021c6f37d2519ca44c3215f6d6c62c1632ec15e0e"
+    },
+    {
+      "bytes": 7760,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-c-root.md",
+      "sha256": "7e17281da2b4ba4d0b5c8822d194b3aa6d01d96b8e5980c28215a7006c3b3730"
+    },
+    {
+      "bytes": 3465,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-d-root.md",
+      "sha256": "a7e8225233d00a6be7fd795d943f9a30ae5ddb7d5c03eb8e926143a3af1c6d85"
+    },
+    {
+      "bytes": 10454,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/plan-s-root.md",
+      "sha256": "672e95077f775abcad3a6887d72234617c71f5d8a824604408836d3a5921ed82"
+    },
+    {
+      "bytes": 1,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/generated/branching-markdown-v7/the-playbook-root.md",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "bytes": 65023,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/perspectives/insider.md",
+      "sha256": "4621ef453e32ac2d779cd1e990dfc52333274b7ac9d5775fe43ca62277100a30"
+    },
+    {
+      "bytes": 41184,
+      "kind": "derived",
+      "path": "sources/primary/site/raw/embedded-markdown/perspectives/public.md",
+      "sha256": "142b52c61727584d8b81e4e3c2dd04fc096a5bc8f5d4043c5150c125a19da378"
+    },
+    {
+      "bytes": 50328,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/about.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "21b2d3c083bd1b89a069a82d2e6f515107928344cc4c5007b36e0cd0427493d1",
+      "source_url": "https://ai-2040.com/about"
+    },
+    {
+      "bytes": 805127,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/footnotes.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4cb784a34c358c0f35ac973b5d75040ffac0a9b2a3e286db18b9b37bfd5a4b10",
+      "source_url": "https://ai-2040.com/footnotes"
+    },
+    {
+      "bytes": 1071826,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/index.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7e308288d2dbbf0fac6ec826b979124f713e4aee8542fd05276b45c782ecc023",
+      "source_url": "https://ai-2040.com/"
+    },
+    {
+      "bytes": 247367,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/ai-for-epistemics.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b7d47d5ccbb2eba0ae1c5d89c2aa9d27add91fa57accf893ed6e6e99395943e0",
+      "source_url": "https://ai-2040.com/supplements/ai-for-epistemics"
+    },
+    {
+      "bytes": 1932176,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/alignment-roadmap.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c400de5ac2cbe8c80193e348f451031b717fce745030120f878dc37037c0314e",
+      "source_url": "https://ai-2040.com/supplements/alignment-roadmap"
+    },
+    {
+      "bytes": 451783,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/capability-scaling-strategy.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3b5d28102412e0772a02754efa3b3676a3c2f42cbd479d2808a3f2babf32f536",
+      "source_url": "https://ai-2040.com/supplements/capability-scaling-strategy"
+    },
+    {
+      "bytes": 230183,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/comparing-possible-plans.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "dc2e1afa282b94c0178bdc03bdc070e7b6f99e79381183877d5e25fc02dd551c",
+      "source_url": "https://ai-2040.com/supplements/comparing-possible-plans"
+    },
+    {
+      "bytes": 2935751,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/compute-supplement.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b1dd60ecc14a9ea84c6a208ab6b9b8ed53aa8c0e49d09ec7ebd13aa3b7189e0e",
+      "source_url": "https://ai-2040.com/supplements/compute-supplement"
+    },
+    {
+      "bytes": 1296254,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/covert-ai-projects.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c08ae01e7dd9f68d72081bcbe5d5483f33320e39e1b6986811bd8a3365d6ccc5",
+      "source_url": "https://ai-2040.com/supplements/covert-ai-projects"
+    },
+    {
+      "bytes": 708075,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/deal-decline.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f18e33bf6b257892739e85dcd6538f8081b8f36fbc81ca4ea143552aaa3639cc",
+      "source_url": "https://ai-2040.com/supplements/deal-decline"
+    },
+    {
+      "bytes": 21256,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/econ-explorer.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8d243df3f701c7a7ca6602257724fea05f66bb02e7a735259f83dab893bf5e54",
+      "source_url": "https://ai-2040.com/supplements/econ-explorer"
+    },
+    {
+      "bytes": 1317196,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/economics-of-plan-a.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "948e6290ca1095448549bedd6af284d124dcf09cecc6dec2a2f28393052b5bf7",
+      "source_url": "https://ai-2040.com/supplements/economics-of-plan-a"
+    },
+    {
+      "bytes": 90892,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/faq.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "392a4b32f9d7fa030708a156a36b8fdb819a6242bead39d8b0073ff5457ace5d",
+      "source_url": "https://ai-2040.com/supplements/faq"
+    },
+    {
+      "bytes": 56846,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/how-plan-a-solves-our-5-biggest-problems.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a2aca70163d7efe0af36ff45a0fec57db98325395605ad5ab716cf512545cc06",
+      "source_url": "https://ai-2040.com/supplements/how-plan-a-solves-our-5-biggest-problems"
+    },
+    {
+      "bytes": 724511,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/plan-a-assumptions.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "57c755bdf2cffe39c5234edb932c959ce72e17bd37c0278a7b84e4724f91e45e",
+      "source_url": "https://ai-2040.com/supplements/plan-a-assumptions"
+    },
+    {
+      "bytes": 196754,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/security-in-plan-a.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6681b51ef21648efb1a26fb5c9c29f632e8972b150bfaf65b372d67c68ec578d",
+      "source_url": "https://ai-2040.com/supplements/security-in-plan-a"
+    },
+    {
+      "bytes": 845680,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/space-governance-plan.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f4b898e293f80032641ab3d1cb139f26b94ff9e8debd9bad86aa0973b8dfb76a",
+      "source_url": "https://ai-2040.com/supplements/space-governance-plan"
+    },
+    {
+      "bytes": 257688,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/takeoff-supplement.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8368a9fe8ae61bf4a4a85901ff189ea384a50f3c139a7a0e664badb0ad4cbdb7",
+      "source_url": "https://ai-2040.com/supplements/takeoff-supplement"
+    },
+    {
+      "bytes": 414029,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/transparency-plan.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "96d30298a3110a4294c28a25c550788b520d9e3bf7761c8744f05547b1edc33a",
+      "source_url": "https://ai-2040.com/supplements/transparency-plan"
+    },
+    {
+      "bytes": 175577,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/verification-plan/get-involved.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "19fc582b326c5a59d14b5f7d238238058187a8301c8cae74f5b05d8ff9329260",
+      "source_url": "https://ai-2040.com/supplements/verification-plan/get-involved"
+    },
+    {
+      "bytes": 2013365,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements/verification-plan.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "119977a0d41339503b9f2f5d1748150d9d7c416a473ea3b46b3c6a45a8e5684c",
+      "source_url": "https://ai-2040.com/supplements/verification-plan"
+    },
+    {
+      "bytes": 54351,
+      "kind": "fetched",
+      "path": "sources/primary/site/raw/pages/supplements.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e4a0e466fb3bab773d4aa20a57b08d2904ffd7ca91a5646f29c95f917c48eff3",
+      "source_url": "https://ai-2040.com/supplements"
+    },
+    {
+      "bytes": 1571,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/README.md",
+      "sha256": "1da927d3e68fe1aa3ae6033c1d433582168311a262d1975ac8292262fffdd927"
+    },
+    {
+      "bytes": 23010,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/ai-for-epistemics.md",
+      "sha256": "7b8d58ebf3b9ef99f07d204ff2fdb8b5ef73d643daa06a3e4e810dd19c683226"
+    },
+    {
+      "bytes": 186359,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/alignment-roadmap.md",
+      "sha256": "558c9532543d6c08ca2771ffb9cad2eb3200743e38fc6d566e94dfe6edca2000"
+    },
+    {
+      "bytes": 34039,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/capability-scaling-strategy.md",
+      "sha256": "179b39fcd264afc9fdb1225c23b1cbeb9f2ce4d1c3f2b26b0a7d3e40ac540392"
+    },
+    {
+      "bytes": 19881,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/comparing-possible-plans.md",
+      "sha256": "89dad2492bc9d1f601ea03254dd7cdfabfd22ecea6922a95079a784260d32f60"
+    },
+    {
+      "bytes": 130079,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/compute-supplement.md",
+      "sha256": "f81d72d647deb4f3efed8c65b1c9f9bc67fd07fd194bb063cc54dfefc77070de"
+    },
+    {
+      "bytes": 122093,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/covert-ai-projects.md",
+      "sha256": "a50414fb4a0bc094d07b3d21db9b5c9aae08bf44e94582199b56ada62fac86a5"
+    },
+    {
+      "bytes": 65199,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/deal-decline.md",
+      "sha256": "7b6fb6d24349504e2e7429a4af6d2904ffae287e53d25c91c9b1653f64287f41"
+    },
+    {
+      "bytes": 75868,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/economics-of-plan-a.md",
+      "sha256": "5704555f6f27584e2e96f904f1518f893ce73175c3b5ea561785931bd60bf0ef"
+    },
+    {
+      "bytes": 9339,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/faq.md",
+      "sha256": "2e9bc8e53ca901f818e9aca3b5b5baa52b408ed9304042b6cdd511423cb88934"
+    },
+    {
+      "bytes": 5904,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/how-plan-a-solves-our-5-biggest-problems.md",
+      "sha256": "220b54eb88c295d76e1569e89188926205846cc0461e3f37d2cd8c09a8cfe2fb"
+    },
+    {
+      "bytes": 63007,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/plan-a-assumptions.md",
+      "sha256": "c451268f812842912b1ac3fb35d714dbbed634ca787d376e65370a7504964484"
+    },
+    {
+      "bytes": 16144,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/security-in-plan-a.md",
+      "sha256": "560d46eaded8cdb8cfec80d3a122c606e76b8774605f2d2bc8500e1a96f1c9c1"
+    },
+    {
+      "bytes": 89132,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/space-governance-plan.md",
+      "sha256": "44933e91a2aa2e6e1bd8b6f77ddad15bff771b91bb4dbbe8df7658b39b6e4a07"
+    },
+    {
+      "bytes": 18304,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/takeoff-supplement.md",
+      "sha256": "353d47506f51dcbabeab56f78c0d7c077a6a2ead524acfe3febb41555ab10bd4"
+    },
+    {
+      "bytes": 37020,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/transparency-plan.md",
+      "sha256": "24dd1902f02f989a05d927fc6a215325781dba4a49753cef7e8b37ecc8577ee6"
+    },
+    {
+      "bytes": 27015,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/verification-plan/get-involved.md",
+      "sha256": "400d28b6f17a5f297330bbf068c437eecbeb4f2763fce45b74584754118d8684"
+    },
+    {
+      "bytes": 113716,
+      "kind": "derived",
+      "path": "sources/primary/site/supplements/verification-plan.md",
+      "sha256": "788e4e23a8c1278d2566f5c43f2c152c12a123a84d3170f71c16993282ecd15a"
+    },
+    {
+      "bytes": 898,
+      "kind": "fetched",
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/quoted-context/2075251618728292464.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c6417132ae2cf905426438383563666c3fa3da6469579d5cbf6a4f80cb38b57a",
+      "source_url": "https://publish.twitter.com/oembed?omit_script=true&dnt=true&url=https%3A%2F%2Fx.com%2FDKokotajlo%2Fstatus%2F2075251618728292464"
+    },
+    {
+      "bytes": 72214,
+      "kind": "fetched",
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/screenshot.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "dac0dc6a6a4aa21895070d813b21fcf33c8d338033a369d8cf7c177ba8511dd5",
+      "source_url": "https://threadreaderapp.com/images/screenshots/thread/2075300220624085241.jpg"
+    },
+    {
+      "bytes": 48985,
+      "kind": "fetched",
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "04ace2035ca0aa19771db4202c191a25c2e7f09a0980881edc8840ea532cff36",
+      "source_url": "https://threadreaderapp.com/thread/2075300220624085241.html"
+    },
+    {
+      "bytes": 1664,
+      "kind": "derived",
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/thread.md",
+      "sha256": "77f764d24acc30e2fd250450277dfb53e78104722b176bce4045797a60558677"
+    },
+    {
+      "bytes": 60256,
+      "kind": "fetched",
+      "path": "sources/responses/binarybits-2075660927001608431/screenshot.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ad50bac3579fabf886e05f966865395174c5fd9dc7ad290adfee2ebefb5070fc",
+      "source_url": "https://threadreaderapp.com/images/screenshots/thread/2075660927001608431.jpg"
+    },
+    {
+      "bytes": 48919,
+      "kind": "fetched",
+      "path": "sources/responses/binarybits-2075660927001608431/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "35473f2acdb02dd7136b8076e8882dcf98a6754b1915292554e96793de586e23",
+      "source_url": "https://threadreaderapp.com/thread/2075660927001608431.html"
+    },
+    {
+      "bytes": 1468,
+      "kind": "derived",
+      "path": "sources/responses/binarybits-2075660927001608431/thread.md",
+      "sha256": "071afcf6da9e6ee378736fb94304bdb09c409daaf4320dc2fc7d5ca9497e1951"
+    },
+    {
+      "bytes": 544,
+      "kind": "fetched",
+      "path": "sources/responses/hacker-news-48848425/firebase-root.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "cfc5a4f780c3d82408bf1c74774e474021c346695d9168bedc3d70e1dc8a22d9",
+      "source_url": "https://hacker-news.firebaseio.com/v0/item/48848425.json"
+    },
+    {
+      "bytes": 341211,
+      "kind": "fetched",
+      "path": "sources/responses/hacker-news-48848425/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "729e1fdf022344c544e91491b53615f365b37acd39b019edba9127254b08425c",
+      "source_url": "https://news.ycombinator.com/item?id=48848425"
+    },
+    {
+      "bytes": 134596,
+      "kind": "fetched",
+      "path": "sources/responses/hacker-news-48848425/thread.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4c0424861a3370f1a884074a918a7d0a682267a7df727e79b108c43404106848",
+      "source_url": "https://hn.algolia.com/api/v1/items/48848425"
+    },
+    {
+      "bytes": 126129,
+      "kind": "derived",
+      "path": "sources/responses/hacker-news-48848425/thread.md",
+      "sha256": "d9d3c924eb4fed9f270788a4c2c5612d600f2e8e3ba6bb31239cc7cf1972a816"
+    },
+    {
+      "bytes": 120656,
+      "kind": "fetched",
+      "path": "sources/responses/seconds_0-2075262321266704769/media/HMzOtpUawAUi-wW.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5abd0b89a633d485c5cc64a9cdde7427e52493fa31b06b5fc19665bdafb787ec",
+      "source_url": "https://pbs.twimg.com/media/HMzOtpUawAUi-wW.jpg"
+    },
+    {
+      "bytes": 746,
+      "kind": "fetched",
+      "path": "sources/responses/seconds_0-2075262321266704769/quoted-context/2075255225179627789.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "89cc57c36153a8a54c0de260e3f9d6804027753c1bbaf54133abd4a10994b2be",
+      "source_url": "https://publish.twitter.com/oembed?omit_script=true&dnt=true&url=https%3A%2F%2Fx.com%2FAndrewCurran_%2Fstatus%2F2075255225179627789"
+    },
+    {
+      "bytes": 69467,
+      "kind": "fetched",
+      "path": "sources/responses/seconds_0-2075262321266704769/screenshot.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "178b30e07d02d375516318c88bbceca755096bec8c28b378b1d84535416a23f3",
+      "source_url": "https://threadreaderapp.com/images/screenshots/thread/2075262321266704769.jpg"
+    },
+    {
+      "bytes": 48635,
+      "kind": "fetched",
+      "path": "sources/responses/seconds_0-2075262321266704769/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "bf208257969781d61d8641780dff811dbd79849316578a7cb88cd93de48b73a6",
+      "source_url": "https://threadreaderapp.com/thread/2075262321266704769.html"
+    },
+    {
+      "bytes": 1445,
+      "kind": "derived",
+      "path": "sources/responses/seconds_0-2075262321266704769/thread.md",
+      "sha256": "3f92560ea7b95ca752e045f567605d5271df3410a0d64b48af0f9f86daf0a1e7"
+    }
+  ],
+  "schema_version": 1
+}

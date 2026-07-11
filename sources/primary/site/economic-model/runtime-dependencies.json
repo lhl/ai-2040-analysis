@@ -1,0 +1,24 @@
+{
+  "dependencies": [
+    {
+      "archived_path": null,
+      "note": "The application silently falls back to hard-coded defaults on failure.",
+      "observed_status": 404,
+      "url": "https://ai-2040.com/econ-explorer/category_params.csv"
+    },
+    {
+      "archived_path": "sources/primary/site/economic-model/raw/default_scenario.csv",
+      "note": null,
+      "observed_status": 200,
+      "url": "https://ai-2040.com/econ-explorer/default_scenario.csv"
+    },
+    {
+      "archived_path": null,
+      "note": "The application silently falls back to hard-coded defaults on failure.",
+      "observed_status": 404,
+      "url": "https://ai-2040.com/econ-explorer/fte_params.csv"
+    }
+  ],
+  "retrieved_at": "2026-07-11T06:00:49+00:00",
+  "source_url": "https://ai-2040.com/econ-explorer/world"
+}

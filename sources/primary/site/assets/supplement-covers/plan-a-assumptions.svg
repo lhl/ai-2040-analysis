@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="ui-monospace,'Courier New',monospace">
+  <rect width="320" height="200" fill="#fffff8"/>
+  <!-- 2x2 from the doc's summary table: prediction/recommendation x confident/unconfident -->
+  <g font-size="9" text-anchor="middle">
+    <text x="165" y="46" fill="#777">confident</text>
+    <text x="255" y="46" fill="#8b0000">unconfident</text>
+  </g>
+  <g font-size="10" fill="#111">
+    <text x="22" y="90">prediction</text>
+    <text x="22" y="150">recommendation</text>
+  </g>
+  <g stroke="#111" stroke-width="0.6" opacity="0.18">
+    <line x1="22" y1="118" x2="298" y2="118"/>
+    <line x1="210" y1="56" x2="210" y2="176"/>
+  </g>
+  <!-- confident cells: tight intervals, ink -->
+  <g stroke="#111" stroke-width="2">
+    <line x1="149" y1="86" x2="181" y2="86"/>
+    <line x1="149" y1="82" x2="149" y2="90"/>
+    <line x1="181" y1="82" x2="181" y2="90"/>
+    <line x1="149" y1="146" x2="181" y2="146"/>
+    <line x1="149" y1="142" x2="149" y2="150"/>
+    <line x1="181" y1="142" x2="181" y2="150"/>
+  </g>
+  <circle cx="165" cy="86" r="3.2" fill="#111"/>
+  <circle cx="165" cy="146" r="3.2" fill="#111"/>
+  <!-- unconfident cells: wide intervals, red, open midpoint -->
+  <g stroke="#8b0000" stroke-width="2">
+    <line x1="221" y1="86" x2="289" y2="86"/>
+    <line x1="221" y1="82" x2="221" y2="90"/>
+    <line x1="289" y1="82" x2="289" y2="90"/>
+    <line x1="221" y1="146" x2="289" y2="146"/>
+    <line x1="221" y1="142" x2="221" y2="150"/>
+    <line x1="289" y1="142" x2="289" y2="150"/>
+  </g>
+  <circle cx="255" cy="86" r="3.2" fill="#fffff8" stroke="#8b0000" stroke-width="1.6"/>
+  <circle cx="255" cy="146" r="3.2" fill="#fffff8" stroke="#8b0000" stroke-width="1.6"/>
+</svg>

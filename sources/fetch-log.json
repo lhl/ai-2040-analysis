@@ -1,0 +1,4007 @@
+{
+  "collected_at": "2026-07-11T06:00:49+00:00",
+  "records": [
+    {
+      "content_length": 14807097,
+      "content_type": "application/pdf",
+      "effective_url": "https://ai-2040.com/AI-2040.pdf",
+      "etag": "\"84ea5b7ac81c22c84aee543866df4222\"",
+      "last_modified": "Sat, 11 Jul 2026 04:45:05 GMT",
+      "path": "sources/primary/AI-2040.pdf",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1b81d083522715e48e7e8709fed7a6693a6935df2327e89e7146d83ae02471a3",
+      "status": 200,
+      "url": "https://ai-2040.com/AI-2040.pdf"
+    },
+    {
+      "content_length": 38590,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://www.aifutures.org/about",
+      "etag": "\"925b5a2ee7a8149f98255413499ec178\"",
+      "last_modified": null,
+      "path": "sources/primary/organization/raw/about.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "81d7398161d21a0c66b0880588cf422ac2e5b4e61d13299174f83114a3c4ed58",
+      "status": 200,
+      "url": "https://ai-futures.org/about"
+    },
+    {
+      "content_length": 64691,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image1.png",
+      "etag": "\"038a25ab89fa3f2f12a83e3dc5372e4c\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:50 GMT",
+      "path": "sources/primary/site/assets/PlanAPerspectives/insider_t0_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4db7b57257e09c9171a594d1bf32aae5596ad5cf64a948a7ba00eb4bf80f02e2",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image1.png"
+    },
+    {
+      "content_length": 98809,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image2.png",
+      "etag": "\"c6d90313795db7f748a6723ecca834ac\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:50 GMT",
+      "path": "sources/primary/site/assets/PlanAPerspectives/insider_t0_image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b816aa39d17e5f0e104b44a86915595716209c77bbd20e949c1993971cdffaaa",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image2.png"
+    },
+    {
+      "content_length": 62883,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image3.png",
+      "etag": "\"10fe8ccf2b0204dbb417c522f85a172f\"",
+      "last_modified": "Sat, 11 Jul 2026 04:42:49 GMT",
+      "path": "sources/primary/site/assets/PlanAPerspectives/insider_t0_image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "21ebbce172b1328206cf55ff3a5bacb6f6753a8367211f32fc6c11e3e614ffc7",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanAPerspectives/insider_t0_image3.png"
+    },
+    {
+      "content_length": 437347,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanAPerspectives/public_t0_image1.png",
+      "etag": "\"8f65e9361ae501067f91a0c052f36987\"",
+      "last_modified": "Sat, 11 Jul 2026 04:42:50 GMT",
+      "path": "sources/primary/site/assets/PlanAPerspectives/public_t0_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1ab3f4e89806dca8cfb612f1d58787a025791351f99cc8fba512717eabf3dcf8",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanAPerspectives/public_t0_image1.png"
+    },
+    {
+      "content_length": 85133,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t1_image1.png",
+      "etag": "\"02f7fe47b30f56f09af2522f2d457eb1\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:51 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t1_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3c7b63a166b366ae0ed367f88f840779dc94787bd2ccfb7874ead9a3b6bc6f41",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t1_image1.png"
+    },
+    {
+      "content_length": 80410,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image1.png",
+      "etag": "\"3fecfa6fe517e80e0afd3b98b4b24401\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:18 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f945ca0eba34a3e78c73f8653a9240b827bb63896d1071d839890b6e2a1bcfcb",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image1.png"
+    },
+    {
+      "content_length": 2093911,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image2.png",
+      "etag": "\"2798c535569ca4cec62dfb8dcff6ebac\"",
+      "last_modified": "Sat, 11 Jul 2026 04:42:48 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0c253c8df2d0ee5f4d8e35ca6cc4ddba6bb5969716e535cd3c6096d90493ac6a",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image2.png"
+    },
+    {
+      "content_length": 212454,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image3.png",
+      "etag": "\"3e751db257fcac28e1f360b0efe8fc50\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:20 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a9c99409e794ce152b556a5b4d83c9a31d125edce471879191d4971b04bb470c",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image3.png"
+    },
+    {
+      "content_length": 447969,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image4.png",
+      "etag": "\"5e189fff99eef8c87af38541f1e268fe\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:21 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image4.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0c7616cd15a02097bc349440b42c18a379e3065b498325f1a338bd246c29bd03",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image4.png"
+    },
+    {
+      "content_length": 1509157,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image5.png",
+      "etag": "\"2cbc9fa6a214fd852bb911e75af17c92\"",
+      "last_modified": "Sat, 11 Jul 2026 05:05:08 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image5.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d9eadee724fd9eb2eb0f38873ce7e4c9311b54a1d26268b1cd23bd1459f1a496",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image5.png"
+    },
+    {
+      "content_length": 882836,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image6.png",
+      "etag": "\"678f56f463dd39fc081a5dd0ca0b2a16\"",
+      "last_modified": "Sat, 11 Jul 2026 05:05:07 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image6.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2ceceb7014752ee1f874442abe99f56d088386d383b121da2067243a7c6f0fe6",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image6.png"
+    },
+    {
+      "content_length": 21596,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image7.png",
+      "etag": "\"bbce70631bb1465e9a9d8e72be4bacb5\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:20 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image7.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d4b5b204c5c123c677439d14076f731d0a1650cae336dc47390a8b8a54df3bd1",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image7.png"
+    },
+    {
+      "content_length": 208521,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t2_image8.png",
+      "etag": "\"5c7fd70da667678f8974f7e3e67363f1\"",
+      "last_modified": "Sat, 11 Jul 2026 05:05:07 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t2_image8.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4f4986bc4d6b3280e53c91042675a1be56b116d70a729c4eebfd5c4217ab42d9",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t2_image8.png"
+    },
+    {
+      "content_length": 110587,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t3_image1.png",
+      "etag": "\"c59f0325af628ac8704067832ec6db76\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:22 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c1a242e3d47b235962deb05a242268e4866bb9be636c82cb064e474338a34def",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t3_image1.png"
+    },
+    {
+      "content_length": 92669,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t3_image2.png",
+      "etag": "\"795578a541adc4d83157210f4d9460df\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:25 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0e2b4f674e84e94e4ed179e9a054719601ae7fabafd1058266976060702807a8",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t3_image2.png"
+    },
+    {
+      "content_length": 191910,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t3_image3.png",
+      "etag": "\"b7645f78fad89d3dbda5a54496a84342\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:24 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "62c46cdebff3ba56dd20160850cc5349b0b11f5cb5322046878d2b466ee7b631",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t3_image3.png"
+    },
+    {
+      "content_length": 6410718,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t3_image4.png",
+      "etag": "\"cae65fe96a2b93d73b527970dc6e27a1\"",
+      "last_modified": "Sat, 11 Jul 2026 04:42:49 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image4.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0080bf3bb5e4d812d4def7dc4661eee9add243ec5940e564c0dfaf2212c1ad1a",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t3_image4.png"
+    },
+    {
+      "content_length": 102779,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t3_image5.png",
+      "etag": "\"c8ee5e6d77e8f89526385479f9da154b\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:23 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t3_image5.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4c3b7802c947ce13a5d712fe6153c43f14ef7ee77a354a04f41c9b5d41a695db",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t3_image5.png"
+    },
+    {
+      "content_length": 202064,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/PlanATabs/t4_image1.png",
+      "etag": "\"fc6a54c302d848ef6a4a2fbe4d38bbd8\"",
+      "last_modified": "Sat, 11 Jul 2026 05:27:26 GMT",
+      "path": "sources/primary/site/assets/PlanATabs/t4_image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "fff4c9cc79311c9c47667534ad418862eb6bf21cb6742a67f0d6cb44ac513874",
+      "status": 200,
+      "url": "https://ai-2040.com/PlanATabs/t4_image1.png"
+    },
+    {
+      "content_length": 2550,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/ai-futures-logo.svg",
+      "etag": "\"8f128aa92fce192e01da2b3f16fbbb1f\"",
+      "last_modified": "Sat, 11 Jul 2026 04:42:46 GMT",
+      "path": "sources/primary/site/assets/ai-futures-logo.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "63cea895b9f4614807c18d8e6e5065fc7f1e0e208698327ca72c1d5794657205",
+      "status": 200,
+      "url": "https://ai-2040.com/ai-futures-logo.svg"
+    },
+    {
+      "content_length": 234484,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/aifm-ss.png",
+      "etag": "\"ccf52675e0d8911c6f3b767460cc7c1d\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:53 GMT",
+      "path": "sources/primary/site/assets/aifm-ss.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "dedfdec347b472a739dfe32f38802049010f7c6249de2d2b67519838a83c17f1",
+      "status": 200,
+      "url": "https://ai-2040.com/aifm-ss.png"
+    },
+    {
+      "content_length": 256563,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/capex.png",
+      "etag": "\"8e8570e1585993482f820f0a90cbc7c8\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:53 GMT",
+      "path": "sources/primary/site/assets/capex.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "025de7318eb9ac313183a0f87d54c3070124ca2802e06ac9507a14a54414684f",
+      "status": 200,
+      "url": "https://ai-2040.com/capex.png"
+    },
+    {
+      "content_length": 218925,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/economics-of-plan-a/longrungdp-nowatermark.png",
+      "etag": "\"df4926891693f07b3a1ecc8798e7d6a7\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:53 GMT",
+      "path": "sources/primary/site/assets/economics-of-plan-a/longrungdp-nowatermark.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e39f269872a3505443f9c50f8380b758a40fe119ef4ff7fe6ffc28c8366d89d1",
+      "status": 200,
+      "url": "https://ai-2040.com/economics-of-plan-a/longrungdp-nowatermark.png"
+    },
+    {
+      "content_length": 131720,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/epoch-robots.png",
+      "etag": "\"826f5388dc9afe7ef8efff41ae82a0ea\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:53 GMT",
+      "path": "sources/primary/site/assets/epoch-robots.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "daf4b574d7ca3cd8252355d567d2164bfea29a51c5271e858fe48b818ad01417",
+      "status": 200,
+      "url": "https://ai-2040.com/epoch-robots.png"
+    },
+    {
+      "content_length": 233029,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/hyperscaler-capex-trend.png",
+      "etag": "\"9018b8ec7d558fb58ad707f04269f912\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:54 GMT",
+      "path": "sources/primary/site/assets/hyperscaler-capex-trend.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "58d7622e1cb43bb296cb017fe70006f3da7951deb5c8a20fa0284862f990e53c",
+      "status": 200,
+      "url": "https://ai-2040.com/hyperscaler-capex-trend.png"
+    },
+    {
+      "content_length": 493456,
+      "content_type": "image/jpeg",
+      "effective_url": "https://ai-2040.com/opengraph-plan-a.jpg",
+      "etag": "\"7997931dd7f751840f637ed3fec12faa\"",
+      "last_modified": "Sat, 11 Jul 2026 04:42:38 GMT",
+      "path": "sources/primary/site/assets/opengraph-plan-a.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6e5a1382ac029e3d42014d482946a74b637d2a78213c55f6980491aec6f4dea9",
+      "status": 200,
+      "url": "https://ai-2040.com/opengraph-plan-a.jpg"
+    },
+    {
+      "content_length": 70157,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/ai-for-epistemics.png",
+      "etag": "\"05509ccb740b4d3592b208b09cb46a2a\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/ai-for-epistemics.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d49a67199ee6f185db9f4f9d67ec87878522f81de7704eb33dc3c7895b7ca690",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/ai-for-epistemics.png"
+    },
+    {
+      "content_length": 882,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/supplement-covers/alignment-roadmap.svg",
+      "etag": "\"259cde98d72fd849534cb959d886142a\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/alignment-roadmap.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "813ebd9fec287c42c4e756ee9bdc2e925462bcffbfa3a035dd09269b7dffdb96",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/alignment-roadmap.svg"
+    },
+    {
+      "content_length": 78039,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/capability-scaling-strategy.png",
+      "etag": "\"7be38c6903cd22662467be96f6223d24\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/capability-scaling-strategy.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ce52e755596f78bf6edeb885384a9fbcfa9e503f9d9d5fb05ceacbd9a50edfa1",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/capability-scaling-strategy.png"
+    },
+    {
+      "content_length": 82619,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/comparing-possible-plans.png",
+      "etag": "\"492d449066b04edbb6f8c7fcff99d419\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/comparing-possible-plans.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2034bbcb46f02fcad8bc7e733d7a44d01465781f649c0ccfee5a075e2e0fbefb",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/comparing-possible-plans.png"
+    },
+    {
+      "content_length": 36228,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/compute-supplement.png",
+      "etag": "\"850d8a3e166d2530e1b78cd10761f369\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/compute-supplement.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4e04d99992a5040171eb22f401aea32ec98be07ec7da89b72c0b43913bbc7b8b",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/compute-supplement.png"
+    },
+    {
+      "content_length": 113882,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/covert-ai-projects.png",
+      "etag": "\"4e3f9ae4994394b1fb71de6b639f51e5\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/covert-ai-projects.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3fc6dddf5949f37ca2bef252ad576d04579f93b5672ebecc724dba05ddfe6f16",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/covert-ai-projects.png"
+    },
+    {
+      "content_length": 62026,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/deal-decline.png",
+      "etag": "\"924f66f9d56881aff217e651e11cb307\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/deal-decline.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1e2cdf117d15327771613868160077596a609321d3e8ce90b76d9c769909e359",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/deal-decline.png"
+    },
+    {
+      "content_length": 940,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/supplement-covers/econ-explorer.svg",
+      "etag": "\"1f1647102e3acb5d91d1a695d63de260\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/econ-explorer.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f02776c71b48ccfb001e5415bb58b3591699e0a248580813e48def478daf6183",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/econ-explorer.svg"
+    },
+    {
+      "content_length": 82994,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/economics-of-plan-a.png",
+      "etag": "\"03a10d9fd88fc069ad312bbaad69015f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/economics-of-plan-a.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "9672db7fbc0f55dbf704437a8e0cc8742d622e1b10283beb53f1cdf10cf41cab",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/economics-of-plan-a.png"
+    },
+    {
+      "content_length": 1131,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/supplement-covers/how-plan-a-solves-our-5-biggest-problems.svg",
+      "etag": "\"6c4e0b3016d74a0d13fc2de5a2436116\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/how-plan-a-solves-our-5-biggest-problems.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7daafa9711de135680551d66e8505c3820df1d43c6052c9196f93c5b7e0b2215",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/how-plan-a-solves-our-5-biggest-problems.svg"
+    },
+    {
+      "content_length": 1756,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/supplement-covers/plan-a-assumptions.svg",
+      "etag": "\"e31663398632d5fc7188e3c4a5b99ca6\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/plan-a-assumptions.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c56ef97272c26db620ea135ae7af9f7620b9738126f43662bac30d107cbd7e7a",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/plan-a-assumptions.svg"
+    },
+    {
+      "content_length": 45531,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/security-in-plan-a.png",
+      "etag": "\"280effd49a59d0fde580f13ac12ef369\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/security-in-plan-a.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e28df51818a8e16bb2835bdf6a3a8e81ff6487f0f8c16925c91d49672ec8b691",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/security-in-plan-a.png"
+    },
+    {
+      "content_length": 1033,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/supplement-covers/space-governance-plan.svg",
+      "etag": "\"a2450fd9e302311b9402f356d92f5e72\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/space-governance-plan.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c25ee2ed401e1a526204c56a02d7cae8f8e68505bed9442d5c5b7f1321fe8099",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/space-governance-plan.svg"
+    },
+    {
+      "content_length": 1684,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/supplement-covers/takeoff-supplement.svg",
+      "etag": "\"1b3a25b885887dff0a4fd28d387593d5\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/takeoff-supplement.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f88a6fee5597544ac1b34b34d06cea3b6b7f621c4ee839a3bfaab29793ee53f9",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/takeoff-supplement.svg"
+    },
+    {
+      "content_length": 191798,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/transparency-plan.png",
+      "etag": "\"fddca50753d687505705e3be012f9911\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/transparency-plan.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "cc01ee0aefef7995eb1931d3bde5ac69e2e1384c0d29bb73e932a54dc7b619b1",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/transparency-plan.png"
+    },
+    {
+      "content_length": 69279,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplement-covers/verification-plan.png",
+      "etag": "\"6aa464d85a9bc25a1e3a1365a443bb66\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplement-covers/verification-plan.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "eacb2e7f8f6bae232e14f20ddfe633373c1b79fb13fb48ec9ea60315f5abd3e0",
+      "status": 200,
+      "url": "https://ai-2040.com/supplement-covers/verification-plan.png"
+    },
+    {
+      "content_length": 292052,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/alignment-roadmap/image1.png",
+      "etag": "\"e70c7628bd1db81bab88545f4e2f85a2\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:55 GMT",
+      "path": "sources/primary/site/assets/supplements/alignment-roadmap/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "005f4db0c41b635d32c4e68d7c610a8db5bce0df5165bb26e59b18ebd233c5ba",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/alignment-roadmap/image1.png"
+    },
+    {
+      "content_length": 64847,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/alignment-roadmap/image2.png",
+      "etag": "\"0937faca408f18974411eb6efbce1b19\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:55 GMT",
+      "path": "sources/primary/site/assets/supplements/alignment-roadmap/image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "719a20a03644c3328c5c90b455277286d3dc5e78bd2cff5c888a30c44da395b1",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/alignment-roadmap/image2.png"
+    },
+    {
+      "content_length": 45957,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/alignment-roadmap/image3.png",
+      "etag": "\"35d1f6be895ca74c3d2badaa6205e5fb\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:55 GMT",
+      "path": "sources/primary/site/assets/supplements/alignment-roadmap/image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "06eed3ceade6d305749fdbc30624bd859eb54fd2fa1c261ec4e01f437ed088ec",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/alignment-roadmap/image3.png"
+    },
+    {
+      "content_length": 4226499,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image1.png",
+      "etag": "\"97cd9d936d42df8b9b2449b7e8b6ab48\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f3982d0c64158171e3a44527c0b1f2c061a74946c09e9866775b3baebdbd5fba",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image1.png"
+    },
+    {
+      "content_length": 256764,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image2.png",
+      "etag": "\"b344b8d6db40665bb78a3c56c88abfb0\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image2.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "99ff67bbccf1e2fef4266e5a3dd73bc42a00b39554300a970489f1deb81519c2",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image2.png"
+    },
+    {
+      "content_length": 332803,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image3.png",
+      "etag": "\"69e069c93dc145224903344547030e27\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b79a86e49ee955079b9d6c0d292d6414f1b6eb127f5029a4ff279eacb6a5699c",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image3.png"
+    },
+    {
+      "content_length": 185551,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image4.png",
+      "etag": "\"3d833a6f48cbfe99289b93f588ada2ba\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image4.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "24a82a3cf4b1f01236205a43ac9ac5f610e632750e0c8f1c05072e93a35079ec",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image4.png"
+    },
+    {
+      "content_length": 3130241,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image5.png",
+      "etag": "\"e30f88ae233b1d82c209ca1ed3c283ba\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image5.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e2d9d4dc14f46c71bc90b90482e4bc426792cf980f568c2e110c4b25b9d31e30",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image5.png"
+    },
+    {
+      "content_length": 293818,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image6.png",
+      "etag": "\"aedc5989ac81d714411dedb4fd4b2211\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image6.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "87c3e04c787b737b682a46789dfdd8fb1a4151bcbd6f9b8159c62946930332a9",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image6.png"
+    },
+    {
+      "content_length": 211370,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image7.png",
+      "etag": "\"333cf7d99f98200334089b9a2c3d746f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:16 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image7.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b8e3e59e188b22d2f3b4dfbc3321b27376df6f2c753baf8f6947179902da5ad9",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image7.png"
+    },
+    {
+      "content_length": 158561,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects/image8.png",
+      "etag": "\"faf85ca16e19ed864084dd82fc0e927c\"",
+      "last_modified": "Sat, 11 Jul 2026 05:16:15 GMT",
+      "path": "sources/primary/site/assets/supplements/covert-ai-projects/image8.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "bd20408d8df9842e4479593befed1b5a176b0fb9e630e517aee922b8771cf040",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects/image8.png"
+    },
+    {
+      "content_length": 117975,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/supplements/faq/image1.png",
+      "etag": "\"b60a710b913639a9f86fdecbb41d4482\"",
+      "last_modified": "Sat, 11 Jul 2026 05:13:17 GMT",
+      "path": "sources/primary/site/assets/supplements/faq/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "55d22072954ccb4368f9d4609f2bbbda1626ce44653bb109d455bd576a682585",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/faq/image1.png"
+    },
+    {
+      "content_length": 253282,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image1.png",
+      "etag": "\"e4dfd80e8e2235f2824e7238ea93db23\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:57 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image1.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f3dadd7b1536f306a792237c5755d4168d8b25ee9678dd4b0e834ec44926331a",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image1.png"
+    },
+    {
+      "content_length": 221576,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image11.png",
+      "etag": "\"38cac1cdc0a773450837fc19e743ab05\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:57 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image11.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "681a9186680ef087d7a6efc5021fea9e8245985f690cd47ecb72f72568d717e6",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image11.png"
+    },
+    {
+      "content_length": 270978,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image13.png",
+      "etag": "\"68d60cc13f12c3852217001fcb7089a1\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:57 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image13.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "650659d2d717326e37939ac4b1f4fbd9db6d221453c334bd2c4f6d061afdf1d1",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image13.png"
+    },
+    {
+      "content_length": 254337,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image3.png",
+      "etag": "\"27d435fd32431182fd33371d136a5b36\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:58 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image3.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4b067abc1f79b5878a2aa661a1e80c6e084453f4fbda359b7780489a3e8d6ddd",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image3.png"
+    },
+    {
+      "content_length": 188309,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image6.png",
+      "etag": "\"012537eedfa503ddc4aaa0d7ae252146\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:58 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image6.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "84dcfa4e9a30db98c0a8fe96b4b6f087a168118f6eedcdbeb83b596f9ba46d1e",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image6.png"
+    },
+    {
+      "content_length": 265547,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image8.png",
+      "etag": "\"6822c51890ce6ebb2ce44fca27fb88d3\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:59 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image8.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "84c6933af989c6606cdfbb3c4b192c91c478e8c31715717f0a866744bdcb610b",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image8.png"
+    },
+    {
+      "content_length": 129687,
+      "content_type": "image/png",
+      "effective_url": "https://ai-2040.com/verification-plan/image9.png",
+      "etag": "\"6b1516fe214ddc0387b037acf2a7410f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:36:59 GMT",
+      "path": "sources/primary/site/assets/verification-plan/image9.png",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e63a0b52bc894fef2513980be179f2a3202d6d71dd5ff9eb08b5194610eeff46",
+      "status": 200,
+      "url": "https://ai-2040.com/verification-plan/image9.png"
+    },
+    {
+      "content_length": 2550,
+      "content_type": "image/svg+xml",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/ai-futures-logo.svg",
+      "etag": "\"8f128aa92fce192e01da2b3f16fbbb1f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:19 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/ai-futures-logo.svg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "63cea895b9f4614807c18d8e6e5065fc7f1e0e208698327ca72c1d5794657205",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/ai-futures-logo.svg"
+    },
+    {
+      "content_length": 43815,
+      "content_type": "text/css; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/app.css?v=2",
+      "etag": "\"25f112cf1ad30c2ea3fbc99e8c052f67\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:19 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/app.css",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "47c0b6dca9291fbafa28cfdc55765aab1c68ef22cea38cbf6ee232b20e10ca6f",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/app.css?v=2"
+    },
+    {
+      "content_length": 331570,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/app.js?v=15",
+      "etag": "\"062ffc1154a0d0bbaa7e1f14845132af\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:20 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/app.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3e96df6a5936977de7af1d2de5fe633ce563ec0062b8fa182cf33d74c0d78c1f",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/app.js?v=15"
+    },
+    {
+      "content_length": 67864,
+      "content_type": "font/woff",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/fonts/GeistMonoVF.woff",
+      "etag": "\"cbeb6d2d96eaa268b4b5beb0b46d9632\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:21 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/GeistMonoVF.woff",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e8b65928f551b17e3d67c3f709721b952c39842d14b00701f9232057fde73608",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/fonts/GeistMonoVF.woff"
+    },
+    {
+      "content_length": 45364,
+      "content_type": "font/woff",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-bold-line-figures.woff",
+      "etag": "\"1c130d09324dbeb3ba2e5a2f9d788a6f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:20 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/et-book/et-book-bold-line-figures.woff",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ea6efd96090dc2d0be0a826d1f2b79b07ca9af21f6483f2f96694b761d669ddc",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-bold-line-figures.woff"
+    },
+    {
+      "content_length": 41608,
+      "content_type": "font/woff2",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-italic.woff2",
+      "etag": "\"f5c87a3141ba45a060cd05f6909224c6\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:20 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/et-book/et-book-italic.woff2",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "35b4cab7182152628b682e553e652f0f659f3a863e601c53761a906cabde00c6",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-italic.woff2"
+    },
+    {
+      "content_length": 44016,
+      "content_type": "font/woff",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-roman-line-figures.woff",
+      "etag": "\"10d6df6a575fb60ab98d2a7d3792642a\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:20 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/fonts/et-book/et-book-roman-line-figures.woff",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "be0f2c061cd8c57b38b5edd8c03dac72ca7d87fb5c3f7f5c32ed72dede39a601",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/fonts/et-book/et-book-roman-line-figures.woff"
+    },
+    {
+      "content_length": 23524,
+      "content_type": "text/css; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/assets/supplement-theme.css?v=2",
+      "etag": "\"d901de870e5f72224de628cf0fa6883c\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:19 GMT",
+      "path": "sources/primary/site/economic-model/raw/assets/supplement-theme.css",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f587ce63eaf4dccdcc930a6f6387c93dd6aa86a9ca2ebf242d154d9133f6d9ab",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/assets/supplement-theme.css?v=2"
+    },
+    {
+      "content_length": 6235,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/aiCounterfactualChart.js",
+      "etag": "\"821da78cb7eab41443f650d4266e0881\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:17 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/aiCounterfactualChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d300bd801ad7e23eb078b3b270628d79c70865ba189954e778124bf5e6180600",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/aiCounterfactualChart.js"
+    },
+    {
+      "content_length": 2661,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/aiPriceVsCostChart.js",
+      "etag": "\"24a63ae939576718b033067f3df8cbe5\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:15 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/aiPriceVsCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1624ce3885a663c45486335460a27a307a797c29bba0872aec62a0c494d6b9b5",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/aiPriceVsCostChart.js"
+    },
+    {
+      "content_length": 4910,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/aiScarcityChart.js",
+      "etag": "\"2dd87e8c9b7e97f72c90b13907621197\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:14 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/aiScarcityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5d9c917cc677fdd052e004d68cc2001007752b8769362bd7d95ac37d681baeb3",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/aiScarcityChart.js"
+    },
+    {
+      "content_length": 3219,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/aiSurplusDecompChart.js",
+      "etag": "\"4a28f522a394b76267326c7c968d9722\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:12 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/aiSurplusDecompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "522c8b1191bb88b1ab59f5370301b0e32a224011daf8d9b1048e397d3a7725fc",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/aiSurplusDecompChart.js"
+    },
+    {
+      "content_length": 1079,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/capitalChart.js",
+      "etag": "\"ee38e76d80450297689e81e979b0cb35\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:03 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/capitalChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6c45eded1633b40bc73f966f9184bab732606ebd39628bf86004359296ebed29",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/capitalChart.js"
+    },
+    {
+      "content_length": 4552,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/consumerBudgetChart.js",
+      "etag": "\"c4dc57f9d56ab5701403472040487c33\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:09 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/consumerBudgetChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "41a011a3ada69ec97e0307a8512cc85ac218f98b3dba7d8d6574e676929ce56b",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/consumerBudgetChart.js"
+    },
+    {
+      "content_length": 28626,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/createCharts.js",
+      "etag": "\"1d6cd8aa12d6360153fcec79efa695f4\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:17 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/createCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "17025f543540eafffffa8be12f06edfffb628b3d45e399432f95cfbf6c0d0547",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/createCharts.js"
+    },
+    {
+      "content_length": 2869,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/createDistributionCharts.js",
+      "etag": "\"99ff0325b59d1bc54aaed5ac808e2f21\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:18 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/createDistributionCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d310d214f43340e8912f58ae3a0a9c159f20f55f65f3d5ef194c04b8a573b7e8",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/createDistributionCharts.js"
+    },
+    {
+      "content_length": 2587,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/creditPricing.js?v=2",
+      "etag": "\"26d8365d6a6c5464688f553b45c43801\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:08 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/creditPricing.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8e853b71f9331126bdede2924f2f4740a68be3b6cb064bd7537e10626ffc04f9",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/creditPricing.js?v=2"
+    },
+    {
+      "content_length": 2684,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/creditPricingChart.js?v=2",
+      "etag": "\"5ab2881a954cdcce09128551b133f28c\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:08 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/creditPricingChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c86a09671f30470ee11b34ac0d81ddfeae94e5f321b4c22ccfe2544a09d1a10f",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/creditPricingChart.js?v=2"
+    },
+    {
+      "content_length": 1338,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/debtToGdpChart.js",
+      "etag": "\"b26c768e0bc0a15e1aefae69ef1e3170\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:16 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/debtToGdpChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "22e15225bba5ef8142541daf88c8657a0b859390799ccd926c2c07d082e0b6b2",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/debtToGdpChart.js"
+    },
+    {
+      "content_length": 5946,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/doublingTimeChart.js",
+      "etag": "\"06618153597b038a4cee5767f0d2349f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:05 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/doublingTimeChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8439536efae372148c7514b88c61db783198db4a04168d0cb6638df6cf382ba7",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/doublingTimeChart.js"
+    },
+    {
+      "content_length": 1893,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/ellChart.js",
+      "etag": "\"5d147eb53c36cd69747f76c81952d272\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:03 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/ellChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f15072dabcde645baba7694dcb87d6a434dfa5b01ea3fdcad5a0c656229b32b8",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/ellChart.js"
+    },
+    {
+      "content_length": 2922,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyChart.js?v=2",
+      "etag": "\"ba1fa26fd1860d178ee36acc22f1f784\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:07 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "527d4f5e61461a601297973cb09eb424e8d73a8c71003e6f15f9ed9c02870372",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyChart.js?v=2"
+    },
+    {
+      "content_length": 16716,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyCosts.js?v=12",
+      "etag": "\"49a718487f3375b89571738fbb6ca8e2\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:08 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyCosts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f0f7a5162357cc3d9727299aec8fe8486eeda26c771c35f7d277a5e75a4957db",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyCosts.js?v=12"
+    },
+    {
+      "content_length": 12693,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyHelpers.js?v=2",
+      "etag": "\"db5d731543f49ad9b8f1035e14940f57\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:07 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyHelpers.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5f7aea5cf78a10f5d12589c3a179d1655ba3ed551c8ea09453748b0a73591e03",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyHelpers.js?v=2"
+    },
+    {
+      "content_length": 2245,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyIntensityChart.js?v=2",
+      "etag": "\"abfd732d865c162df6c369693009a404\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:07 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyIntensityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "520c0b9382a868f77584ddba0c0b685e2802f1c6137f2e0c587b0c07c9c7b321",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyIntensityChart.js?v=2"
+    },
+    {
+      "content_length": 5598,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyInvestmentChart.js?v=1",
+      "etag": "\"3448361fa69df4c2fb6185e41f84db04\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:08 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyInvestmentChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "760783a7b8c86e6df80c1126ba82769a9ac8fff64d89bf965c2768d686c3b261",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyInvestmentChart.js?v=1"
+    },
+    {
+      "content_length": 1524,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyLCOEChart.js?v=4",
+      "etag": "\"2ac8fbb02a01af1cb06089c2b108f5a8\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:09 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyLCOEChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0a1580e5e929b6ceca1139a58a16eb95d9f5ee0be91699e12799ec1af592d7b0",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyLCOEChart.js?v=4"
+    },
+    {
+      "content_length": 12909,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyMixChart.js?v=5",
+      "etag": "\"26bd959be02807cb1305180af655748f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:07 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyMixChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "83572480e691bfdf1b8708a4943b2005c969f682ae5430335e316897512c2f1f",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyMixChart.js?v=5"
+    },
+    {
+      "content_length": 1364,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyOpcostChart.js?v=1",
+      "etag": "\"2db9463d34452255fe19dd8c31e4ed08\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:08 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyOpcostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b303d5cc240bd4e2f4f83a108874ae4db9592ebbc3425fa297353159c1e31ddc",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyOpcostChart.js?v=1"
+    },
+    {
+      "content_length": 4364,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/energyTotalCostChart.js?v=8",
+      "etag": "\"5d6ee1ba8cc38a9f74d9e8b10695a0c8\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:09 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/energyTotalCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "17b9f5a1a962d0f0b8623efca675206ea66fddba8d383886ef8d094436a76102",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/energyTotalCostChart.js?v=8"
+    },
+    {
+      "content_length": 3599,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/factorIncomeChart.js",
+      "etag": "\"48a1237ddbea6a4b75156db98c24187e\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:04 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/factorIncomeChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4de48f42584738d7111a4c183cac55efa70a0bd0978fab0a865bd6669a8e564d",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/factorIncomeChart.js"
+    },
+    {
+      "content_length": 678,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/giniChart.js",
+      "etag": "\"82ea4f0a86744de5302e619ff8a7dc61\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:10 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/giniChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8ac77a316246c2fe3be6d1982295c79a5d7d5303f42700464aabd1b4acdb1214",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/giniChart.js"
+    },
+    {
+      "content_length": 1532,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/gwpBreakdownChart.js",
+      "etag": "\"4290477a3488d424e99527fbc534d2d2\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:05 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/gwpBreakdownChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "03df725068b368b9f3ed2448cbdc1ac802df4e030628cc9ee9f37c7d50d025d7",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/gwpBreakdownChart.js"
+    },
+    {
+      "content_length": 7411,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/impliedChainInvestmentCharts.js",
+      "etag": "\"c8684b2c4da16305a17b9fc97199cf39\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:15 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/impliedChainInvestmentCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "26be499bc3b3173d5e6d5a87f4dea3493d8e3a777daba1b8b4a563448b051854",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/impliedChainInvestmentCharts.js"
+    },
+    {
+      "content_length": 2184,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/incomeCompChart.js",
+      "etag": "\"2611268340d957a7639158994987c1eb\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:09 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/incomeCompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "46d27808b57008349392163ad1032421d846103020225cafb05f64a4cc2ac7ba",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/incomeCompChart.js"
+    },
+    {
+      "content_length": 702,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/incomeDistChart.js",
+      "etag": "\"3040b992c47ee73cf1070b57c350d675\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:10 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/incomeDistChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "9cc1a8621efba152f34d8f80eb8f490790938bd1606bad878d1061ced60fe935",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/incomeDistChart.js"
+    },
+    {
+      "content_length": 1042,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/inputFactorsChart.js",
+      "etag": "\"d960d061eb831d776785e0a74fb58c8b\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:05 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/inputFactorsChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "735f0020335e95f8559d98d5c5a59277d1d37f788da3564cfeb60c87eaadf1de",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/inputFactorsChart.js"
+    },
+    {
+      "content_length": 1087,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/interestChart.js",
+      "etag": "\"064b1068f24c9ac6a35981d2e0529dfc\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:03 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/interestChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e72e6ef8ea6359820fc69a3dc3d9d0b96c09a547cc2017d50c0a3793809cc4ea",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/interestChart.js"
+    },
+    {
+      "content_length": 4992,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/investmentSplitChart.js",
+      "etag": "\"20474a01565b918b069fd2bedc0109f1\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:15 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/investmentSplitChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "fba0944a6daf9d84517b919f70f63fd8dea4c39784d81221c368280aa59ae710",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/investmentSplitChart.js"
+    },
+    {
+      "content_length": 4108,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/laborChart.js",
+      "etag": "\"4a037456145f31eb1ef2821de8a7ca30\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:04 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/laborChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7c41307e5009ee5f4f6801b7e1821df39e505c644065c1be1edcf2f7765582fc",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/laborChart.js"
+    },
+    {
+      "content_length": 905,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/laborProductivityChart.js",
+      "etag": "\"15e621e182c8afca8680283c7351c70b\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:06 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/laborProductivityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a143f444cd2b3a18dfca8cfdc4bf9a41b6787c500cb53e5c17db788c04a47e33",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/laborProductivityChart.js"
+    },
+    {
+      "content_length": 2051,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/landIncomeShareChart.js",
+      "etag": "\"e3beb96cf92aa2907c539e631872523e\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:06 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/landIncomeShareChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e14e3d0b284102eca0fab5fc4aa01a54ba64cdc50ed1e7df13a6e71d2b127871",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/landIncomeShareChart.js"
+    },
+    {
+      "content_length": 668,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/landRentChart.js",
+      "etag": "\"3fe4d772f6988c639b630c21f1590e8b\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:06 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/landRentChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "159c8d6b1f7db4a2e2e05d39f242e5120018192d808ff24be9b75c9f180b4068",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/landRentChart.js"
+    },
+    {
+      "content_length": 1212,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/landUseShareChart.js",
+      "etag": "\"660472683a99a8b649361af332ef8579\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:06 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/landUseShareChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "235d2b95a9dcacc8e39c227ca201bae78b1980b464dae71e5209c4136dd6855e",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/landUseShareChart.js"
+    },
+    {
+      "content_length": 1334,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/markupEvolutionChart.js",
+      "etag": "\"402cebf55100ed226f4d4721f9217c5d\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:13 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/markupEvolutionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ab89d70e3d79481cf1f17cb05fd705dcfd3521c03b60c35ae485b9abe0bdd783",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/markupEvolutionChart.js"
+    },
+    {
+      "content_length": 13423,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/mcEvolutionChart.js",
+      "etag": "\"5bfdb338a90ea22f18cd56d17bc62d7f\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:14 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/mcEvolutionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "9d04d610087bb0b85df5415a1d23d5fe8385450736b19584737ca5498e1d2647",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/mcEvolutionChart.js"
+    },
+    {
+      "content_length": 2136,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/muChart.js",
+      "etag": "\"138d9637812a8b7b8655bc49cf3f0778\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:03 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/muChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c3768b681a8391effacb2135702b5759a266970694d2f8071bbe1ca78d184a3a",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/muChart.js"
+    },
+    {
+      "content_length": 807,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/netWorthChart.js",
+      "etag": "\"33500db6fa3d034e6786acc4ea0cdf91\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:10 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/netWorthChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8a9d33a503cd43cb9dc5a30cdab2b52c3b3e08ecd5186d94f8d2744c06d8a196",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/netWorthChart.js"
+    },
+    {
+      "content_length": 4129,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/outputChart.js",
+      "etag": "\"331356ff2dce9a1e548158e6a946794e\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:05 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/outputChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8e6e87c41ba717e043074f61bb3cb70893dc5c3718531f26249eaddd94026c57",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/outputChart.js"
+    },
+    {
+      "content_length": 5237,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/outputOverviewCharts.js",
+      "etag": "\"8724b52654665821e612604515fbb840\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:05 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/outputOverviewCharts.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ec8664f9312100882bcdb856fa1783373f2fbf504dd119e56f677f1cc04bfa85",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/outputOverviewCharts.js"
+    },
+    {
+      "content_length": 1860,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/permitCostChart.js",
+      "etag": "\"a946f12b457e3b3939d7585eaccadd56\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:16 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/permitCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "97c204a61a61ae560e263705d1845fc8f7902b7768f4cc27c058346ed64af79b",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/permitCostChart.js"
+    },
+    {
+      "content_length": 1161,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/permitPriceChart.js",
+      "etag": "\"d98c70cc88157c895e649aacea660b00\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:15 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/permitPriceChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d037a3aa7bebb2224af5f6346a76ecf526fad4f5e8af707abdf52998ec7afa5f",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/permitPriceChart.js"
+    },
+    {
+      "content_length": 2204,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/permitRevenueChart.js",
+      "etag": "\"741bdf7f44bc9476493d08eab95c3902\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:16 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/permitRevenueChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "d3e51b8423b58cde3518e42d06f577c80f16fa851766e9b1e618a1092dbbe32b",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/permitRevenueChart.js"
+    },
+    {
+      "content_length": 4454,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/realConsumptionChart.js",
+      "etag": "\"9eb35c76863e6782ba3ea267e2c392b7\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:09 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/realConsumptionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3fbabaa22102a00e2ed6ce4db70eca55b292415cb78912bd98744e2632594f45",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/realConsumptionChart.js"
+    },
+    {
+      "content_length": 2447,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/rentalCostChart.js",
+      "etag": "\"17f69e1c4bf41a0bf84d59c6c4a95ef3\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:02 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/rentalCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ccb4e593f7de15d701ea9f3fa1ee9df439f28a4b720b0bc1d4873cb5410efb7e",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/rentalCostChart.js"
+    },
+    {
+      "content_length": 5478,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/robotCounterfactualChart.js",
+      "etag": "\"5c3f480757e2f0a131e0c2b0f14ed6cf\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:17 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/robotCounterfactualChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2f3b688ae880bf39f3de15467b9238a36baba0e151d7d66fc344c515b5ac47af",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/robotCounterfactualChart.js"
+    },
+    {
+      "content_length": 1276,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/robotPriceVsCostChart.js",
+      "etag": "\"11db8055756ac01be52f360a9effe2c7\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:15 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/robotPriceVsCostChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a1ae32dd4deac0e204aa20d09d75b8271de442aec536d2e773bdb69537b765b7",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/robotPriceVsCostChart.js"
+    },
+    {
+      "content_length": 4958,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/robotScarcityChart.js",
+      "etag": "\"f61938907c984828b6c0a8cc2849676d\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:14 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/robotScarcityChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1f6d7ecc5aed7a95f26c81074437db532c9fad36d45c7174796bcab6e79c5f79",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/robotScarcityChart.js"
+    },
+    {
+      "content_length": 3265,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/robotSurplusDecompChart.js",
+      "etag": "\"d2e7380d28f12d1eff9fdaa3f5af225d\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:12 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/robotSurplusDecompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "63ecba8cbdffdb86ac09ad0c30a0108a0f5f2079286a94b3f470ebb7c97039b6",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/robotSurplusDecompChart.js"
+    },
+    {
+      "content_length": 963,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/sectorPriceChart.js",
+      "etag": "\"0511e60c510e9dad80cf932e696286ba\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:10 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/sectorPriceChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "055b09b379290a48720c8dc5a49f93858b27d6602aabb5bf3ff463beff96ad03",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/sectorPriceChart.js"
+    },
+    {
+      "content_length": 4199,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/surplusDecompChart.js",
+      "etag": "\"db320c5d4088b0e64d0db0bfa2cb1b10\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:12 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/surplusDecompChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e4aef4fa684b02904ef6ba5612f8dfec4e2dea75aba374b0d2ccfb33cb6512dc",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/surplusDecompChart.js"
+    },
+    {
+      "content_length": 2415,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/surplusSplitChart.js",
+      "etag": "\"7449805ca1f6163546ab2a097de86ae0\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:12 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/surplusSplitChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7df796eed56391a1858efbd23cfc74daf73cdddf574e9deeee9121fa355db2da",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/surplusSplitChart.js"
+    },
+    {
+      "content_length": 5314,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/taxRevenueChart.js",
+      "etag": "\"d0f8ee429cbd9aabe783716ca9f6fb78\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:16 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/taxRevenueChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "be109c7b18782216509b0dcbd0e3ccb3dccf0ba196febebcf5fed36ff0877614",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/taxRevenueChart.js"
+    },
+    {
+      "content_length": 845,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/tfpByRegionChart.js",
+      "etag": "\"cd98ce563867c2a5da6479afdf5d20e3\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:06 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/tfpByRegionChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "87946b6b02e6970835b43792efe3ec7a7e9f45a2bb789296104dce5951c73557",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/tfpByRegionChart.js"
+    },
+    {
+      "content_length": 18563,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/theme.js",
+      "etag": "\"93be4c758b6bfcb22a4fb5899d6de9db\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:02 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/theme.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "704e32c071f79497fa602c228b7ad051db07b40487b916b78226c3dcea5b24be",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/theme.js"
+    },
+    {
+      "content_length": 3796,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/totalSurplusChart.js",
+      "etag": "\"a2ef5d959424582035f29df718009aa7\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:17 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/totalSurplusChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "0321b634627469818e02e243d199529f3943286bba2a319484af44985063649e",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/totalSurplusChart.js"
+    },
+    {
+      "content_length": 11727,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/ubiTransferChart.js",
+      "etag": "\"00eee65afd57bfdb8f4526eb6d996f5a\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:04 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/ubiTransferChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5db75c314ea0be61de67866730b31b3f46cbab9bf5c6cb8808e1da96cb21ba82",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/ubiTransferChart.js"
+    },
+    {
+      "content_length": 584,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/wageIncomeChart.js",
+      "etag": "\"992d59551584603a5c6c32ab68a0c108\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:04 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/wageIncomeChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ec28f426e43260ba49930d8e2add57039b1b3fe67430b8b24924a473617fe555",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/wageIncomeChart.js"
+    },
+    {
+      "content_length": 1171,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/charts/wagesChart.js",
+      "etag": "\"07b9c3c90c5fe8e751c815f21c45196e\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:02 GMT",
+      "path": "sources/primary/site/economic-model/raw/charts/wagesChart.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2c9da416b0ddf7df254010baeb0d92d366913873181b1ad8ec5fc60415dbd47e",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/charts/wagesChart.js"
+    },
+    {
+      "content_length": 2500,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/copies-speed-labor.js?v=4",
+      "etag": "\"5416ffb8b7f0ac8855eb8b61ba52c9a4\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:18 GMT",
+      "path": "sources/primary/site/economic-model/raw/copies-speed-labor.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "743bdca191a2808c7193ba1de4b334c6b97857af044689ccc1d9cae45607544d",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/copies-speed-labor.js?v=4"
+    },
+    {
+      "content_length": 1128,
+      "content_type": "text/csv; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/default_scenario.csv",
+      "etag": "\"bcda8d09749a1237f06913d82ebff09a\"",
+      "last_modified": "Sat, 11 Jul 2026 05:43:37 GMT",
+      "path": "sources/primary/site/economic-model/raw/default_scenario.csv",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "566c276cdd00adcb8a3031fbeea5be537dbe435a0329e4b680e3f0f3b2b95347",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/default_scenario.csv"
+    },
+    {
+      "content_length": 432904,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/world",
+      "etag": "\"e569929826266a615729b2152924b45d\"",
+      "last_modified": "Sat, 11 Jul 2026 04:56:25 GMT",
+      "path": "sources/primary/site/economic-model/raw/index.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6a8602a703ecf22e6a7fd29f5c7bb68cd2f1c6bb129184de06f37139375c398b",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/world"
+    },
+    {
+      "content_length": 9970,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/ces.js",
+      "etag": "\"44f3254813d7dcfdf2c1e484878ea0e9\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:00 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/ces.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e1d65a78da41ceec9ab3a474f8aa6b6c96347a42f930dc90de8f88a9944f8c47",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/ces.js"
+    },
+    {
+      "content_length": 4862,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/constants.js",
+      "etag": "\"452e5489cbda4982a4871ce792ab04ee\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:00 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/constants.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7a95b96e3e70227e85a977db24f0bb60edbd716e9c377f6b686d6036940d328d",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/constants.js"
+    },
+    {
+      "content_length": 69165,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/costSide.js",
+      "etag": "\"af907d2156872c7f1b7b5141948401e3\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:11 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/costSide.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "cc61211fea96ab4da8d5ea3de65bd9c32132a1b3a2ac67cc0a92f5552a6468ff",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/costSide.js"
+    },
+    {
+      "content_length": 26487,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/distribution.js",
+      "etag": "\"7e503dd8c9e9044c5fafc0d50afb119d\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:01 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/distribution.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "97a0432fb9bc8139cd5bea9ba93df978fe17900ee26c87e12bbaa1fbd6ba30a4",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/distribution.js"
+    },
+    {
+      "content_length": 12337,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/interpolation.js",
+      "etag": "\"893441805340eaebcb75d5f04140635e\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:02 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/interpolation.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7eb855b6863cb58d83d0c8a41e14bcc4cf42db44f05773bd087011d4f81ccce0",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/interpolation.js"
+    },
+    {
+      "content_length": 12060,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/labor.js",
+      "etag": "\"c581b504adef23e1dd5fe5a3a06626f4\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:01 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/labor.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7696a6ac73a206716f3ffed9ab7b07b99a5bc083bef46bcc9628dc524fe32c04",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/labor.js"
+    },
+    {
+      "content_length": 7454,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/land.js",
+      "etag": "\"3ce815fa4c61d550f6176d7faa06c079\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:01 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/land.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f4e0c1dcf9728d1cadda6814cef1bebb77602935c6d532570a56bf6918498a94",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/land.js"
+    },
+    {
+      "content_length": 4804,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/production.js",
+      "etag": "\"fea8febe6499a791287a1d3d35a0d877\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:01 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/production.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "1e42b0cd7ba6efa8cccb8b895259aa5bcd89c35310f452765739d97bff89df30",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/production.js"
+    },
+    {
+      "content_length": 3872,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/sectorPrices.js",
+      "etag": "\"2dda1168b40bb36c1521e692e8e6c756\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:11 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/sectorPrices.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "2139ab5f0c504e6b0f6f8a3bb0a670a0433441ecc75409aebdbf36faea231795",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/sectorPrices.js"
+    },
+    {
+      "content_length": 17324,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/model/solvers.js",
+      "etag": "\"d5621cbd9b9bd40ff80d696dec3fcafb\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:01 GMT",
+      "path": "sources/primary/site/economic-model/raw/model/solvers.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5f6e2f0c50ac1460660735e6a5102adf02b52d5202d36de475b162684138dad7",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/model/solvers.js"
+    },
+    {
+      "content_length": 4017,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/params/params_china.js",
+      "etag": "\"56a31f730d7b4c5d2a14e82124f0b1b9\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:00 GMT",
+      "path": "sources/primary/site/economic-model/raw/params/params_china.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "32057bfb117ef30ef6e5d954a3bc3540665d017fe47c75311e830ba0032c0e17",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/params/params_china.js"
+    },
+    {
+      "content_length": 4175,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/params/params_us.js",
+      "etag": "\"8cdf64978fffc357ea23442b326aa2a4\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:00 GMT",
+      "path": "sources/primary/site/economic-model/raw/params/params_us.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "255fc7ec6b29daa3f5199c42bfdffdb605bdeafe9dbd02737f3da64a511efb80",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/params/params_us.js"
+    },
+    {
+      "content_length": 4088,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/params/params_world.js",
+      "etag": "\"1d716a32cf06d5ba9d8e676ade864ac9\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:00 GMT",
+      "path": "sources/primary/site/economic-model/raw/params/params_world.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "102fb160f19646230876d5e3816b7d7d802ad1e9741e9a6e0e7d687b0f176c09",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/params/params_world.js"
+    },
+    {
+      "content_length": 18679,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/src/ai-tab.js?v=10",
+      "etag": "\"35f9d090cc98b580391665bf00dbfb2a\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:19 GMT",
+      "path": "sources/primary/site/economic-model/raw/src/ai-tab.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "bd05e00ef4e09231e2a639ab2c962e8cb1d7a5f955f5da6556bccd4c72ea321d",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/src/ai-tab.js?v=10"
+    },
+    {
+      "content_length": 38630,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/src/curve-widget.js?v=3",
+      "etag": "\"52f72e752bf968a84e486b67b9b5d3a1\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:18 GMT",
+      "path": "sources/primary/site/economic-model/raw/src/curve-widget.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "eb4ae93b4e74b686a38f5d6f655e5a7c7912a507a0d54f6185d019e2fd0a7cbb",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/src/curve-widget.js?v=3"
+    },
+    {
+      "content_length": 83135,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/src/robotics.js?v=2",
+      "etag": "\"7d19023b01ff4a166393dba79ad3e9df\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:18 GMT",
+      "path": "sources/primary/site/economic-model/raw/src/robotics.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "40c2692f3fddc813efd4c5095bf4159f6e9b6a1a0ca0a2f0fbe9449088f4266c",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/src/robotics.js?v=2"
+    },
+    {
+      "content_length": 13698,
+      "content_type": "application/javascript; charset=utf-8",
+      "effective_url": "https://ai-2040.com/econ-explorer/ui/keypointCurve.js",
+      "etag": "\"93bf86e37b0758c65e47862fd92061ba\"",
+      "last_modified": "Sat, 11 Jul 2026 05:37:11 GMT",
+      "path": "sources/primary/site/economic-model/raw/ui/keypointCurve.js",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e1bd8740b2a173ce554561a1f30c9f8eb208a138192e43828aecb0605bcdb658",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/ui/keypointCurve.js"
+    },
+    {
+      "content_length": 567709,
+      "content_type": "application/pdf",
+      "effective_url": "https://ai-2040.com/econ-explorer/writeup.pdf",
+      "etag": "\"88fa7bddd6882c07ed67f7b58faee297\"",
+      "last_modified": "Sat, 11 Jul 2026 05:26:55 GMT",
+      "path": "sources/primary/site/economic-model/raw/writeup.pdf",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "37bc634b5205614f9a1832ad392f2d2e4a1dd55f3dcd44af2b4a8b97dbc332d6",
+      "status": 200,
+      "url": "https://ai-2040.com/econ-explorer/writeup.pdf"
+    },
+    {
+      "content_length": 50328,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/about",
+      "etag": "\"3007aad665c6ccc105448f230ee9c9dc\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/about.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "21b2d3c083bd1b89a069a82d2e6f515107928344cc4c5007b36e0cd0427493d1",
+      "status": 200,
+      "url": "https://ai-2040.com/about"
+    },
+    {
+      "content_length": 805127,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/footnotes",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/footnotes.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4cb784a34c358c0f35ac973b5d75040ffac0a9b2a3e286db18b9b37bfd5a4b10",
+      "status": 200,
+      "url": "https://ai-2040.com/footnotes"
+    },
+    {
+      "content_length": 1071826,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/",
+      "etag": "\"0770727d2ce3ec355c8b247d85f5a9ee\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/index.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "7e308288d2dbbf0fac6ec826b979124f713e4aee8542fd05276b45c782ecc023",
+      "status": 200,
+      "url": "https://ai-2040.com/"
+    },
+    {
+      "content_length": 54351,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements",
+      "etag": "\"fab3318d1ce90f55cbd92dee951afae6\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "e4a0e466fb3bab773d4aa20a57b08d2904ffd7ca91a5646f29c95f917c48eff3",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements"
+    },
+    {
+      "content_length": 247367,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/ai-for-epistemics",
+      "etag": "\"38323159c1202c2ec078065113237651\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/ai-for-epistemics.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b7d47d5ccbb2eba0ae1c5d89c2aa9d27add91fa57accf893ed6e6e99395943e0",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/ai-for-epistemics"
+    },
+    {
+      "content_length": 1932176,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/alignment-roadmap",
+      "etag": "\"60332f6e3718455c1493aaf3dc5d3dc9\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/alignment-roadmap.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c400de5ac2cbe8c80193e348f451031b717fce745030120f878dc37037c0314e",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/alignment-roadmap"
+    },
+    {
+      "content_length": 451783,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/capability-scaling-strategy",
+      "etag": "\"c82e808a5b906613fd132f4470a90cbb\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/capability-scaling-strategy.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "3b5d28102412e0772a02754efa3b3676a3c2f42cbd479d2808a3f2babf32f536",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/capability-scaling-strategy"
+    },
+    {
+      "content_length": 230183,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/comparing-possible-plans",
+      "etag": "\"ab3d300d96ad2c2a53936f46dd1b0a47\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/comparing-possible-plans.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "dc2e1afa282b94c0178bdc03bdc070e7b6f99e79381183877d5e25fc02dd551c",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/comparing-possible-plans"
+    },
+    {
+      "content_length": 2935751,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/compute-supplement",
+      "etag": "\"80b82dac5506c258c2f0a577039e2ca9\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/compute-supplement.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "b1dd60ecc14a9ea84c6a208ab6b9b8ed53aa8c0e49d09ec7ebd13aa3b7189e0e",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/compute-supplement"
+    },
+    {
+      "content_length": 1296254,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/covert-ai-projects",
+      "etag": "\"2a4a6a0dfdede191544021efa638641a\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/covert-ai-projects.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c08ae01e7dd9f68d72081bcbe5d5483f33320e39e1b6986811bd8a3365d6ccc5",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/covert-ai-projects"
+    },
+    {
+      "content_length": 708075,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/deal-decline",
+      "etag": "\"fd71241e34c1f8efad9e2872a8dea244\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/deal-decline.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f18e33bf6b257892739e85dcd6538f8081b8f36fbc81ca4ea143552aaa3639cc",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/deal-decline"
+    },
+    {
+      "content_length": 21256,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/econ-explorer",
+      "etag": "\"20323b5ede89cbfa9cae9196bfdfed75\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/econ-explorer.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8d243df3f701c7a7ca6602257724fea05f66bb02e7a735259f83dab893bf5e54",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/econ-explorer"
+    },
+    {
+      "content_length": 1317196,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/economics-of-plan-a",
+      "etag": "\"cd040103a5605da212edc604c25486d3\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/economics-of-plan-a.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "948e6290ca1095448549bedd6af284d124dcf09cecc6dec2a2f28393052b5bf7",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/economics-of-plan-a"
+    },
+    {
+      "content_length": 90892,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/faq",
+      "etag": "\"99f9b927b966b4d0d5f35ab6c9e2ffbe\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/faq.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "392a4b32f9d7fa030708a156a36b8fdb819a6242bead39d8b0073ff5457ace5d",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/faq"
+    },
+    {
+      "content_length": 56846,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/how-plan-a-solves-our-5-biggest-problems",
+      "etag": "\"236660de30a776e3fd90c1c80b4dca59\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/how-plan-a-solves-our-5-biggest-problems.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "a2aca70163d7efe0af36ff45a0fec57db98325395605ad5ab716cf512545cc06",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/how-plan-a-solves-our-5-biggest-problems"
+    },
+    {
+      "content_length": 724511,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/plan-a-assumptions",
+      "etag": "\"c0ae91a19a6aa1e3c8105c8f51115288\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/plan-a-assumptions.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "57c755bdf2cffe39c5234edb932c959ce72e17bd37c0278a7b84e4724f91e45e",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/plan-a-assumptions"
+    },
+    {
+      "content_length": 196754,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/security-in-plan-a",
+      "etag": "\"c64b5acfe54724bd6bf6c68965c82032\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/security-in-plan-a.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "6681b51ef21648efb1a26fb5c9c29f632e8972b150bfaf65b372d67c68ec578d",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/security-in-plan-a"
+    },
+    {
+      "content_length": 845680,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/space-governance-plan",
+      "etag": "\"a6cde13c8ca56b9a876c865afa694e91\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/space-governance-plan.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "f4b898e293f80032641ab3d1cb139f26b94ff9e8debd9bad86aa0973b8dfb76a",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/space-governance-plan"
+    },
+    {
+      "content_length": 257688,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/takeoff-supplement",
+      "etag": "\"0be0c4936ce5062114101f0764859e4e\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/takeoff-supplement.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "8368a9fe8ae61bf4a4a85901ff189ea384a50f3c139a7a0e664badb0ad4cbdb7",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/takeoff-supplement"
+    },
+    {
+      "content_length": 414029,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/transparency-plan",
+      "etag": "\"dfef912c6689bd3b1d1678c42c5ef4d9\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/transparency-plan.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "96d30298a3110a4294c28a25c550788b520d9e3bf7761c8744f05547b1edc33a",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/transparency-plan"
+    },
+    {
+      "content_length": 2013365,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/verification-plan",
+      "etag": "\"079894d2b12b01dfd06f0bdebbb73ddd\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/verification-plan.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "119977a0d41339503b9f2f5d1748150d9d7c416a473ea3b46b3c6a45a8e5684c",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/verification-plan"
+    },
+    {
+      "content_length": 175577,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://ai-2040.com/supplements/verification-plan/get-involved",
+      "etag": "\"bbc7ee13798cb711f17af1cc0bb82d9f\"",
+      "last_modified": null,
+      "path": "sources/primary/site/raw/pages/supplements/verification-plan/get-involved.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "19fc582b326c5a59d14b5f7d238238058187a8301c8cae74f5b05d8ff9329260",
+      "status": 200,
+      "url": "https://ai-2040.com/supplements/verification-plan/get-involved"
+    },
+    {
+      "content_length": 898,
+      "content_type": "application/json; charset=utf-8",
+      "effective_url": "https://publish.x.com/oembed?omit_script=true&dnt=true&url=https%3A%2F%2Fx.com%2FDKokotajlo%2Fstatus%2F2075251618728292464",
+      "etag": null,
+      "last_modified": "Sat, 11 Jul 2026 06:01:38 GMT",
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/quoted-context/2075251618728292464.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "c6417132ae2cf905426438383563666c3fa3da6469579d5cbf6a4f80cb38b57a",
+      "status": 200,
+      "url": "https://publish.twitter.com/oembed?omit_script=true&dnt=true&url=https%3A%2F%2Fx.com%2FDKokotajlo%2Fstatus%2F2075251618728292464"
+    },
+    {
+      "content_length": 72214,
+      "content_type": null,
+      "effective_url": "https://shots.threadreader.app/thread/2075300220624085241.jpg",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/screenshot.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "dac0dc6a6a4aa21895070d813b21fcf33c8d338033a369d8cf7c177ba8511dd5",
+      "status": 200,
+      "url": "https://threadreaderapp.com/images/screenshots/thread/2075300220624085241.jpg"
+    },
+    {
+      "content_length": 48985,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://threadreaderapp.com/thread/2075300220624085241.html",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "04ace2035ca0aa19771db4202c191a25c2e7f09a0980881edc8840ea532cff36",
+      "status": 200,
+      "url": "https://threadreaderapp.com/thread/2075300220624085241.html"
+    },
+    {
+      "content_length": 60256,
+      "content_type": null,
+      "effective_url": "https://shots.threadreader.app/thread/2075660927001608431.jpg",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/binarybits-2075660927001608431/screenshot.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "ad50bac3579fabf886e05f966865395174c5fd9dc7ad290adfee2ebefb5070fc",
+      "status": 200,
+      "url": "https://threadreaderapp.com/images/screenshots/thread/2075660927001608431.jpg"
+    },
+    {
+      "content_length": 48919,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://threadreaderapp.com/thread/2075660927001608431.html",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/binarybits-2075660927001608431/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "35473f2acdb02dd7136b8076e8882dcf98a6754b1915292554e96793de586e23",
+      "status": 200,
+      "url": "https://threadreaderapp.com/thread/2075660927001608431.html"
+    },
+    {
+      "content_length": 544,
+      "content_type": "application/json; charset=utf-8",
+      "effective_url": "https://hacker-news.firebaseio.com/v0/item/48848425.json",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/hacker-news-48848425/firebase-root.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "cfc5a4f780c3d82408bf1c74774e474021c346695d9168bedc3d70e1dc8a22d9",
+      "status": 200,
+      "url": "https://hacker-news.firebaseio.com/v0/item/48848425.json"
+    },
+    {
+      "content_length": 341211,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://news.ycombinator.com/item?id=48848425",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/hacker-news-48848425/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "729e1fdf022344c544e91491b53615f365b37acd39b019edba9127254b08425c",
+      "status": 200,
+      "url": "https://news.ycombinator.com/item?id=48848425"
+    },
+    {
+      "content_length": 134596,
+      "content_type": "application/json",
+      "effective_url": "https://hn.algolia.com/api/v1/items/48848425",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/hacker-news-48848425/thread.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "4c0424861a3370f1a884074a918a7d0a682267a7df727e79b108c43404106848",
+      "status": 200,
+      "url": "https://hn.algolia.com/api/v1/items/48848425"
+    },
+    {
+      "content_length": 120656,
+      "content_type": "image/jpeg",
+      "effective_url": "https://pbs.twimg.com/media/HMzOtpUawAUi-wW.jpg",
+      "etag": null,
+      "last_modified": "Thu, 09 Jul 2026 16:46:28 GMT",
+      "path": "sources/responses/seconds_0-2075262321266704769/media/HMzOtpUawAUi-wW.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "5abd0b89a633d485c5cc64a9cdde7427e52493fa31b06b5fc19665bdafb787ec",
+      "status": 200,
+      "url": "https://pbs.twimg.com/media/HMzOtpUawAUi-wW.jpg"
+    },
+    {
+      "content_length": 746,
+      "content_type": "application/json; charset=utf-8",
+      "effective_url": "https://publish.x.com/oembed?omit_script=true&dnt=true&url=https%3A%2F%2Fx.com%2FAndrewCurran_%2Fstatus%2F2075255225179627789",
+      "etag": null,
+      "last_modified": "Sat, 11 Jul 2026 06:01:36 GMT",
+      "path": "sources/responses/seconds_0-2075262321266704769/quoted-context/2075255225179627789.json",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "89cc57c36153a8a54c0de260e3f9d6804027753c1bbaf54133abd4a10994b2be",
+      "status": 200,
+      "url": "https://publish.twitter.com/oembed?omit_script=true&dnt=true&url=https%3A%2F%2Fx.com%2FAndrewCurran_%2Fstatus%2F2075255225179627789"
+    },
+    {
+      "content_length": 69467,
+      "content_type": null,
+      "effective_url": "https://shots.threadreader.app/thread/2075262321266704769.jpg",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/seconds_0-2075262321266704769/screenshot.jpg",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "178b30e07d02d375516318c88bbceca755096bec8c28b378b1d84535416a23f3",
+      "status": 200,
+      "url": "https://threadreaderapp.com/images/screenshots/thread/2075262321266704769.jpg"
+    },
+    {
+      "content_length": 48635,
+      "content_type": "text/html; charset=utf-8",
+      "effective_url": "https://threadreaderapp.com/thread/2075262321266704769.html",
+      "etag": null,
+      "last_modified": null,
+      "path": "sources/responses/seconds_0-2075262321266704769/source.html",
+      "retrieved_at": "2026-07-11T06:00:49+00:00",
+      "sha256": "bf208257969781d61d8641780dff811dbd79849316578a7cb88cd93de48b73a6",
+      "status": 200,
+      "url": "https://threadreaderapp.com/thread/2075262321266704769.html"
+    }
+  ],
+  "responses": [
+    {
+      "author": "Timothy B. Lee",
+      "handle": "binarybits",
+      "kind": "thread_reader",
+      "original_url": "https://twitter.com/binarybits/status/2075660927001608431",
+      "path": "sources/responses/binarybits-2075660927001608431/thread.md",
+      "posts": [
+        {
+          "post_id": "2075660927001608431",
+          "published_at": "2026-07-10T19:18:23.569+00:00",
+          "url": "https://x.com/binarybits/status/2075660927001608431"
+        },
+        {
+          "post_id": "2075662811359785005",
+          "published_at": "2026-07-10T19:25:52.835+00:00",
+          "url": "https://x.com/binarybits/status/2075662811359785005"
+        }
+      ],
+      "thread_id": "2075660927001608431",
+      "thread_url": "https://threadreaderapp.com/thread/2075660927001608431.html"
+    },
+    {
+      "author": "0.005 Seconds (3/694)",
+      "handle": "seconds_0",
+      "kind": "thread_reader",
+      "original_url": "https://twitter.com/seconds_0/status/2075262321266704769",
+      "path": "sources/responses/seconds_0-2075262321266704769/thread.md",
+      "posts": [
+        {
+          "post_id": "2075262321266704769",
+          "published_at": "2026-07-09T16:54:28.556+00:00",
+          "url": "https://x.com/seconds_0/status/2075262321266704769"
+        }
+      ],
+      "thread_id": "2075262321266704769",
+      "thread_url": "https://threadreaderapp.com/thread/2075262321266704769.html"
+    },
+    {
+      "author": "Anton Leicht",
+      "handle": "anton_d_leicht",
+      "kind": "thread_reader",
+      "original_url": "https://twitter.com/anton_d_leicht/status/2075300220624085241",
+      "path": "sources/responses/anton_d_leicht-2075300220624085241/thread.md",
+      "posts": [
+        {
+          "post_id": "2075300220624085241",
+          "published_at": "2026-07-09T19:25:04.467+00:00",
+          "url": "https://x.com/anton_d_leicht/status/2075300220624085241"
+        }
+      ],
+      "thread_id": "2075300220624085241",
+      "thread_url": "https://threadreaderapp.com/thread/2075300220624085241.html"
+    },
+    {
+      "author": "Hacker News community",
+      "comment_count": 211,
+      "comments": [
+        {
+          "author": "ChrisArchitect",
+          "comment_id": "48848474",
+          "created_at": "2026-07-09T16:25:24.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48848474"
+        },
+        {
+          "author": "cyberpunk",
+          "comment_id": "48848817",
+          "created_at": "2026-07-09T16:47:44.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48848817"
+        },
+        {
+          "author": "tfirst",
+          "comment_id": "48848922",
+          "created_at": "2026-07-09T16:54:06.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48848922"
+        },
+        {
+          "author": "arjie",
+          "comment_id": "48849749",
+          "created_at": "2026-07-09T17:44:33.000Z",
+          "depth": 1,
+          "parent_id": "48848922",
+          "url": "https://news.ycombinator.com/item?id=48849749"
+        },
+        {
+          "author": "tfirst",
+          "comment_id": "48849867",
+          "created_at": "2026-07-09T17:51:31.000Z",
+          "depth": 2,
+          "parent_id": "48849749",
+          "url": "https://news.ycombinator.com/item?id=48849867"
+        },
+        {
+          "author": "arjie",
+          "comment_id": "48849957",
+          "created_at": "2026-07-09T17:57:42.000Z",
+          "depth": 3,
+          "parent_id": "48849867",
+          "url": "https://news.ycombinator.com/item?id=48849957"
+        },
+        {
+          "author": "karahime",
+          "comment_id": "48866702",
+          "created_at": "2026-07-10T23:30:47.000Z",
+          "depth": 2,
+          "parent_id": "48849749",
+          "url": "https://news.ycombinator.com/item?id=48866702"
+        },
+        {
+          "author": "ajyoon",
+          "comment_id": "48868961",
+          "created_at": "2026-07-11T05:13:55.000Z",
+          "depth": 3,
+          "parent_id": "48866702",
+          "url": "https://news.ycombinator.com/item?id=48868961"
+        },
+        {
+          "author": "sheepscreek",
+          "comment_id": "48848963",
+          "created_at": "2026-07-09T16:57:06.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48848963"
+        },
+        {
+          "author": "joshstrange",
+          "comment_id": "48849070",
+          "created_at": "2026-07-09T17:04:30.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48849070"
+        },
+        {
+          "author": "Dig1t",
+          "comment_id": "48849350",
+          "created_at": "2026-07-09T17:20:54.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48849350"
+        },
+        {
+          "author": "joshstrange",
+          "comment_id": "48849426",
+          "created_at": "2026-07-09T17:24:46.000Z",
+          "depth": 2,
+          "parent_id": "48849350",
+          "url": "https://news.ycombinator.com/item?id=48849426"
+        },
+        {
+          "author": "rayiner",
+          "comment_id": "48849680",
+          "created_at": "2026-07-09T17:40:20.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48849680"
+        },
+        {
+          "author": "jst1fthsdys",
+          "comment_id": "48852758",
+          "created_at": "2026-07-09T21:43:12.000Z",
+          "depth": 2,
+          "parent_id": "48849680",
+          "url": "https://news.ycombinator.com/item?id=48852758"
+        },
+        {
+          "author": "reducesuffering",
+          "comment_id": "48852924",
+          "created_at": "2026-07-09T21:59:10.000Z",
+          "depth": 2,
+          "parent_id": "48849680",
+          "url": "https://news.ycombinator.com/item?id=48852924"
+        },
+        {
+          "author": "rayiner",
+          "comment_id": "48853639",
+          "created_at": "2026-07-09T23:11:49.000Z",
+          "depth": 3,
+          "parent_id": "48852924",
+          "url": "https://news.ycombinator.com/item?id=48853639"
+        },
+        {
+          "author": "hollerith",
+          "comment_id": "48854676",
+          "created_at": "2026-07-10T01:28:11.000Z",
+          "depth": 4,
+          "parent_id": "48853639",
+          "url": "https://news.ycombinator.com/item?id=48854676"
+        },
+        {
+          "author": "rayiner",
+          "comment_id": "48854943",
+          "created_at": "2026-07-10T02:11:20.000Z",
+          "depth": 5,
+          "parent_id": "48854676",
+          "url": "https://news.ycombinator.com/item?id=48854943"
+        },
+        {
+          "author": "gallerdude",
+          "comment_id": "48862542",
+          "created_at": "2026-07-10T17:05:25.000Z",
+          "depth": 6,
+          "parent_id": "48854943",
+          "url": "https://news.ycombinator.com/item?id=48862542"
+        },
+        {
+          "author": "tehjoker",
+          "comment_id": "48866552",
+          "created_at": "2026-07-10T23:13:32.000Z",
+          "depth": 6,
+          "parent_id": "48854943",
+          "url": "https://news.ycombinator.com/item?id=48866552"
+        },
+        {
+          "author": "wbl",
+          "comment_id": "48866701",
+          "created_at": "2026-07-10T23:30:45.000Z",
+          "depth": 7,
+          "parent_id": "48866552",
+          "url": "https://news.ycombinator.com/item?id=48866701"
+        },
+        {
+          "author": "hollerith",
+          "comment_id": "48868451",
+          "created_at": "2026-07-11T03:30:40.000Z",
+          "depth": 7,
+          "parent_id": "48866552",
+          "url": "https://news.ycombinator.com/item?id=48868451"
+        },
+        {
+          "author": "scj",
+          "comment_id": "48867236",
+          "created_at": "2026-07-11T00:41:04.000Z",
+          "depth": 6,
+          "parent_id": "48854943",
+          "url": "https://news.ycombinator.com/item?id=48867236"
+        },
+        {
+          "author": "AnimalMuppet",
+          "comment_id": "48854799",
+          "created_at": "2026-07-10T01:47:41.000Z",
+          "depth": 3,
+          "parent_id": "48852924",
+          "url": "https://news.ycombinator.com/item?id=48854799"
+        },
+        {
+          "author": "mikestorrent",
+          "comment_id": "48866913",
+          "created_at": "2026-07-10T23:59:09.000Z",
+          "depth": 4,
+          "parent_id": "48854799",
+          "url": "https://news.ycombinator.com/item?id=48866913"
+        },
+        {
+          "author": "jbxntuehineoh",
+          "comment_id": "48868211",
+          "created_at": "2026-07-11T02:51:59.000Z",
+          "depth": 5,
+          "parent_id": "48866913",
+          "url": "https://news.ycombinator.com/item?id=48868211"
+        },
+        {
+          "author": "kokotajlod",
+          "comment_id": "48849911",
+          "created_at": "2026-07-09T17:54:52.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48849911"
+        },
+        {
+          "author": "hollerith",
+          "comment_id": "48850280",
+          "created_at": "2026-07-09T18:19:53.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48850280"
+        },
+        {
+          "author": "joshstrange",
+          "comment_id": "48852412",
+          "created_at": "2026-07-09T21:09:35.000Z",
+          "depth": 2,
+          "parent_id": "48850280",
+          "url": "https://news.ycombinator.com/item?id=48852412"
+        },
+        {
+          "author": "arethuza",
+          "comment_id": "48850343",
+          "created_at": "2026-07-09T18:24:59.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48850343"
+        },
+        {
+          "author": "tim333",
+          "comment_id": "48857906",
+          "created_at": "2026-07-10T09:58:23.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48857906"
+        },
+        {
+          "author": "foobiekr",
+          "comment_id": "48866938",
+          "created_at": "2026-07-11T00:02:32.000Z",
+          "depth": 2,
+          "parent_id": "48857906",
+          "url": "https://news.ycombinator.com/item?id=48866938"
+        },
+        {
+          "author": "xtracto",
+          "comment_id": "48867167",
+          "created_at": "2026-07-11T00:32:05.000Z",
+          "depth": 3,
+          "parent_id": "48866938",
+          "url": "https://news.ycombinator.com/item?id=48867167"
+        },
+        {
+          "author": "4er_transform",
+          "comment_id": "48858920",
+          "created_at": "2026-07-10T12:24:36.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48858920"
+        },
+        {
+          "author": "tehjoker",
+          "comment_id": "48866455",
+          "created_at": "2026-07-10T23:04:23.000Z",
+          "depth": 2,
+          "parent_id": "48858920",
+          "url": "https://news.ycombinator.com/item?id=48866455"
+        },
+        {
+          "author": "mikestorrent",
+          "comment_id": "48866871",
+          "created_at": "2026-07-10T23:53:59.000Z",
+          "depth": 3,
+          "parent_id": "48866455",
+          "url": "https://news.ycombinator.com/item?id=48866871"
+        },
+        {
+          "author": "jbxntuehineoh",
+          "comment_id": "48868126",
+          "created_at": "2026-07-11T02:39:11.000Z",
+          "depth": 4,
+          "parent_id": "48866871",
+          "url": "https://news.ycombinator.com/item?id=48868126"
+        },
+        {
+          "author": "fwipsy",
+          "comment_id": "48867810",
+          "created_at": "2026-07-11T01:58:55.000Z",
+          "depth": 3,
+          "parent_id": "48866455",
+          "url": "https://news.ycombinator.com/item?id=48867810"
+        },
+        {
+          "author": "encomiast",
+          "comment_id": "48868708",
+          "created_at": "2026-07-11T04:20:27.000Z",
+          "depth": 2,
+          "parent_id": "48858920",
+          "url": "https://news.ycombinator.com/item?id=48868708"
+        },
+        {
+          "author": "QuadmasterXLII",
+          "comment_id": "48867142",
+          "created_at": "2026-07-11T00:29:10.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48867142"
+        },
+        {
+          "author": "erichocean",
+          "comment_id": "48867331",
+          "created_at": "2026-07-11T00:50:21.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48867331"
+        },
+        {
+          "author": "computably",
+          "comment_id": "48867488",
+          "created_at": "2026-07-11T01:09:51.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48867488"
+        },
+        {
+          "author": "sometimelurker",
+          "comment_id": "48867538",
+          "created_at": "2026-07-11T01:17:02.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48867538"
+        },
+        {
+          "author": "voidmain",
+          "comment_id": "48867947",
+          "created_at": "2026-07-11T02:17:15.000Z",
+          "depth": 2,
+          "parent_id": "48867538",
+          "url": "https://news.ycombinator.com/item?id=48867947"
+        },
+        {
+          "author": "throwaway27448",
+          "comment_id": "48868487",
+          "created_at": "2026-07-11T03:37:14.000Z",
+          "depth": 2,
+          "parent_id": "48867538",
+          "url": "https://news.ycombinator.com/item?id=48868487"
+        },
+        {
+          "author": "ajyoon",
+          "comment_id": "48868917",
+          "created_at": "2026-07-11T05:04:00.000Z",
+          "depth": 3,
+          "parent_id": "48868487",
+          "url": "https://news.ycombinator.com/item?id=48868917"
+        },
+        {
+          "author": "throwaway27448",
+          "comment_id": "48869097",
+          "created_at": "2026-07-11T05:39:08.000Z",
+          "depth": 4,
+          "parent_id": "48868917",
+          "url": "https://news.ycombinator.com/item?id=48869097"
+        },
+        {
+          "author": "browski",
+          "comment_id": "48868006",
+          "created_at": "2026-07-11T02:23:49.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48868006"
+        },
+        {
+          "author": "alex_young",
+          "comment_id": "48868328",
+          "created_at": "2026-07-11T03:10:22.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48868328"
+        },
+        {
+          "author": "magicalist",
+          "comment_id": "48868450",
+          "created_at": "2026-07-11T03:30:36.000Z",
+          "depth": 2,
+          "parent_id": "48868328",
+          "url": "https://news.ycombinator.com/item?id=48868450"
+        },
+        {
+          "author": "nharziro",
+          "comment_id": "48868503",
+          "created_at": "2026-07-11T03:40:51.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48868503"
+        },
+        {
+          "author": "HaloZero",
+          "comment_id": "48868696",
+          "created_at": "2026-07-11T04:18:12.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48868696"
+        },
+        {
+          "author": "aarondong",
+          "comment_id": "48869183",
+          "created_at": "2026-07-11T05:57:36.000Z",
+          "depth": 1,
+          "parent_id": "48849070",
+          "url": "https://news.ycombinator.com/item?id=48869183"
+        },
+        {
+          "author": "ibaikov",
+          "comment_id": "48849091",
+          "created_at": "2026-07-09T17:05:53.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48849091"
+        },
+        {
+          "author": "kennywinker",
+          "comment_id": "48850458",
+          "created_at": "2026-07-09T18:33:05.000Z",
+          "depth": 1,
+          "parent_id": "48849091",
+          "url": "https://news.ycombinator.com/item?id=48850458"
+        },
+        {
+          "author": "alecco",
+          "comment_id": "48849195",
+          "created_at": "2026-07-09T17:12:44.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48849195"
+        },
+        {
+          "author": "jabedude",
+          "comment_id": "48849504",
+          "created_at": "2026-07-09T17:29:32.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48849504"
+        },
+        {
+          "author": "kokotajlod",
+          "comment_id": "48849851",
+          "created_at": "2026-07-09T17:50:22.000Z",
+          "depth": 1,
+          "parent_id": "48849504",
+          "url": "https://news.ycombinator.com/item?id=48849851"
+        },
+        {
+          "author": "ipnon",
+          "comment_id": "48849591",
+          "created_at": "2026-07-09T17:35:01.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48849591"
+        },
+        {
+          "author": "icandoit",
+          "comment_id": "48852824",
+          "created_at": "2026-07-09T21:49:37.000Z",
+          "depth": 1,
+          "parent_id": "48849591",
+          "url": "https://news.ycombinator.com/item?id=48852824"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48855328",
+          "created_at": "2026-07-10T03:12:29.000Z",
+          "depth": 1,
+          "parent_id": "48849591",
+          "url": "https://news.ycombinator.com/item?id=48855328"
+        },
+        {
+          "author": "hkalbasi",
+          "comment_id": "48867639",
+          "created_at": "2026-07-11T01:32:38.000Z",
+          "depth": 2,
+          "parent_id": "48855328",
+          "url": "https://news.ycombinator.com/item?id=48867639"
+        },
+        {
+          "author": "po1nt",
+          "comment_id": "48849689",
+          "created_at": "2026-07-09T17:40:43.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48849689"
+        },
+        {
+          "author": "icandoit",
+          "comment_id": "48852708",
+          "created_at": "2026-07-09T21:38:35.000Z",
+          "depth": 1,
+          "parent_id": "48849689",
+          "url": "https://news.ycombinator.com/item?id=48852708"
+        },
+        {
+          "author": "nozzlegear",
+          "comment_id": "48853215",
+          "created_at": "2026-07-09T22:28:06.000Z",
+          "depth": 2,
+          "parent_id": "48852708",
+          "url": "https://news.ycombinator.com/item?id=48853215"
+        },
+        {
+          "author": "po1nt",
+          "comment_id": "48860668",
+          "created_at": "2026-07-10T14:40:51.000Z",
+          "depth": 2,
+          "parent_id": "48852708",
+          "url": "https://news.ycombinator.com/item?id=48860668"
+        },
+        {
+          "author": "timmytokyo",
+          "comment_id": "48862136",
+          "created_at": "2026-07-10T16:28:49.000Z",
+          "depth": 1,
+          "parent_id": "48849689",
+          "url": "https://news.ycombinator.com/item?id=48862136"
+        },
+        {
+          "author": "sometimelurker",
+          "comment_id": "48867565",
+          "created_at": "2026-07-11T01:20:07.000Z",
+          "depth": 1,
+          "parent_id": "48849689",
+          "url": "https://news.ycombinator.com/item?id=48867565"
+        },
+        {
+          "author": "timmytokyo",
+          "comment_id": "48868014",
+          "created_at": "2026-07-11T02:25:28.000Z",
+          "depth": 2,
+          "parent_id": "48867565",
+          "url": "https://news.ycombinator.com/item?id=48868014"
+        },
+        {
+          "author": "kennywinker",
+          "comment_id": "48850433",
+          "created_at": "2026-07-09T18:31:07.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48850433"
+        },
+        {
+          "author": "Cyclical",
+          "comment_id": "48855053",
+          "created_at": "2026-07-10T02:29:10.000Z",
+          "depth": 1,
+          "parent_id": "48850433",
+          "url": "https://news.ycombinator.com/item?id=48855053"
+        },
+        {
+          "author": "kennywinker",
+          "comment_id": "48855782",
+          "created_at": "2026-07-10T04:34:26.000Z",
+          "depth": 2,
+          "parent_id": "48855053",
+          "url": "https://news.ycombinator.com/item?id=48855782"
+        },
+        {
+          "author": "gallerdude",
+          "comment_id": "48861793",
+          "created_at": "2026-07-10T16:03:58.000Z",
+          "depth": 3,
+          "parent_id": "48855782",
+          "url": "https://news.ycombinator.com/item?id=48861793"
+        },
+        {
+          "author": "nxc18",
+          "comment_id": "48866556",
+          "created_at": "2026-07-10T23:14:06.000Z",
+          "depth": 4,
+          "parent_id": "48861793",
+          "url": "https://news.ycombinator.com/item?id=48866556"
+        },
+        {
+          "author": "lewi",
+          "comment_id": "48866635",
+          "created_at": "2026-07-10T23:22:58.000Z",
+          "depth": 5,
+          "parent_id": "48866556",
+          "url": "https://news.ycombinator.com/item?id=48866635"
+        },
+        {
+          "author": "gabriel-uribe",
+          "comment_id": "48866815",
+          "created_at": "2026-07-10T23:46:25.000Z",
+          "depth": 5,
+          "parent_id": "48866556",
+          "url": "https://news.ycombinator.com/item?id=48866815"
+        },
+        {
+          "author": "mikestorrent",
+          "comment_id": "48866997",
+          "created_at": "2026-07-11T00:08:56.000Z",
+          "depth": 6,
+          "parent_id": "48866815",
+          "url": "https://news.ycombinator.com/item?id=48866997"
+        },
+        {
+          "author": "Timwi",
+          "comment_id": "48867559",
+          "created_at": "2026-07-11T01:19:20.000Z",
+          "depth": 7,
+          "parent_id": "48866997",
+          "url": "https://news.ycombinator.com/item?id=48867559"
+        },
+        {
+          "author": "gabriel-uribe",
+          "comment_id": "48867644",
+          "created_at": "2026-07-11T01:32:57.000Z",
+          "depth": 8,
+          "parent_id": "48867559",
+          "url": "https://news.ycombinator.com/item?id=48867644"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48868886",
+          "created_at": "2026-07-11T04:56:17.000Z",
+          "depth": 8,
+          "parent_id": "48867559",
+          "url": "https://news.ycombinator.com/item?id=48868886"
+        },
+        {
+          "author": "recursive",
+          "comment_id": "48867269",
+          "created_at": "2026-07-11T00:45:18.000Z",
+          "depth": 6,
+          "parent_id": "48866815",
+          "url": "https://news.ycombinator.com/item?id=48867269"
+        },
+        {
+          "author": "gamblor956",
+          "comment_id": "48868287",
+          "created_at": "2026-07-11T03:02:05.000Z",
+          "depth": 6,
+          "parent_id": "48866815",
+          "url": "https://news.ycombinator.com/item?id=48868287"
+        },
+        {
+          "author": "gabriel-uribe",
+          "comment_id": "48868620",
+          "created_at": "2026-07-11T04:05:00.000Z",
+          "depth": 7,
+          "parent_id": "48868287",
+          "url": "https://news.ycombinator.com/item?id=48868620"
+        },
+        {
+          "author": "fragmede",
+          "comment_id": "48867790",
+          "created_at": "2026-07-11T01:55:20.000Z",
+          "depth": 5,
+          "parent_id": "48866556",
+          "url": "https://news.ycombinator.com/item?id=48867790"
+        },
+        {
+          "author": "leoc",
+          "comment_id": "48867537",
+          "created_at": "2026-07-11T01:16:56.000Z",
+          "depth": 2,
+          "parent_id": "48855053",
+          "url": "https://news.ycombinator.com/item?id=48867537"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48868751",
+          "created_at": "2026-07-11T04:28:05.000Z",
+          "depth": 3,
+          "parent_id": "48867537",
+          "url": "https://news.ycombinator.com/item?id=48868751"
+        },
+        {
+          "author": "Enginerrrd",
+          "comment_id": "48867448",
+          "created_at": "2026-07-11T01:04:49.000Z",
+          "depth": 1,
+          "parent_id": "48850433",
+          "url": "https://news.ycombinator.com/item?id=48867448"
+        },
+        {
+          "author": "Petersipoi",
+          "comment_id": "48869078",
+          "created_at": "2026-07-11T05:35:17.000Z",
+          "depth": 1,
+          "parent_id": "48850433",
+          "url": "https://news.ycombinator.com/item?id=48869078"
+        },
+        {
+          "author": "a_vanderbilt",
+          "comment_id": "48850447",
+          "created_at": "2026-07-09T18:32:27.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48850447"
+        },
+        {
+          "author": "skybrian",
+          "comment_id": "48866675",
+          "created_at": "2026-07-10T23:27:23.000Z",
+          "depth": 1,
+          "parent_id": "48850447",
+          "url": "https://news.ycombinator.com/item?id=48866675"
+        },
+        {
+          "author": "CamperBob2",
+          "comment_id": "48866905",
+          "created_at": "2026-07-10T23:58:27.000Z",
+          "depth": 2,
+          "parent_id": "48866675",
+          "url": "https://news.ycombinator.com/item?id=48866905"
+        },
+        {
+          "author": "foobiekr",
+          "comment_id": "48866954",
+          "created_at": "2026-07-11T00:03:51.000Z",
+          "depth": 2,
+          "parent_id": "48866675",
+          "url": "https://news.ycombinator.com/item?id=48866954"
+        },
+        {
+          "author": "markstos",
+          "comment_id": "48867173",
+          "created_at": "2026-07-11T00:32:25.000Z",
+          "depth": 3,
+          "parent_id": "48866954",
+          "url": "https://news.ycombinator.com/item?id=48867173"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48867258",
+          "created_at": "2026-07-11T00:43:15.000Z",
+          "depth": 2,
+          "parent_id": "48866675",
+          "url": "https://news.ycombinator.com/item?id=48867258"
+        },
+        {
+          "author": "skybrian",
+          "comment_id": "48867539",
+          "created_at": "2026-07-11T01:17:04.000Z",
+          "depth": 3,
+          "parent_id": "48867258",
+          "url": "https://news.ycombinator.com/item?id=48867539"
+        },
+        {
+          "author": "burlesona",
+          "comment_id": "48868259",
+          "created_at": "2026-07-11T02:58:26.000Z",
+          "depth": 2,
+          "parent_id": "48866675",
+          "url": "https://news.ycombinator.com/item?id=48868259"
+        },
+        {
+          "author": "Grombobulous",
+          "comment_id": "48868631",
+          "created_at": "2026-07-11T04:07:17.000Z",
+          "depth": 2,
+          "parent_id": "48866675",
+          "url": "https://news.ycombinator.com/item?id=48868631"
+        },
+        {
+          "author": "BurningFrog",
+          "comment_id": "48867045",
+          "created_at": "2026-07-11T00:15:51.000Z",
+          "depth": 1,
+          "parent_id": "48850447",
+          "url": "https://news.ycombinator.com/item?id=48867045"
+        },
+        {
+          "author": "tired-turtle",
+          "comment_id": "48868115",
+          "created_at": "2026-07-11T02:37:39.000Z",
+          "depth": 2,
+          "parent_id": "48867045",
+          "url": "https://news.ycombinator.com/item?id=48868115"
+        },
+        {
+          "author": "kypro",
+          "comment_id": "48867592",
+          "created_at": "2026-07-11T01:24:23.000Z",
+          "depth": 1,
+          "parent_id": "48850447",
+          "url": "https://news.ycombinator.com/item?id=48867592"
+        },
+        {
+          "author": "somebodythere",
+          "comment_id": "48868022",
+          "created_at": "2026-07-11T02:26:13.000Z",
+          "depth": 2,
+          "parent_id": "48867592",
+          "url": "https://news.ycombinator.com/item?id=48868022"
+        },
+        {
+          "author": "modeless",
+          "comment_id": "48850862",
+          "created_at": "2026-07-09T19:04:14.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48850862"
+        },
+        {
+          "author": "icandoit",
+          "comment_id": "48852492",
+          "created_at": "2026-07-09T21:16:25.000Z",
+          "depth": 1,
+          "parent_id": "48850862",
+          "url": "https://news.ycombinator.com/item?id=48852492"
+        },
+        {
+          "author": "BurningFrog",
+          "comment_id": "48867022",
+          "created_at": "2026-07-11T00:12:28.000Z",
+          "depth": 2,
+          "parent_id": "48852492",
+          "url": "https://news.ycombinator.com/item?id=48867022"
+        },
+        {
+          "author": "sometimelurker",
+          "comment_id": "48867553",
+          "created_at": "2026-07-11T01:18:29.000Z",
+          "depth": 1,
+          "parent_id": "48850862",
+          "url": "https://news.ycombinator.com/item?id=48867553"
+        },
+        {
+          "author": "oezi",
+          "comment_id": "48852241",
+          "created_at": "2026-07-09T20:55:32.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48852241"
+        },
+        {
+          "author": "geraneum",
+          "comment_id": "48866811",
+          "created_at": "2026-07-10T23:45:11.000Z",
+          "depth": 1,
+          "parent_id": "48852241",
+          "url": "https://news.ycombinator.com/item?id=48866811"
+        },
+        {
+          "author": "mfitton",
+          "comment_id": "48869037",
+          "created_at": "2026-07-11T05:27:16.000Z",
+          "depth": 1,
+          "parent_id": "48852241",
+          "url": "https://news.ycombinator.com/item?id=48869037"
+        },
+        {
+          "author": "jawiggins",
+          "comment_id": "48852619",
+          "created_at": "2026-07-09T21:30:48.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48852619"
+        },
+        {
+          "author": "icandoit",
+          "comment_id": "48853012",
+          "created_at": "2026-07-09T22:08:17.000Z",
+          "depth": 1,
+          "parent_id": "48852619",
+          "url": "https://news.ycombinator.com/item?id=48853012"
+        },
+        {
+          "author": "2001zhaozhao",
+          "comment_id": "48853984",
+          "created_at": "2026-07-09T23:45:44.000Z",
+          "depth": 1,
+          "parent_id": "48852619",
+          "url": "https://news.ycombinator.com/item?id=48853984"
+        },
+        {
+          "author": "adt",
+          "comment_id": "48853038",
+          "created_at": "2026-07-09T22:10:38.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48853038"
+        },
+        {
+          "author": "2001zhaozhao",
+          "comment_id": "48853913",
+          "created_at": "2026-07-09T23:39:33.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48853913"
+        },
+        {
+          "author": "PaulHoule",
+          "comment_id": "48854811",
+          "created_at": "2026-07-10T01:49:18.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48854811"
+        },
+        {
+          "author": "stahhhpit",
+          "comment_id": "48866425",
+          "created_at": "2026-07-10T23:01:40.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48866425"
+        },
+        {
+          "author": "SubiculumCode",
+          "comment_id": "48866572",
+          "created_at": "2026-07-10T23:16:22.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48866572"
+        },
+        {
+          "author": "supern0va",
+          "comment_id": "48866638",
+          "created_at": "2026-07-10T23:23:16.000Z",
+          "depth": 1,
+          "parent_id": "48866572",
+          "url": "https://news.ycombinator.com/item?id=48866638"
+        },
+        {
+          "author": "SubiculumCode",
+          "comment_id": "48866729",
+          "created_at": "2026-07-10T23:33:45.000Z",
+          "depth": 2,
+          "parent_id": "48866638",
+          "url": "https://news.ycombinator.com/item?id=48866729"
+        },
+        {
+          "author": "supern0va",
+          "comment_id": "48866806",
+          "created_at": "2026-07-10T23:44:38.000Z",
+          "depth": 3,
+          "parent_id": "48866729",
+          "url": "https://news.ycombinator.com/item?id=48866806"
+        },
+        {
+          "author": "foobiekr",
+          "comment_id": "48866961",
+          "created_at": "2026-07-11T00:04:32.000Z",
+          "depth": 2,
+          "parent_id": "48866638",
+          "url": "https://news.ycombinator.com/item?id=48866961"
+        },
+        {
+          "author": "hkalbasi",
+          "comment_id": "48867589",
+          "created_at": "2026-07-11T01:23:47.000Z",
+          "depth": 2,
+          "parent_id": "48866638",
+          "url": "https://news.ycombinator.com/item?id=48867589"
+        },
+        {
+          "author": "sometimelurker",
+          "comment_id": "48867574",
+          "created_at": "2026-07-11T01:21:11.000Z",
+          "depth": 1,
+          "parent_id": "48866572",
+          "url": "https://news.ycombinator.com/item?id=48867574"
+        },
+        {
+          "author": "fuddle",
+          "comment_id": "48866592",
+          "created_at": "2026-07-10T23:18:03.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48866592"
+        },
+        {
+          "author": "BobbyJo",
+          "comment_id": "48867034",
+          "created_at": "2026-07-11T00:14:18.000Z",
+          "depth": 1,
+          "parent_id": "48866592",
+          "url": "https://news.ycombinator.com/item?id=48867034"
+        },
+        {
+          "author": "dmix",
+          "comment_id": "48866706",
+          "created_at": "2026-07-10T23:30:54.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48866706"
+        },
+        {
+          "author": "WarmWash",
+          "comment_id": "48866746",
+          "created_at": "2026-07-10T23:35:33.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48866746"
+        },
+        {
+          "author": "bluefirebrand",
+          "comment_id": "48866819",
+          "created_at": "2026-07-10T23:48:06.000Z",
+          "depth": 2,
+          "parent_id": "48866746",
+          "url": "https://news.ycombinator.com/item?id=48866819"
+        },
+        {
+          "author": "throwup238",
+          "comment_id": "48866858",
+          "created_at": "2026-07-10T23:52:19.000Z",
+          "depth": 3,
+          "parent_id": "48866819",
+          "url": "https://news.ycombinator.com/item?id=48866858"
+        },
+        {
+          "author": "mysterydip",
+          "comment_id": "48867196",
+          "created_at": "2026-07-11T00:35:14.000Z",
+          "depth": 3,
+          "parent_id": "48866819",
+          "url": "https://news.ycombinator.com/item?id=48867196"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867367",
+          "created_at": "2026-07-11T00:53:58.000Z",
+          "depth": 3,
+          "parent_id": "48866819",
+          "url": "https://news.ycombinator.com/item?id=48867367"
+        },
+        {
+          "author": "viccis",
+          "comment_id": "48867991",
+          "created_at": "2026-07-11T02:21:25.000Z",
+          "depth": 4,
+          "parent_id": "48867367",
+          "url": "https://news.ycombinator.com/item?id=48867991"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48868728",
+          "created_at": "2026-07-11T04:25:44.000Z",
+          "depth": 5,
+          "parent_id": "48867991",
+          "url": "https://news.ycombinator.com/item?id=48868728"
+        },
+        {
+          "author": "bluefirebrand",
+          "comment_id": "48869017",
+          "created_at": "2026-07-11T05:23:50.000Z",
+          "depth": 6,
+          "parent_id": "48868728",
+          "url": "https://news.ycombinator.com/item?id=48869017"
+        },
+        {
+          "author": "akudha",
+          "comment_id": "48867618",
+          "created_at": "2026-07-11T01:29:22.000Z",
+          "depth": 3,
+          "parent_id": "48866819",
+          "url": "https://news.ycombinator.com/item?id=48867618"
+        },
+        {
+          "author": "supern0va",
+          "comment_id": "48866873",
+          "created_at": "2026-07-10T23:54:07.000Z",
+          "depth": 2,
+          "parent_id": "48866746",
+          "url": "https://news.ycombinator.com/item?id=48866873"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867348",
+          "created_at": "2026-07-11T00:52:23.000Z",
+          "depth": 3,
+          "parent_id": "48866873",
+          "url": "https://news.ycombinator.com/item?id=48867348"
+        },
+        {
+          "author": "supern0va",
+          "comment_id": "48867558",
+          "created_at": "2026-07-11T01:19:11.000Z",
+          "depth": 4,
+          "parent_id": "48867348",
+          "url": "https://news.ycombinator.com/item?id=48867558"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867946",
+          "created_at": "2026-07-11T02:16:45.000Z",
+          "depth": 5,
+          "parent_id": "48867558",
+          "url": "https://news.ycombinator.com/item?id=48867946"
+        },
+        {
+          "author": "supern0va",
+          "comment_id": "48868545",
+          "created_at": "2026-07-11T03:48:55.000Z",
+          "depth": 6,
+          "parent_id": "48867946",
+          "url": "https://news.ycombinator.com/item?id=48868545"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48868831",
+          "created_at": "2026-07-11T04:48:16.000Z",
+          "depth": 7,
+          "parent_id": "48868545",
+          "url": "https://news.ycombinator.com/item?id=48868831"
+        },
+        {
+          "author": "swatcoder",
+          "comment_id": "48866925",
+          "created_at": "2026-07-11T00:01:00.000Z",
+          "depth": 2,
+          "parent_id": "48866746",
+          "url": "https://news.ycombinator.com/item?id=48866925"
+        },
+        {
+          "author": "marcosdumay",
+          "comment_id": "48867046",
+          "created_at": "2026-07-11T00:15:53.000Z",
+          "depth": 3,
+          "parent_id": "48866925",
+          "url": "https://news.ycombinator.com/item?id=48867046"
+        },
+        {
+          "author": "swatcoder",
+          "comment_id": "48867209",
+          "created_at": "2026-07-11T00:37:31.000Z",
+          "depth": 4,
+          "parent_id": "48867046",
+          "url": "https://news.ycombinator.com/item?id=48867209"
+        },
+        {
+          "author": "marcosdumay",
+          "comment_id": "48867305",
+          "created_at": "2026-07-11T00:48:29.000Z",
+          "depth": 5,
+          "parent_id": "48867209",
+          "url": "https://news.ycombinator.com/item?id=48867305"
+        },
+        {
+          "author": "swatcoder",
+          "comment_id": "48867329",
+          "created_at": "2026-07-11T00:50:16.000Z",
+          "depth": 6,
+          "parent_id": "48867305",
+          "url": "https://news.ycombinator.com/item?id=48867329"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867339",
+          "created_at": "2026-07-11T00:51:24.000Z",
+          "depth": 5,
+          "parent_id": "48867209",
+          "url": "https://news.ycombinator.com/item?id=48867339"
+        },
+        {
+          "author": "WarmWash",
+          "comment_id": "48867687",
+          "created_at": "2026-07-11T01:39:42.000Z",
+          "depth": 5,
+          "parent_id": "48867209",
+          "url": "https://news.ycombinator.com/item?id=48867687"
+        },
+        {
+          "author": "anuramat",
+          "comment_id": "48867199",
+          "created_at": "2026-07-11T00:35:36.000Z",
+          "depth": 3,
+          "parent_id": "48866925",
+          "url": "https://news.ycombinator.com/item?id=48867199"
+        },
+        {
+          "author": "ekelsen",
+          "comment_id": "48867250",
+          "created_at": "2026-07-11T00:42:25.000Z",
+          "depth": 3,
+          "parent_id": "48866925",
+          "url": "https://news.ycombinator.com/item?id=48867250"
+        },
+        {
+          "author": "mrdomino-",
+          "comment_id": "48867272",
+          "created_at": "2026-07-11T00:45:29.000Z",
+          "depth": 4,
+          "parent_id": "48867250",
+          "url": "https://news.ycombinator.com/item?id=48867272"
+        },
+        {
+          "author": "ekelsen",
+          "comment_id": "48867344",
+          "created_at": "2026-07-11T00:52:02.000Z",
+          "depth": 5,
+          "parent_id": "48867272",
+          "url": "https://news.ycombinator.com/item?id=48867344"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867320",
+          "created_at": "2026-07-11T00:49:45.000Z",
+          "depth": 4,
+          "parent_id": "48867250",
+          "url": "https://news.ycombinator.com/item?id=48867320"
+        },
+        {
+          "author": "ekelsen",
+          "comment_id": "48867353",
+          "created_at": "2026-07-11T00:52:51.000Z",
+          "depth": 5,
+          "parent_id": "48867320",
+          "url": "https://news.ycombinator.com/item?id=48867353"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867970",
+          "created_at": "2026-07-11T02:19:13.000Z",
+          "depth": 6,
+          "parent_id": "48867353",
+          "url": "https://news.ycombinator.com/item?id=48867970"
+        },
+        {
+          "author": "ekelsen",
+          "comment_id": "48868348",
+          "created_at": "2026-07-11T03:12:59.000Z",
+          "depth": 7,
+          "parent_id": "48867970",
+          "url": "https://news.ycombinator.com/item?id=48868348"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48868745",
+          "created_at": "2026-07-11T04:27:16.000Z",
+          "depth": 8,
+          "parent_id": "48868348",
+          "url": "https://news.ycombinator.com/item?id=48868745"
+        },
+        {
+          "author": "shermantanktop",
+          "comment_id": "48867400",
+          "created_at": "2026-07-11T00:58:17.000Z",
+          "depth": 4,
+          "parent_id": "48867250",
+          "url": "https://news.ycombinator.com/item?id=48867400"
+        },
+        {
+          "author": "Aurornis",
+          "comment_id": "48869125",
+          "created_at": "2026-07-11T05:44:29.000Z",
+          "depth": 3,
+          "parent_id": "48866925",
+          "url": "https://news.ycombinator.com/item?id=48869125"
+        },
+        {
+          "author": "dirtbag__dad",
+          "comment_id": "48867089",
+          "created_at": "2026-07-11T00:22:28.000Z",
+          "depth": 2,
+          "parent_id": "48866746",
+          "url": "https://news.ycombinator.com/item?id=48867089"
+        },
+        {
+          "author": "lordgilman",
+          "comment_id": "48868245",
+          "created_at": "2026-07-11T02:56:20.000Z",
+          "depth": 3,
+          "parent_id": "48867089",
+          "url": "https://news.ycombinator.com/item?id=48868245"
+        },
+        {
+          "author": "coffeefirst",
+          "comment_id": "48867005",
+          "created_at": "2026-07-11T00:09:41.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867005"
+        },
+        {
+          "author": "dmix",
+          "comment_id": "48867032",
+          "created_at": "2026-07-11T00:13:41.000Z",
+          "depth": 2,
+          "parent_id": "48867005",
+          "url": "https://news.ycombinator.com/item?id=48867032"
+        },
+        {
+          "author": "computably",
+          "comment_id": "48867120",
+          "created_at": "2026-07-11T00:26:05.000Z",
+          "depth": 3,
+          "parent_id": "48867032",
+          "url": "https://news.ycombinator.com/item?id=48867120"
+        },
+        {
+          "author": "dmix",
+          "comment_id": "48868076",
+          "created_at": "2026-07-11T02:33:08.000Z",
+          "depth": 4,
+          "parent_id": "48867120",
+          "url": "https://news.ycombinator.com/item?id=48868076"
+        },
+        {
+          "author": "magicalist",
+          "comment_id": "48868495",
+          "created_at": "2026-07-11T03:39:17.000Z",
+          "depth": 5,
+          "parent_id": "48868076",
+          "url": "https://news.ycombinator.com/item?id=48868495"
+        },
+        {
+          "author": "CamperBob2",
+          "comment_id": "48869043",
+          "created_at": "2026-07-11T05:28:39.000Z",
+          "depth": 5,
+          "parent_id": "48868076",
+          "url": "https://news.ycombinator.com/item?id=48869043"
+        },
+        {
+          "author": "munificent",
+          "comment_id": "48867511",
+          "created_at": "2026-07-11T01:13:10.000Z",
+          "depth": 2,
+          "parent_id": "48867005",
+          "url": "https://news.ycombinator.com/item?id=48867511"
+        },
+        {
+          "author": "trollbridge",
+          "comment_id": "48867310",
+          "created_at": "2026-07-11T00:48:50.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867310"
+        },
+        {
+          "author": "sublinear",
+          "comment_id": "48867340",
+          "created_at": "2026-07-11T00:51:25.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867340"
+        },
+        {
+          "author": "sometimelurker",
+          "comment_id": "48867526",
+          "created_at": "2026-07-11T01:14:46.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867526"
+        },
+        {
+          "author": "morpheos137",
+          "comment_id": "48867638",
+          "created_at": "2026-07-11T01:32:37.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867638"
+        },
+        {
+          "author": "mangogogo",
+          "comment_id": "48867662",
+          "created_at": "2026-07-11T01:35:50.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867662"
+        },
+        {
+          "author": "hn_throwaway_99",
+          "comment_id": "48867816",
+          "created_at": "2026-07-11T01:59:28.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48867816"
+        },
+        {
+          "author": "dmix",
+          "comment_id": "48868236",
+          "created_at": "2026-07-11T02:55:24.000Z",
+          "depth": 2,
+          "parent_id": "48867816",
+          "url": "https://news.ycombinator.com/item?id=48868236"
+        },
+        {
+          "author": "headsman771",
+          "comment_id": "48868316",
+          "created_at": "2026-07-11T03:06:44.000Z",
+          "depth": 1,
+          "parent_id": "48866706",
+          "url": "https://news.ycombinator.com/item?id=48868316"
+        },
+        {
+          "author": "stego-tech",
+          "comment_id": "48866755",
+          "created_at": "2026-07-10T23:37:00.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48866755"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48866841",
+          "created_at": "2026-07-10T23:50:34.000Z",
+          "depth": 1,
+          "parent_id": "48866755",
+          "url": "https://news.ycombinator.com/item?id=48866841"
+        },
+        {
+          "author": "ranyume",
+          "comment_id": "48867708",
+          "created_at": "2026-07-11T01:42:59.000Z",
+          "depth": 2,
+          "parent_id": "48866841",
+          "url": "https://news.ycombinator.com/item?id=48867708"
+        },
+        {
+          "author": "Animats",
+          "comment_id": "48866910",
+          "created_at": "2026-07-10T23:58:47.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48866910"
+        },
+        {
+          "author": "scotty79",
+          "comment_id": "48867227",
+          "created_at": "2026-07-11T00:40:04.000Z",
+          "depth": 1,
+          "parent_id": "48866910",
+          "url": "https://news.ycombinator.com/item?id=48867227"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48867645",
+          "created_at": "2026-07-11T01:32:58.000Z",
+          "depth": 2,
+          "parent_id": "48867227",
+          "url": "https://news.ycombinator.com/item?id=48867645"
+        },
+        {
+          "author": "gwerbin",
+          "comment_id": "48868156",
+          "created_at": "2026-07-11T02:43:02.000Z",
+          "depth": 3,
+          "parent_id": "48867645",
+          "url": "https://news.ycombinator.com/item?id=48868156"
+        },
+        {
+          "author": "reasonableklout",
+          "comment_id": "48868247",
+          "created_at": "2026-07-11T02:56:32.000Z",
+          "depth": 4,
+          "parent_id": "48868156",
+          "url": "https://news.ycombinator.com/item?id=48868247"
+        },
+        {
+          "author": "Aurornis",
+          "comment_id": "48869111",
+          "created_at": "2026-07-11T05:41:36.000Z",
+          "depth": 2,
+          "parent_id": "48867227",
+          "url": "https://news.ycombinator.com/item?id=48869111"
+        },
+        {
+          "author": "erichocean",
+          "comment_id": "48867395",
+          "created_at": "2026-07-11T00:57:48.000Z",
+          "depth": 1,
+          "parent_id": "48866910",
+          "url": "https://news.ycombinator.com/item?id=48867395"
+        },
+        {
+          "author": "jbxntuehineoh",
+          "comment_id": "48868067",
+          "created_at": "2026-07-11T02:31:35.000Z",
+          "depth": 2,
+          "parent_id": "48867395",
+          "url": "https://news.ycombinator.com/item?id=48868067"
+        },
+        {
+          "author": "walrus01",
+          "comment_id": "48868161",
+          "created_at": "2026-07-11T02:44:00.000Z",
+          "depth": 3,
+          "parent_id": "48868067",
+          "url": "https://news.ycombinator.com/item?id=48868161"
+        },
+        {
+          "author": "walrus01",
+          "comment_id": "48868160",
+          "created_at": "2026-07-11T02:43:27.000Z",
+          "depth": 2,
+          "parent_id": "48867395",
+          "url": "https://news.ycombinator.com/item?id=48868160"
+        },
+        {
+          "author": "epihelix",
+          "comment_id": "48868860",
+          "created_at": "2026-07-11T04:52:51.000Z",
+          "depth": 2,
+          "parent_id": "48867395",
+          "url": "https://news.ycombinator.com/item?id=48868860"
+        },
+        {
+          "author": "scotty79",
+          "comment_id": "48867144",
+          "created_at": "2026-07-11T00:29:17.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48867144"
+        },
+        {
+          "author": "bloppe",
+          "comment_id": "48867149",
+          "created_at": "2026-07-11T00:30:01.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48867149"
+        },
+        {
+          "author": "simonreiff",
+          "comment_id": "48867242",
+          "created_at": "2026-07-11T00:41:41.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48867242"
+        },
+        {
+          "author": "cyberax",
+          "comment_id": "48867275",
+          "created_at": "2026-07-11T00:45:54.000Z",
+          "depth": 1,
+          "parent_id": "48867242",
+          "url": "https://news.ycombinator.com/item?id=48867275"
+        },
+        {
+          "author": "Lerc",
+          "comment_id": "48867737",
+          "created_at": "2026-07-11T01:47:24.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48867737"
+        },
+        {
+          "author": "cesarvarela",
+          "comment_id": "48867834",
+          "created_at": "2026-07-11T02:02:13.000Z",
+          "depth": 1,
+          "parent_id": "48867737",
+          "url": "https://news.ycombinator.com/item?id=48867834"
+        },
+        {
+          "author": "zargon",
+          "comment_id": "48868561",
+          "created_at": "2026-07-11T03:51:52.000Z",
+          "depth": 1,
+          "parent_id": "48867737",
+          "url": "https://news.ycombinator.com/item?id=48868561"
+        },
+        {
+          "author": "rarisma",
+          "comment_id": "48867769",
+          "created_at": "2026-07-11T01:52:28.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48867769"
+        },
+        {
+          "author": "SilentM68",
+          "comment_id": "48867904",
+          "created_at": "2026-07-11T02:11:05.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48867904"
+        },
+        {
+          "author": "looksjjhg",
+          "comment_id": "48868358",
+          "created_at": "2026-07-11T03:14:46.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868358"
+        },
+        {
+          "author": "talon8635",
+          "comment_id": "48868611",
+          "created_at": "2026-07-11T04:03:33.000Z",
+          "depth": 1,
+          "parent_id": "48868358",
+          "url": "https://news.ycombinator.com/item?id=48868611"
+        },
+        {
+          "author": "looksjjhg",
+          "comment_id": "48868711",
+          "created_at": "2026-07-11T04:20:56.000Z",
+          "depth": 2,
+          "parent_id": "48868611",
+          "url": "https://news.ycombinator.com/item?id=48868711"
+        },
+        {
+          "author": "paradox242",
+          "comment_id": "48868418",
+          "created_at": "2026-07-11T03:24:07.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868418"
+        },
+        {
+          "author": "Animats",
+          "comment_id": "48868511",
+          "created_at": "2026-07-11T03:42:59.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868511"
+        },
+        {
+          "author": "throwawayk7h",
+          "comment_id": "48868610",
+          "created_at": "2026-07-11T04:02:58.000Z",
+          "depth": 1,
+          "parent_id": "48868511",
+          "url": "https://news.ycombinator.com/item?id=48868610"
+        },
+        {
+          "author": "eucryphia",
+          "comment_id": "48868574",
+          "created_at": "2026-07-11T03:54:45.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868574"
+        },
+        {
+          "author": "blurbleblurble",
+          "comment_id": "48868767",
+          "created_at": "2026-07-11T04:30:29.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868767"
+        },
+        {
+          "author": "charcircuit",
+          "comment_id": "48868859",
+          "created_at": "2026-07-11T04:52:44.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868859"
+        },
+        {
+          "author": "aarondong",
+          "comment_id": "48868939",
+          "created_at": "2026-07-11T05:09:04.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868939"
+        },
+        {
+          "author": "aarondong",
+          "comment_id": "48868957",
+          "created_at": "2026-07-11T05:12:44.000Z",
+          "depth": 1,
+          "parent_id": "48868939",
+          "url": "https://news.ycombinator.com/item?id=48868957"
+        },
+        {
+          "author": "mayankgoel28",
+          "comment_id": "48868979",
+          "created_at": "2026-07-11T05:16:22.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48868979"
+        },
+        {
+          "author": "vivzkestrel",
+          "comment_id": "48869120",
+          "created_at": "2026-07-11T05:43:42.000Z",
+          "depth": 0,
+          "parent_id": "48848425",
+          "url": "https://news.ycombinator.com/item?id=48869120"
+        }
+      ],
+      "kind": "hacker_news",
+      "original_url": "https://news.ycombinator.com/item?id=48848425",
+      "path": "sources/responses/hacker-news-48848425/thread.md",
+      "source_sha256": "729e1fdf022344c544e91491b53615f365b37acd39b019edba9127254b08425c",
+      "story_points_at_retrieval": 212,
+      "thread_id": "48848425",
+      "thread_url": "https://news.ycombinator.com/item?id=48848425"
+    }
+  ],
+  "schema_version": 1,
+  "user_agent": "ai-2040-analysis-corpus/1.0 (+local research archive)"
+}
