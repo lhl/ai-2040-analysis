@@ -2244,6 +2244,26 @@
       "sha256": "bf208257969781d61d8641780dff811dbd79849316578a7cb88cd93de48b73a6",
       "status": 200,
       "url": "https://threadreaderapp.com/thread/2075262321266704769.html"
+    },
+    {
+      "content_length": 1023,
+      "content_type": "application/json",
+      "effective_url": "https://cdn.syndication.twimg.com/tweet-result?id=2075669401185997198&token=a",
+      "path": "sources/responses/joshua_saxe-2075669401185997198/syndication/tweet-2075669401185997198.json",
+      "retrieved_at": "2026-07-11T10:26:36+00:00",
+      "sha256": "96902d59c93bbe54ad893557ed725d188468e40667af7f7e2494f8d0febb223f",
+      "status": 200,
+      "url": "https://cdn.syndication.twimg.com/tweet-result?id=2075669401185997198&token=a"
+    },
+    {
+      "content_length": 1831,
+      "content_type": "application/json",
+      "effective_url": "https://cdn.syndication.twimg.com/tweet-result?id=2075793093073473540&token=a",
+      "path": "sources/responses/joshua_saxe-2075669401185997198/syndication/tweet-2075793093073473540.json",
+      "retrieved_at": "2026-07-11T10:26:36+00:00",
+      "sha256": "d7fceba8e5c25622fb4c1702d276ef523e95598678afa8f51978fd7fb4dff192",
+      "status": 200,
+      "url": "https://cdn.syndication.twimg.com/tweet-result?id=2075793093073473540&token=a"
     }
   ],
   "responses": [
@@ -4000,6 +4020,31 @@
       "story_points_at_retrieval": 212,
       "thread_id": "48848425",
       "thread_url": "https://news.ycombinator.com/item?id=48848425"
+    },
+    {
+      "author": "Joshua Saxe",
+      "handle": "joshua_saxe",
+      "kind": "owner_supplied_with_syndication",
+      "note": "Long-form X post; full text supplied by repository owner, identity/timestamp/opening verified against archived syndication JSON. Includes Ramez Naam quote-tweet (full text in syndication payload).",
+      "original_url": "https://x.com/joshua_saxe/status/2075669401185997198",
+      "path": "sources/responses/joshua_saxe-2075669401185997198/thread.md",
+      "posts": [
+        {
+          "post_id": "2075669401185997198",
+          "published_at": "2026-07-10T19:52:03.972+00:00",
+          "url": "https://x.com/joshua_saxe/status/2075669401185997198"
+        }
+      ],
+      "quote_tweet_responses": [
+        {
+          "author": "Ramez Naam",
+          "handle": "ramez",
+          "post_id": "2075793093073473540",
+          "published_at": "2026-07-11T04:03:34.416+00:00",
+          "url": "https://x.com/ramez/status/2075793093073473540"
+        }
+      ],
+      "thread_id": "2075669401185997198"
     }
   ],
   "schema_version": 1,

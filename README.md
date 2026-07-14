@@ -5,6 +5,7 @@ This repository is a provenance-first snapshot of the AI Futures Project's **AI 
 ## Start here
 
 - [Executive summary and critical analysis](SUMMARY.md) — what Plan A proposes, its timeline, authors and methodology, load-bearing assumptions, strongest criticisms, and bottom-line assessment.
+- [Reality Check](REALITY-CHECK.md) — a three-stage, claim-level audit separating facts, forecasts, assumptions, rhetoric, and recommendations; includes read-only reuse of prior Reality Check evidence, disconfirming searches, calibrated credences, and an intentionally unregistered YAML artifact.
 - [Site-derived Plan A Markdown](sources/primary/site/main.md) — 38,000+ words recovered from the site's own embedded Markdown, with footnotes and local figures. This is the preferred text for quoting and analysis.
 - [Published 70-page PDF](sources/primary/AI-2040.pdf) and [layout-aware PDF conversion](sources/primary/AI-2040-pdf.md) — the independent conversion includes extracted figures and is useful for checking the printed artifact and pagination.
 - [Supplements index](sources/primary/site/supplements/README.md) — 16 menu-listed prose supplements plus the separate verification “Get Involved” document. The menu's 17th item is the executable Economic Growth Explorer below.
@@ -18,9 +19,10 @@ The seeded response set is:
 - [Timothy B. Lee / @binarybits](sources/responses/binarybits-2075660927001608431/thread.md) — two posts on the “epistemic chasm” over superintelligence.
 - [0.005 Seconds / @seconds_0](sources/responses/seconds_0-2075262321266704769/thread.md) — one post arguing that Plan D is the only real plan and Plan C the likely outcome.
 - [Anton Leicht / @anton_d_leicht](sources/responses/anton_d_leicht-2075300220624085241/thread.md) — one post questioning when the scenario expects political disbelief to be suspended.
+- [Joshua Saxe / @joshua_saxe](sources/responses/joshua_saxe-2075669401185997198/thread.md) — one long post challenging the scenario's epistemic strategy (METR-trend extrapolation, unexplained labor-market persistence, and the absence of visible agent-misalignment damage), together with Ramez Naam's endorsing quote-tweet asking for "more than lines on graphs" before extraordinary policy.
 - [Hacker News item 48848425](sources/responses/hacker-news-48848425/thread.md) — a structured snapshot of 211 comments from 133 accounts, captured when the story had 212 points; individual HN comment scores are not exposed.
 
-Each Thread Reader response directory contains the normalized thread, original HTML, a screenshot, downloaded attached media where present, original X post links, exact timestamps decoded from post IDs, and archived X oEmbed JSON for quoted context. The Hacker News directory retains the original page, official Firebase root, recursive Algolia comment tree, and normalized Markdown with author, time, depth, parent, and permalink for each visible structured comment.
+Each Thread Reader response directory contains the normalized thread, original HTML, a screenshot, downloaded attached media where present, original X post links, exact timestamps decoded from post IDs, and archived X oEmbed JSON for quoted context. The Hacker News directory retains the original page, official Firebase root, recursive Algolia comment tree, and normalized Markdown with author, time, depth, parent, and permalink for each visible structured comment. The Joshua Saxe directory has different provenance: X's public syndication API truncates long-form posts, so the root post's full text was supplied by the repository owner and archived beside the syndication JSON that verifies the post's identity, author, timestamp, and opening text — and that contains the complete text of the Naam quote-tweet.
 
 ## What was captured
 
@@ -32,8 +34,8 @@ The live site has no usable sitemap or `robots.txt`; both paths returned its 404
 - the published AI 2040 PDF and the economics model's original technical PDF, both converted with layout-aware text and image extraction;
 - 90 files from the executable economics model, including its live runtime CSV;
 - official AI Futures Project organizational and team-background material;
-- three X response threads with 4 total posts, plus the 211-comment Hacker News discussion;
-- 187 fetched artifacts and 320 total fetched or derived source files (including the source-corpus guide).
+- four X response threads with 6 total posts (one thread's root text owner-supplied and verified against X syndication metadata), plus the 211-comment Hacker News discussion;
+- 189 fetched artifacts and 323 total fetched or derived source files (including the source-corpus guide).
 
 See [fetch-log.json](sources/fetch-log.json) for URL-level retrieval metadata and hashes, [manifest.json](sources/manifest.json) for every local file's SHA-256 digest, and [link-inventory.csv](sources/link-inventory.csv) for the outgoing citation surface.
 

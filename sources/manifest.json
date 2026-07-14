@@ -1,6 +1,6 @@
 {
   "collected_at": "2026-07-11T06:00:49+00:00",
-  "file_count": 320,
+  "file_count": 323,
   "files": [
     {
       "bytes": 402,
@@ -9,10 +9,10 @@
       "sha256": "235a6b166f8c425ce3e4dc8af2bc3ab66eaa07ba5432933f14cd81f5845702e2"
     },
     {
-      "bytes": 168604,
+      "bytes": 170749,
       "kind": "derived",
       "path": "sources/fetch-log.json",
-      "sha256": "e25eb5ba94619aba10c526b3970daabe63da151322d7c4bf2782d0c8f81ab396"
+      "sha256": "03a3f99afc8593cc5e5cd6076fcc59ea090d209ebc1d793205bf013910c4fdc6"
     },
     {
       "bytes": 216224,
@@ -2257,6 +2257,28 @@
       "kind": "derived",
       "path": "sources/responses/hacker-news-48848425/thread.md",
       "sha256": "d9d3c924eb4fed9f270788a4c2c5612d600f2e8e3ba6bb31239cc7cf1972a816"
+    },
+    {
+      "bytes": 1023,
+      "kind": "fetched",
+      "path": "sources/responses/joshua_saxe-2075669401185997198/syndication/tweet-2075669401185997198.json",
+      "retrieved_at": "2026-07-11T10:26:36+00:00",
+      "sha256": "96902d59c93bbe54ad893557ed725d188468e40667af7f7e2494f8d0febb223f",
+      "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2075669401185997198&token=a"
+    },
+    {
+      "bytes": 1831,
+      "kind": "fetched",
+      "path": "sources/responses/joshua_saxe-2075669401185997198/syndication/tweet-2075793093073473540.json",
+      "retrieved_at": "2026-07-11T10:26:36+00:00",
+      "sha256": "d7fceba8e5c25622fb4c1702d276ef523e95598678afa8f51978fd7fb4dff192",
+      "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2075793093073473540&token=a"
+    },
+    {
+      "bytes": 3148,
+      "kind": "derived",
+      "path": "sources/responses/joshua_saxe-2075669401185997198/thread.md",
+      "sha256": "03bdb17b532856d302f9b89c6694ba6c1e1801f207721dc2a44646635d34d5d5"
     },
     {
       "bytes": 120656,
